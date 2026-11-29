@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 142
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 32-31-11.
+Synopsis: Eviction issues. Provides that the court shall order an
+expungement in a qualifying eviction case automatically. (Under
+current law, the tenant is required to request the expungement.) Permits
+an expungement in an eviction case if: (1) a money judgment related
+to the eviction action is entered by the court against the tenant and the
+tenant has satisfied the money judgment; or (2) a judgment is entered
+by the court against the tenant and at least seven years have elapsed
+since the entry of the judgment.
+Effective: July 1, 2025.
+Brown L
+January 8, 2025, read first time and referred to Committee on Judiciary.
+2025 IN 142—LS 6541/DI 106
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 142
+A BILL FOR AN ACT to amend the Indiana Code concerning
+property.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 32-31-11-1, AS ADDED BY P.L.164-2022,
+2 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 1. (a) This chapter applies to an eviction action
+4 that results in an outcome or occurrence described in section 3(a)(1)
+5 through 3(a)(3) 3(a)(5) of this chapter regardless of when the eviction
+6 action is originally filed.
+7 (b) This chapter does not apply to a hearing for damages in an
+8 eviction action in which a judgment has been awarded.
+9 SECTION 2. IC 32-31-11-3, AS ADDED BY P.L.164-2022,
+10 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]: Sec. 3. (a) Except as provided in subsection (b), if a
+12 landlord files an eviction action and:
+13 (1) the eviction action is dismissed by the court:
+14 (A) upon petition of the landlord under IC 32-31-10-3 or
+15 otherwise; or
+16 (B) upon:
+17 (i) petition by the tenant; or
+2025 IN 142—LS 6541/DI 106
+
+2
+1 (ii) the court's own motion;
+2 under IC 32-31-10-4 as a result of the landlord's failure to
+3 prosecute the case;
+4 (2) a judgment in favor of the tenant is entered by the court; or
+5 (3) a judgment is entered by the court against the tenant, and the
+6 judgment is subsequently overturned or vacated on appeal;
+7 (4) a money judgment related to the eviction action is entered
+8 by the court against the tenant and the tenant has satisfied the
+9 money judgment; or
+10 (5) a judgment is entered by the court against the tenant and
+11 at least seven (7) years have elapsed since the entry of the
+12 judgment;
+13 the court in which the eviction action was filed upon motion by the
+14 tenant, shall, on its own motion, order the clerk of the court and the
+15 operator of any state, regional, or local case management system not to
+16 disclose or permit disclosure of any records in the case, including the
+17 petition by the landlord for possession of the rental unit. In an order
+18 issued under this subsection, the court shall direct the clerk of the court
+19 to redact or permanently seal the court's own records related to the
+20 eviction action.
+21 (b) If the court issues an order under subsection (a), the court and
+22 the operator of any state, regional, or local case management system
+23 shall not disclose or permit disclosure of any records in the eviction
+24 action, including the petition by the landlord for possession of the
+25 rental unit:
+26 (1) other than to any person under a court order;
+27 (2) other than to a law enforcement agency for an authorized law
+28 enforcement activity; or
+29 (3) unless authorized under this chapter or otherwise required by
+30 law.
+31 (c) The court shall issue an order under subsection (a) at the time:
+32 (1) the action is dismissed;
+33 (2) the judgment in favor of the tenant is entered; or
+34 (3) the opinion overturning or vacating the judgment against the
+35 tenant becomes final;
+36 (4) the court learns that the tenant has satisfied the money
+37 judgment related to the eviction; or
+38 (5) the seven (7) year period described in subsection (a)(5) has
+39 elapsed;
+40 as applicable, without holding an additional hearing.
+41 (d) If an appellate court overturns or vacates a judgment entered
+42 against a tenant in an eviction action, as described in subsection (a)(3),
+2025 IN 142—LS 6541/DI 106
+
+3
+1 and the court in which the action is filed then enters an order
+2 prohibiting the disclosure of any records in the action under subsection
+3 (a), the appellate court shall:
+4 (1) redact the opinion or memorandum decision as it appears on
+5 the computer gateway administered by the office of technology so
+6 that it does not include the name of the tenant; and
+7 (2) provide a redacted copy of the opinion to any publisher or
+8 organization to whom the opinion or memorandum decision is
+9 provided after the date of the order under subsection (a).
+10 The Indiana supreme court and the court of appeals are not required to
+11 redact, destroy, or otherwise dispose of any copy of an opinion or
+12 memorandum decision that includes the name of the tenant and that
+13 was created before the date of the order under subsection (a).
+14 (e) This section does not affect an order that is issued by a court and
+15 that:
+16 (1) is made in compliance with an order of the Indiana supreme
+17 court issued in connection with a residential eviction diversion
+18 program that complies with IC 32-31-10-5(b); and
+19 (2) makes court records related to a pending eviction action
+20 confidential.
+21 Records related to a pending eviction action that are made confidential
+22 under an order described in this subsection retain or lose their
+23 confidential status in accordance with the court's order.
+24 SECTION 3. IC 32-31-11-4, AS ADDED BY P.L.164-2022,
+25 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+26 JULY 1, 2025]: Sec. 4. (a) If:
+27 (1) an eviction action:
+28 (A) is filed before July 1, 2022; and
+29 (B) results in an outcome described in section 3(a)(1) through
+30 3(a)(3) of this chapter before July 1, 2022;
+31 and the court in the action has not otherwise filed an order
+32 described in section 3 of this chapter; or
+33 (2) the court has not otherwise issued an order under section 3 of
+34 this chapter in an eviction action that results, on or after July 1,
+35 2022, in an outcome described in section 3(a)(1) through 3(a)(3)
+36 of this chapter;
+37 the tenant in the action may petition the court in which the eviction
+38 action was filed to issue an order prohibiting the disclosure of any
+39 records in the action, including the petition by the landlord for
+40 possession of the rental unit, in accordance with section 3 of this
+41 chapter.
+42 (b) If:
+2025 IN 142—LS 6541/DI 106
+
+4
+1 (1) an eviction action is filed before July 1, 2025; and
+2 (2) an outcome or occurrence described in section 3(a)(4)
+3 through 3(a)(5) of this chapter occurs before July 1, 2025; and
+4 the court in the action has not otherwise filed an order described
+5 in section 3 of this chapter, the tenant in the action may petition the
+6 court in which the eviction action was filed to issue an order
+7 prohibiting the disclosure of any records in the action, including
+8 the petition by the landlord for possession of the rental unit, in
+9 accordance with section 3 of this chapter.
+10 (b) (c) A petition under subsection (a) or (b) must be verified by the
+11 petitioner and filed with court, and must include the following
+12 information:
+13 (1) The petitioner's full name.
+14 (2) The petitioner's date of birth.
+15 (3) The petitioner's current address.
+16 (4) The case number or cause number of the eviction action.
+17 (5) A description of why the petitioner is entitled to relief under
+18 this section, along with any supporting documentation or
+19 evidence.
+20 (6) A sworn statement that a monetary judgment is not
+21 outstanding to the landlord in the eviction action with respect to
+22 which the petitioner seeks relief under this section.
+23 (c) (d) The court may do any of the following, with respect to a
+24 petition filed under subsection (a) or (b):
+25 (1) Issue an order prohibiting the disclosure of any records in the
+26 action, in accordance with section 3 of this chapter, without a
+27 hearing, if the court determines that the petition contains
+28 sufficient information under subsection (b). subsection (c).
+29 (2) Set the matter for a hearing if:
+30 (A) the court determines that the petition does not contain
+31 sufficient information under subsection (b); subsection (c); or
+32 (B) one (1) or more questions arise from the petition.
+33 In a hearing under this subdivision, the petitioner bears the
+34 burden of proof with respect to whether the court should issue an
+35 order prohibiting the disclosure of any records in the eviction
+36 action in accordance with section 3 of this chapter.
+2025 IN 142—LS 6541/DI 106

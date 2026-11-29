@@ -1,0 +1,103 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 431
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 8-1-45.
+Synopsis: Construction of data center by foreign adversary. Provides
+that after June 30, 2025, a foreign company may not construct or cause
+to be constructed a data center in Indiana unless the Indiana utility
+regulatory commission and the Indiana economic development
+corporation conduct a joint study of the anticipated electricity use of
+the prospective data center and certify to the governor and the general
+assembly that the electricity estimated to be used by the data center will
+be self-generated and will not affect the load supply of the regional
+transmission organizations whose service territory includes Indiana.
+Effective: July 1, 2025.
+Koch
+January 13, 2025, read first time and referred to Committee on Utilities.
+2025 IN 431—LS 7447/DI 101
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 431
+A BILL FOR AN ACT to amend the Indiana Code concerning
+utilities.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 8-1-45 IS ADDED TO THE INDIANA CODE AS
+2 A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]:
+4 Chapter 45. Data Center Construction by Foreign Adversaries
+5 Sec. 1. As used in this chapter, "commission" refers to the
+6 Indiana utility regulatory commission created by IC 8-1-1-2.
+7 Sec. 2. As used in this chapter, "company" means any of the
+8 following:
+9 (1) A sole proprietorship.
+10 (2) An organization.
+11 (3) An association.
+12 (4) A corporation.
+13 (5) A partnership.
+14 (6) A joint venture.
+15 (7) A limited partnership.
+16 (8) A limited liability partnership.
+17 (9) A limited liability company.
+2025 IN 431—LS 7447/DI 101
+
+2
+1 (10) A business association.
+2 (b) The term includes:
+3 (1) a wholly owned subsidiary;
+4 (2) a majority owned subsidiary;
+5 (3) a parent company; or
+6 (4) an affiliate;
+7 of an individual, entity, or association described in subsection (a)(1)
+8 through (a)(10).
+9 Sec. 3. As used in this chapter, "data center" means a facility:
+10 (1) the primary services of which are the storage,
+11 management, and processing of digital data; and
+12 (2) that is used to house:
+13 (A) computer and network systems, including associated
+14 components, such as servers, network equipment and
+15 appliances, telecommunications, and data storage systems;
+16 (B) systems for monitoring and managing infrastructure
+17 performance;
+18 (C) Internet related equipment and services;
+19 (D) data communications connections;
+20 (E) environmental controls;
+21 (F) fire protection systems; and
+22 (G) security systems and services.
+23 Sec. 4. As used in this chapter, "foreign company" means a
+24 company that:
+25 (1) is at least fifty-one percent (51%) owned by a foreign
+26 adversary (as defined in 15 CFR 791.2); or
+27 (2) is headquartered in a country with a government that is a
+28 foreign adversary (as defined in 15 CFR 791.2).
+29 Sec. 5. As used in this chapter, "MISO" refers to the regional
+30 transmission organization known as the Midcontinent Independent
+31 System Operator, Inc.
+32 Sec. 6. As used in this chapter, "PJM" refers to the regional
+33 transmission organization known as PJM Interconnection, LLC.
+34 Sec. 7. Notwithstanding any other law, after June 30, 2025, a
+35 foreign company may not construct or cause to be constructed a
+36 data center in Indiana unless the commission and the Indiana
+37 economic development corporation conduct a joint study of the
+38 anticipated electricity use of the prospective data center and certify
+39 to the governor and the general assembly that the electricity
+40 estimated to be used by the data center will be self-generated and
+41 will not affect the load supply of MISO or PJM.
+2025 IN 431—LS 7447/DI 101

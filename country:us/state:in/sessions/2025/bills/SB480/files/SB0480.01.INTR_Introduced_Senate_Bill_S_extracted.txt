@@ -1,0 +1,936 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 480
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 5-10-8-19; IC 27-1; IC 27-8-5.7-12;
+IC 27-13-36.2-10.
+Synopsis: Prior authorization. Provides that a utilization review entity
+may only impose prior authorization requirements on less than 1% of
+unique health care services covered under the health plan overall and
+1% of participating health care providers overall in a calendar year.
+Prohibits a utilization review entity from requiring prior authorization
+for certain health care services. Sets forth requirements for a utilization
+review entity that requires prior authorization of a health care service.
+Prohibits a health plan from imposing or enforcing a step therapy
+protocol requirement for a prescription drug that is approved by the
+federal Food and Drug Administration, prescribed for the approved
+purpose, and has an annualized net price of $100 or less. Provides that
+a claim for reimbursement for a covered service or item provided to a
+certain individual may not be denied on the sole basis that the referring
+provider is an out of network provider. Repeals superseded provisions
+regarding prior authorization. Makes corresponding changes.
+Effective: July 1, 2025.
+Johnson T, Charbonneau, Brown L,
+Rogers, Crider, Becker, Leising,
+Hunley
+January 13, 2025, read first time and referred to Committee on Health and Provider
+Services.
+2025 IN 480—LS 7146/DI 141
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 480
+A BILL FOR AN ACT to amend the Indiana Code concerning
+insurance.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 5-10-8-19, AS ADDED BY P.L.77-2018,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 19. A self-insurance program established under
+4 section 7(b) of this chapter to provide health care coverage shall
+5 comply with the prior authorization requirements that apply to a health
+6 plan utilization review entity under IC 27-1-37.5.
+7 SECTION 2. IC 27-1-37.5-1, AS AMENDED BY P.L.190-2023,
+8 SECTION 13, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+9 JULY 1, 2025]: Sec. 1. (a) Except as provided in sections 10, 11, 12,
+10 13, and 13.5 of this chapter, this chapter applies beginning September
+11 1, 2018.
+12 (b) (a) This chapter does not apply to a step therapy protocol
+13 exception procedure under IC 5-10-8-17, IC 27-8-5-30, or
+14 IC 27-13-7-23.
+15 (c) (b) This chapter does not apply to a health plan that is offered by
+16 a local unit public employer under a program of group health insurance
+17 provided under IC 5-10-8-2.6.
+2025 IN 480—LS 7146/DI 141
+
+2
+1 (c) This chapter does not apply to health care services provided
+2 under the following state Medicaid waivers:
+3 (1) Pathways for aging.
+4 (2) Health and wellness.
+5 (d) This chapter does not apply to the extent that it is preempted
+6 by a federal statute or regulation relating to the Medicaid program
+7 under Title XIX of the federal Social Security Act (42 U.S.C. 1396
+8 et seq.).
+9 SECTION 3. IC 27-1-37.5-1.5, AS ADDED BY P.L.190-2023,
+10 SECTION 14, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]: Sec. 1.5. As used in this chapter, "adverse
+12 determination" means a denial of a request for benefits decision by a
+13 utilization review entity to deny, reduce, or terminate benefit
+14 coverage of a health care service furnished or proposed to be
+15 furnished to a covered individual on the grounds that the health care
+16 service: or item:
+17 (1) is not medically necessary, appropriate, effective, or efficient;
+18 (2) is not being provided in or at an appropriate health care setting
+19 or level of care; or
+20 (3) is experimental or investigational.
+21 SECTION 4. IC 27-1-37.5-1.6 IS ADDED TO THE INDIANA
+22 CODE AS A NEW SECTION TO READ AS FOLLOWS
+23 [EFFECTIVE JULY 1, 2025]: Sec. 1.6. As used in this chapter,
+24 "authorization" means a determination by a utilization review
+25 entity that:
+26 (1) a health care service:
+27 (A) has been reviewed; and
+28 (B) based on the information provided, satisfies the
+29 utilization review entity's requirements for medical
+30 necessity; and
+31 (2) payment will be made for the health care service.
+32 SECTION 5. IC 27-1-37.5-1.7, AS ADDED BY P.L.190-2023,
+33 SECTION 15, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+34 JULY 1, 2025]: Sec. 1.7. As used in this chapter, "clinical peer" means
+35 a practitioner or other health care provider who either:
+36 (1) holds a current and valid license in any United States
+37 jurisdiction; Indiana;
+38 (2) has been granted reciprocity in the state, if reciprocity exists;
+39 or
+40 (3) holds a license that is part of a compact in which the state has
+41 entered.
+42 SECTION 6. IC 27-1-37.5-1.8 IS ADDED TO THE INDIANA
+2025 IN 480—LS 7146/DI 141
+
+3
+1 CODE AS A NEW SECTION TO READ AS FOLLOWS
+2 [EFFECTIVE JULY 1, 2025]: Sec. 1.8. As used in this chapter,
+3 "clinical criteria" means:
+4 (1) written policies;
+5 (2) written screen procedures;
+6 (3) drug formularies or lists of covered drugs;
+7 (4) determination rules;
+8 (5) determination abstracts;
+9 (6) clinical protocols;
+10 (7) practice guidelines;
+11 (8) medical protocols; and
+12 (9) any other criteria or rationale;
+13 used by the utilization review entity to determine the medical
+14 necessity of a health care service.
+15 SECTION 7. IC 27-1-37.5-1.9 IS ADDED TO THE INDIANA
+16 CODE AS A NEW SECTION TO READ AS FOLLOWS
+17 [EFFECTIVE JULY 1, 2025]: Sec. 1.9. (a) As used in this chapter,
+18 "cosmetic surgery" means any procedure that:
+19 (1) is directed at improving the patient's appearance; and
+20 (2) does not meaningfully:
+21 (A) promote the proper function of the body; or
+22 (B) prevent or treat illness or disease.
+23 (b) The term does not include the following:
+24 (1) A procedure that is necessary to ameliorate a deformity
+25 arising from or directly related to a:
+26 (A) congenital abnormality;
+27 (B) personal injury resulting from an accident or trauma;
+28 or
+29 (C) disfiguring disease.
+30 (2) A procedure related to the treatment of breast cancer.
+31 SECTION 8. IC 27-1-37.5-2, AS ADDED BY P.L.77-2018,
+32 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+33 JULY 1, 2025]: Sec. 2. As used in this chapter, "covered individual"
+34 means an individual who is covered under a health plan. The term
+35 includes a covered individual's legally authorized representative.
+36 SECTION 9. IC 27-1-37.5-3.3 IS ADDED TO THE INDIANA
+37 CODE AS A NEW SECTION TO READ AS FOLLOWS
+38 [EFFECTIVE JULY 1, 2025]: Sec. 3.3. As used in this chapter,
+39 "emergency health care service" means a health care service that
+40 is provided in an emergency facility after the sudden onset of a
+41 medical condition that manifests itself by symptoms of sufficient
+42 severity, including severe pain, that the absence of immediate
+2025 IN 480—LS 7146/DI 141
+
+4
+1 medical attention could reasonably be expected by a prudent
+2 layperson who possesses average knowledge of health and medicine
+3 to:
+4 (1) place an individual's health in serious jeopardy;
+5 (2) result in serious impairment to the individual's bodily
+6 function; or
+7 (3) result in serious dysfunction of any bodily organ or part of
+8 the individual.
+9 SECTION 10. IC 27-1-37.5-3.9 IS ADDED TO THE INDIANA
+10 CODE AS A NEW SECTION TO READ AS FOLLOWS
+11 [EFFECTIVE JULY 1, 2025]: Sec. 3.9. (a) As used in this chapter,
+12 except as provided in subsection (b), "health care provider" means
+13 an individual who holds a license issued by a board described in
+14 IC 25-0.5-11.
+15 (b) The term does not include the following:
+16 (1) A dentist licensed under IC 25-14.
+17 (2) An optometrist licensed under IC 25-24.
+18 (3) A veterinarian licensed under IC 25-38.1.
+19 SECTION 11. IC 27-1-37.5-4, AS ADDED BY P.L.77-2018,
+20 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2025]: Sec. 4. (a) As used in this chapter, "health care service"
+22 means a health care related service or product rendered or sold
+23 procedure, treatment, or service provided by:
+24 (1) a health care facility (as defined in IC 16-18-2-161(a));
+25 (2) an ambulatory outpatient surgical center (as defined in
+26 IC 16-18-2-14); or
+27 (3) a health care provider within the scope of practice of the
+28 health care provider's license or legal authorization.
+29 including hospital, medical, surgical, mental health, and substance
+30 abuse services or products. The term includes the provision of
+31 pharmaceutical products or services or durable medical
+32 equipment.
+33 (b) The term does not include the following:
+34 (1) Dental services.
+35 (2) Vision services.
+36 (3) Long term rehabilitation treatment. Cosmetic surgery.
+37 (4) Pharmaceutical services or products.
+38 SECTION 12. IC 27-1-37.5-5.2 IS ADDED TO THE INDIANA
+39 CODE AS A NEW SECTION TO READ AS FOLLOWS
+40 [EFFECTIVE JULY 1, 2025]: Sec. 5.2. As used in this chapter,
+41 "independent primary care physician" means a primary care
+42 physician licensed under IC 25-22.5 who:
+2025 IN 480—LS 7146/DI 141
+
+5
+1 (1) actively provides care to patients;
+2 (2) owns a share of the physician's practice;
+3 (3) has key decision making authority for the physician's
+4 practice; and
+5 (4) is not employed by a health provider facility (as defined in
+6 IC 27-1-37-3.2).
+7 SECTION 13. IC 27-1-37.5-5.4 IS ADDED TO THE INDIANA
+8 CODE AS A NEW SECTION TO READ AS FOLLOWS
+9 [EFFECTIVE JULY 1, 2025]: Sec. 5.4. As used in this chapter,
+10 "medically necessary" means a health care service that a prudent
+11 health care provider would provide to a patient for the purpose of
+12 preventing, diagnosing, or treating an illness, injury, disease, or
+13 symptoms in a manner that is:
+14 (1) in accordance with generally accepted standards of
+15 medical practice;
+16 (2) clinically appropriate in terms of type, frequency, extent,
+17 site, and duration; and
+18 (3) not primarily for:
+19 (A) the economic benefit of the health plan or purchaser;
+20 or
+21 (B) the convenience of the health plan, patient, treating
+22 physician, or other health care provider.
+23 SECTION 14. IC 27-1-37.5-5.5 IS ADDED TO THE INDIANA
+24 CODE AS A NEW SECTION TO READ AS FOLLOWS
+25 [EFFECTIVE JULY 1, 2025]: Sec. 5.5. As used in this chapter,
+26 "medication for opioid use disorder" means the use of medications,
+27 commonly in combination with counseling and behavioral
+28 therapies, to provide a comprehensive approach to the treatment
+29 of opioid use disorder.
+30 SECTION 15. IC 27-1-37.5-5.8 IS ADDED TO THE INDIANA
+31 CODE AS A NEW SECTION TO READ AS FOLLOWS
+32 [EFFECTIVE JULY 1, 2025]: Sec. 5.8. As used in this chapter, "net
+33 price" means the price for a prescription drug that is reduced by
+34 the amount of:
+35 (1) all rebates (as defined in IC 27-1-49-6) received or
+36 expected to be received in connection with the dispensing or
+37 administration of the prescription drug; and
+38 (2) all other price adjustments, fees, clawbacks, or true-ups
+39 that are:
+40 (A) received by or paid to:
+41 (i) the health plan; or
+42 (ii) another party on behalf of the health plan, including
+2025 IN 480—LS 7146/DI 141
+
+6
+1 a pharmacy benefit manager;
+2 in connection with the prescription drug; and
+3 (B) not included in the rebates described in subdivision (1).
+4 SECTION 16. IC 27-1-37.5-7, AS ADDED BY P.L.77-2018,
+5 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 7. As used in this chapter, "prior authorization"
+7 means a practice implemented by a health plan through which coverage
+8 of a health care service is dependent on the covered individual or
+9 health care provider obtaining approval from the health plan before the
+10 health care service is rendered. The term includes prospective or
+11 utilization review procedures conducted before a health care service is
+12 rendered. the process by which a utilization review entity
+13 determines the medical necessity of an otherwise covered health
+14 care service before the health care service is rendered. The term
+15 includes a utilization review entity's requirement that a covered
+16 individual or health care provider notify the utilization review
+17 entity prior to providing a health care service.
+18 SECTION 17. IC 27-1-37.5-8 IS REPEALED [EFFECTIVE JULY
+19 1, 2025]. Sec. 8. As used in this chapter, "urgent care situation" means
+20 a situation in which a covered individual's treating physician has
+21 determined that the covered individual's condition is likely to result in:
+22 (1) adverse health consequences or serious jeopardy to the
+23 covered individual's life, health, or safety; or
+24 (2) due to the covered individual's psychological state, serious
+25 jeopardy to the life, health, or safety of another individual;
+26 unless treatment of the covered individual's condition for which prior
+27 authorization is sought occurs earlier than the period generally
+28 considered by the medical profession to be reasonable to treat routine
+29 or non-life threatening conditions.
+30 SECTION 18. IC 27-1-37.5-8.1 IS ADDED TO THE INDIANA
+31 CODE AS A NEW SECTION TO READ AS FOLLOWS
+32 [EFFECTIVE JULY 1, 2025]: Sec. 8.1. As used in this chapter,
+33 "urgent health care service" means a health care service in which
+34 the application of the time period for making a nonexpedited prior
+35 authorization, in the opinion of a physician with knowledge of the
+36 covered individual's medical condition, could:
+37 (1) seriously jeopardize:
+38 (A) the life or health of the covered individual; or
+39 (B) the covered individual's ability to regain maximum
+40 function; or
+41 (2) subject the covered individual to severe pain that cannot
+42 be adequately managed without the health care service.
+2025 IN 480—LS 7146/DI 141
+
+7
+1 The term includes a mental and behavioral health care service.
+2 SECTION 19. IC 27-1-37.5-8.3 IS ADDED TO THE INDIANA
+3 CODE AS A NEW SECTION TO READ AS FOLLOWS
+4 [EFFECTIVE JULY 1, 2025]: Sec. 8.3. As used in this chapter,
+5 "utilization review entity" means an individual or entity that
+6 performs prior authorization for one (1) or more of the following:
+7 (1) An employer who employs a covered individual.
+8 (2) A health plan.
+9 (3) A preferred provider organization.
+10 (4) Any other individual or entity that:
+11 (A) provides;
+12 (B) offers to provide; or
+13 (C) administers;
+14 hospital, outpatient, medical, prescription drug, or other
+15 health benefits to a covered individual.
+16 SECTION 20. IC 27-1-37.5-9 IS REPEALED [EFFECTIVE JULY
+17 1, 2025]. Sec. 9. (a) A health plan shall make available to participating
+18 providers on the health plan's Internet web site or portal the applicable
+19 CPT code for the specific health care services for which prior
+20 authorization is required.
+21 (b) A health plan shall make available to participating providers, on
+22 the health plan's Internet web site or portal, a list of the health plan's
+23 prior authorization requirements, including specific information that a
+24 provider must submit to establish a complete request for prior
+25 authorization. This subsection does not prevent a health plan from
+26 requiring specific additional information upon review of the request for
+27 prior authorization.
+28 (c) A health plan shall, not less than forty-five (45) days before the
+29 prior authorization requirement becomes effective, disclose to a
+30 participating provider any new prior authorization requirement.
+31 (d) A disclosure made under subsection (c) must:
+32 (1) be sent via electronic or United States mail and conspicuously
+33 labeled "Notice of Changes to Prior Authorization Requirements";
+34 and
+35 (2) specifically identify the location on the health plan's Internet
+36 web site or portal of the new prior authorization requirement.
+37 However, a health plan is considered to have met the requirements of
+38 this subsection if the health plan conspicuously posts the information
+39 required by this subsection, including the effective date of the new
+40 prior authorization requirement, on the health plan's Internet web site.
+41 (e) A participating provider shall, not more than seven (7) days after
+42 the change is made, notify the health plan of a change in the
+2025 IN 480—LS 7146/DI 141
+
+8
+1 participating provider's electronic or United States mail address.
+2 SECTION 21. IC 27-1-37.5-10, AS ADDED BY P.L.208-2018,
+3 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+4 JULY 1, 2025]: Sec. 10. (a) This section applies to a request for prior
+5 authorization delivered to a health plan after December 31, 2019. does
+6 not apply to prior authorization for a prescription drug.
+7 (b) A health plan utilization review entity shall accept a request for
+8 prior authorization delivered to the health plan utilization review
+9 entity by a covered individual's health care provider through a secure
+10 electronic transmission or an application programming interface. A
+11 health care provider shall submit a request for prior authorization
+12 through a secure electronic transmission or an application
+13 programming interface. A health plan utilization review entity shall
+14 provide for:
+15 (1) a secure electronic transmission or an application
+16 programming interface; and
+17 (2) acknowledgment of receipt, by use of a transaction number or
+18 another reference code;
+19 of a request for prior authorization and any supporting information.
+20 (c) Subsection (b) does not apply and a health plan utilization
+21 review entity that requires prior authorization shall accept a request for
+22 prior authorization that is not submitted through a secure electronic
+23 transmission or an application programming interface if a covered
+24 individual's health care provider and the health plan utilization review
+25 entity have entered into an agreement under which the health plan
+26 utilization review entity agrees to process prior authorization requests
+27 that are not submitted through a secure electronic transmission or an
+28 application programming interface because:
+29 (1) a secure electronic transmission or an application
+30 programming interface of prior authorization requests would
+31 cause financial hardship for the health care provider;
+32 (2) the area in which the health care provider is located lacks
+33 sufficient Internet access; or
+34 (3) the health care provider has an insufficient number of covered
+35 individuals as patients or customers, as determined by the
+36 commissioner, to warrant the financial expense that compliance
+37 with subsection (b) would require.
+38 (d) If a covered individual's health care provider is described in
+39 subsection (c), the health plan utilization review entity shall accept
+40 from the health care provider a request for prior authorization as
+41 follows:
+42 (1) The prior authorization request must be made on the
+2025 IN 480—LS 7146/DI 141
+
+9
+1 standardized prior authorization form established by the
+2 department under section 16 of this chapter.
+3 (2) The health plan utilization review entity shall provide for a
+4 secure electronic transmission or an application programming
+5 interface and acknowledgement acknowledgment of receipt of
+6 the standardized prior authorization form and any supporting
+7 information for the prior authorization by use of a transaction
+8 number or another reference code.
+9 SECTION 22. IC 27-1-37.5-11 IS REPEALED [EFFECTIVE JULY
+10 1, 2025]. Sec. 11. (a) This section applies to a prior authorization
+11 request delivered to a health plan after December 31, 2019.
+12 (b) A health plan shall respond to a request delivered under section
+13 10 of this chapter as follows:
+14 (1) If the request is delivered under section 10(b) of this chapter,
+15 the health plan shall immediately send to the requesting health
+16 care provider an electronic receipt for the request.
+17 (2) If the request is for an urgent care situation, the health plan
+18 shall respond with a prior authorization determination not more
+19 than forty-eight (48) hours after receiving the request.
+20 (3) If the request is for a nonurgent care situation, the health plan
+21 shall respond with a prior authorization determination not more
+22 than five (5) business days after receiving the request.
+23 (c) If a request delivered under section 10 of this chapter is
+24 incomplete:
+25 (1) the health plan shall respond within the period required by
+26 subsection (b) and indicate the specific additional information
+27 required to process the request;
+28 (2) if the request was delivered under section 10(b) of this
+29 chapter, upon receiving the response under subdivision (1), the
+30 health care provider shall immediately send to the health plan an
+31 electronic receipt for the response made under subdivision (1);
+32 and
+33 (3) if the request is for an urgent care situation, the health care
+34 provider shall respond to the request for additional information
+35 not more than forty-eight (48) hours after the health care provider
+36 receives the response under subdivision (1).
+37 (d) If a request delivered under section 10 of this chapter is denied,
+38 the health plan shall respond within the period required by subsection
+39 (b) and indicate the specific reason for the denial in clear and easy to
+40 understand language.
+41 SECTION 23. IC 27-1-37.5-12, AS ADDED BY P.L.77-2018,
+42 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2025 IN 480—LS 7146/DI 141
+
+10
+1 JULY 1, 2025]: Sec. 12. (a) This section applies to a claim for a health
+2 care service rendered by a participating health care provider:
+3 (1) for which:
+4 (A) prior authorization is requested after December 31, 2019;
+5 June 30, 2025; and
+6 (B) a health plan utilization review entity gives prior
+7 authorization; and
+8 (2) that is rendered in accordance with
+9 (A) the prior authorization. and
+10 (B) all terms and conditions of the participating provider's
+11 agreement or contract with the health plan.
+12 (b) The health plan utilization review entity shall not deny the
+13 claim described in subsection (a) unless:
+14 (1) the:
+15 (A) request for prior authorization; or
+16 (B) claim;
+17 contains fraudulent or materially incorrect information; or
+18 (1) the health care provider knowingly and materially
+19 misrepresented the health care service in the prior
+20 authorization request with the specific intent to deceive and
+21 obtain an unlawful payment from the utilization review
+22 entity;
+23 (2) the health care service was no longer a covered benefit on
+24 the date the health care service was provided;
+25 (3) the health care provider was no longer contracted with the
+26 patient's health plan on the date the health care service was
+27 provided;
+28 (4) the health care provider failed to meet the utilization
+29 review entity's timely filing requirements;
+30 (5) the utilization review entity does not have liability for the
+31 claim; or
+32 (2) (6) the covered individual is patient was not covered under
+33 the health plan on the date on which the health care service is was
+34 rendered.
+35 (c) If:
+36 (1) the claim described in subsection (a) contains an unintentional
+37 and inaccurate inconsistency with the request for prior
+38 authorization; and
+39 (2) the inconsistency results in denial of the claim;
+40 the health care provider may resubmit the claim with accurate,
+41 corrected information.
+42 SECTION 24. IC 27-1-37.5-13, AS ADDED BY P.L.77-2018,
+2025 IN 480—LS 7146/DI 141
+
+11
+1 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2025]: Sec. 13. (a) This section applies to a claim filed after
+3 December 31, 2018, June 30, 2025, for a medically necessary health
+4 care service rendered by a participating health care provider, the
+5 necessity of which:
+6 (1) is not anticipated at the time prior authorization is obtained for
+7 of scheduling another health care service that:
+8 (A) was authorized by the utilization review entity; or
+9 (B) is not subject to a prior authorization requirement; and
+10 (2) is determined at the time the other health care service is
+11 rendered.
+12 (b) A utilization review entity may not:
+13 (1) require retrospective review of; or
+14 (2) deny a claim based solely on lack of prior authorization
+15 for;
+16 an unanticipated health care service described in subsection (a).
+17 (b) The health plan shall not deny a claim described in subsection
+18 (a) based solely on lack of prior authorization for the unanticipated
+19 health care service.
+20 (c) The health plan:
+21 (1) shall not deny payment for a health care service that is
+22 rendered in accordance with:
+23 (A) a prior authorization; and
+24 (B) all terms and conditions of the participating provider's
+25 agreement or contract with the health plan; and
+26 (2) may:
+27 (A) require retrospective review of; and
+28 (B) withhold payment for;
+29 an unanticipated health care service described in subsection (a).
+30 SECTION 25. IC 27-1-37.5-14, AS ADDED BY P.L.77-2018,
+31 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+32 JULY 1, 2025]: Sec. 14. A provision that:
+33 (1) is contained in a policy or contract that is entered into,
+34 amended, or renewed after June 30, 2018; 2025; and
+35 (2) contradicts this chapter;
+36 is void.
+37 SECTION 26. IC 27-1-37.5-15, AS ADDED BY P.L.77-2018,
+38 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+39 JULY 1, 2025]: Sec. 15. A violation of this chapter by a health plan
+40 utilization review entity is an unfair or deceptive act or practice in the
+41 business of insurance under IC 27-4-1-4.
+42 SECTION 27. IC 27-1-37.5-16, AS AMENDED BY P.L.265-2019,
+2025 IN 480—LS 7146/DI 141
+
+12
+1 SECTION 4, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2025]: Sec. 16. (a) Except as provided in subsection (b), the
+3 department shall establish, post, and maintain on the department's
+4 Internet web site website a standardized prior authorization form for
+5 use by health care providers and health plans utilization review
+6 entities for purposes of any notice or authorization required by a health
+7 plan utilization review entity with respect to payment for a health care
+8 service rendered to a covered individual.
+9 (b) After December 31, 2020, a Medicaid managed care
+10 organization (as defined in IC 12-7-2-126.9) shall use a standardized
+11 prior authorization form prescribed by the office of the secretary of
+12 family and social services.
+13 SECTION 28. IC 27-1-37.5-17, AS ADDED BY P.L.190-2023,
+14 SECTION 18, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+15 JULY 1, 2025]: Sec. 17. (a) As used in this section, "necessary
+16 information" includes the results of any face-to-face clinical evaluation,
+17 second opinion, or other clinical information that is directly applicable
+18 to the requested health care service that may be required.
+19 (b) If a health plan utilization review entity makes an adverse
+20 determination on a prior authorization request by a covered individual's
+21 health care provider, the health plan utilization review entity must
+22 offer the covered individual's health care provider the option to request
+23 a peer to peer review by a clinical peer concerning the adverse
+24 determination.
+25 (c) A covered individual's health care provider may request a peer
+26 to peer review by a clinical peer either in writing or electronically.
+27 (d) If a peer to peer review by a clinical peer is requested under this
+28 section:
+29 (1) the health plan's utilization review entity's clinical peer and
+30 the covered individual's health care provider or the health care
+31 provider's designee shall make every effort to provide the peer to
+32 peer review not later than seven (7) business days forty-eight
+33 (48) hours (excluding weekends and state and federal legal
+34 holidays) from the date of receipt by the health plan after the
+35 utilization review entity receives of the request by the covered
+36 individual's health care provider for a peer to peer review if the
+37 health plan utilization review entity has received the necessary
+38 information for the peer to peer review; and
+39 (2) the health plan utilization review entity must have the peer
+40 to peer review conducted between the clinical peer and the
+41 covered individual's health care provider or the provider's
+42 designee.
+2025 IN 480—LS 7146/DI 141
+
+13
+1 SECTION 29. IC 27-1-37.5-18 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 18. (a) Except as provided in
+4 subsection (b), a utilization review entity may only impose prior
+5 authorization requirements on less than:
+6 (1) one percent (1%) of unique health care services covered
+7 under the health plan overall; and
+8 (2) one percent (1%) of participating health care providers
+9 overall;
+10 in a calendar year.
+11 (b) A utilization review entity may not require prior
+12 authorization for:
+13 (1) a prescription drug that:
+14 (A) is approved by the federal Food and Drug
+15 Administration;
+16 (B) is prescribed for the approved purpose; and
+17 (C) has an annualized net price of one hundred dollars
+18 ($100) or less;
+19 (2) medication for opioid use disorder;
+20 (3) prehospital transportation;
+21 (4) the provision of an emergency health care service; or
+22 (5) any health care service rendered by an independent
+23 primary care physician.
+24 (c) Except as provided in section 20(d) of this chapter, a
+25 utilization review entity may require prior authorization for a
+26 prescription drug that has an annualized net price of more than
+27 one hundred dollars ($100) only if the utilization review entity
+28 responds to a request for prior authorization of the prescription
+29 drug in accordance with the time frames set forth in section 23(b)
+30 of this chapter.
+31 (d) For purposes of this chapter, the annualized net price of a
+32 prescription drug must be determined by annualizing the average
+33 monthly net price of the prescription drug.
+34 SECTION 30. IC 27-1-37.5-19 IS ADDED TO THE INDIANA
+35 CODE AS A NEW SECTION TO READ AS FOLLOWS
+36 [EFFECTIVE JULY 1, 2025]: Sec. 19. (a) A utilization review entity
+37 shall make any current prior authorization requirements and
+38 restrictions, including written clinical criteria, readily accessible on
+39 the utilization review entity's website to covered individuals, health
+40 care providers, and the general public. The prior authorization
+41 requirements and restrictions must be described in detail and in
+42 easily understandable language.
+2025 IN 480—LS 7146/DI 141
+
+14
+1 (b) A utilization review entity may not implement a new prior
+2 authorization requirement or restriction or amend an existing
+3 requirement or restriction unless:
+4 (1) the utilization review entity's website has been updated to
+5 reflect the new or amended requirement or restriction; and
+6 (2) the utilization review entity provides written notice to
+7 covered individuals and health care providers at least sixty
+8 (60) days before the requirement or restriction is
+9 implemented.
+10 (c) A utilization review entity shall make statistics available
+11 regarding prior authorization approvals and denials on the
+12 utilization review entity's website in a readily accessible format,
+13 including statistics for the following categories:
+14 (1) Health care provider specialty.
+15 (2) Medication or diagnostic test or procedure.
+16 (3) Indication offered.
+17 (4) Reason for denial.
+18 (5) If a decision was appealed.
+19 (6) If a decision was approved or denied on appeal.
+20 (7) The time between submission and the response.
+21 (d) Not later than December 31 of each year, a utilization review
+22 entity shall:
+23 (1) prepare a report of the statistics compiled under
+24 subsection (c); and
+25 (2) submit the report to the department.
+26 SECTION 31. IC 27-1-37.5-20 IS ADDED TO THE INDIANA
+27 CODE AS A NEW SECTION TO READ AS FOLLOWS
+28 [EFFECTIVE JULY 1, 2025]: Sec. 20. (a) Except as provided in
+29 subsection (c), a utilization review entity must ensure that all
+30 adverse determinations are made by a physician.
+31 (b) A physician who makes an adverse determination under
+32 subsection (a) must:
+33 (1) possess a current and valid nonrestricted license to
+34 practice medicine in Indiana under IC 25-22.5;
+35 (2) be of the same or similar specialty as the physician who
+36 typically:
+37 (A) manages the medical condition or disease; or
+38 (B) provides the health care service;
+39 involved in the prior authorization request;
+40 (3) have experience treating patients with the medical
+41 condition or disease for which the health care service is being
+42 requested; and
+2025 IN 480—LS 7146/DI 141
+
+15
+1 (4) make the adverse determination under the clinical
+2 direction of a medical director of the utilization review entity
+3 who is:
+4 (A) responsible for the provision of health care services
+5 provided to covered individuals; and
+6 (B) a physician licensed in Indiana under IC 25-22.5.
+7 (c) A utilization review entity may conduct an initial review of
+8 a request for prior authorization and issue a decision by using
+9 artificial intelligence or other electronic means for not more than
+10 two percent (2%) of prescription drugs that:
+11 (1) are subject to a prior authorization requirement; and
+12 (2) have an annualized net price of more than one hundred
+13 dollars ($100) and not more than five thousand dollars
+14 ($5,000).
+15 (d) If a utilization review entity conducts a review by using
+16 artificial intelligence or other electronic means of more than two
+17 percent (2%) of the prescription drugs described in subsection (c)
+18 in a calendar year, then the utilization review entity may not
+19 require prior authorization for any prescription drug that has an
+20 annualized net price of more than one hundred dollars ($100) and
+21 not more than five thousand dollars ($5,000) during the subsequent
+22 calendar year.
+23 SECTION 32. IC 27-1-37.5-21 IS ADDED TO THE INDIANA
+24 CODE AS A NEW SECTION TO READ AS FOLLOWS
+25 [EFFECTIVE JULY 1, 2025]: Sec. 21. (a) A utilization review entity
+26 must ensure that all appeals are reviewed and decided by a
+27 physician.
+28 (b) A physician who reviews and makes a decision on an appeal
+29 must:
+30 (1) possess a current and valid nonrestricted license to
+31 practice medicine in Indiana under IC 25-22.5;
+32 (2) be in practice or have been in practice in the same or
+33 similar specialty as a physician who typically manages the
+34 medical condition or disease involved in the appeal for at least
+35 two (2) consecutive years;
+36 (3) be knowledgeable of and have experience providing the
+37 health care services under appeal; and
+38 (4) consider all known clinical aspects of the health care
+39 service under review, including:
+40 (A) a review of all pertinent medical records provided to
+41 the utilization review entity by the covered individual's
+42 health care provider;
+2025 IN 480—LS 7146/DI 141
+
+16
+1 (B) any relevant records provided to the utilization review
+2 entity by a health care facility; and
+3 (C) any medical literature provided to the utilization
+4 review entity by the covered individual's health care
+5 provider.
+6 (c) An appeal may not be reviewed or decided by a physician
+7 who:
+8 (1) has a financial interest in the outcome of the appeal; or
+9 (2) was involved in making the adverse determination that is
+10 the subject of the appeal.
+11 SECTION 33. IC 27-1-37.5-22 IS ADDED TO THE INDIANA
+12 CODE AS A NEW SECTION TO READ AS FOLLOWS
+13 [EFFECTIVE JULY 1, 2025]: Sec. 22. A physician who:
+14 (1) makes an adverse determination under section 20 of this
+15 chapter; or
+16 (2) reviews and decides an appeal under section 21 of this
+17 chapter;
+18 owes a duty to the covered individual to exercise the applicable
+19 standard of care.
+20 SECTION 34. IC 27-1-37.5-23 IS ADDED TO THE INDIANA
+21 CODE AS A NEW SECTION TO READ AS FOLLOWS
+22 [EFFECTIVE JULY 1, 2025]: Sec. 23. (a) The time frames set forth
+23 in this section do not include weekends and state and federal legal
+24 holidays.
+25 (b) A utilization review entity shall respond to a request for
+26 prior authorization as follows:
+27 (1) If the request for prior authorization for a prescription
+28 drug that has an annualized net price of more than one
+29 hundred dollars ($100) and not more than five thousand
+30 dollars ($5,000) is:
+31 (A) submitted through an electronic transmission; and
+32 (B) reviewed by artificial intelligence or other electronic
+33 means in accordance with section 20(c) of this chapter;
+34 the utilization review entity shall respond with an
+35 authorization or adverse determination not later than one (1)
+36 minute after receiving transmission of the prescription in
+37 electronic form.
+38 (2) If the request for prior authorization is for an immediate
+39 postevaluation or poststabilization service related to an
+40 emergency health care service, the utilization review entity
+41 shall respond with an authorization or adverse determination
+42 not later than sixty (60) minutes after receiving the request.
+2025 IN 480—LS 7146/DI 141
+
+17
+1 (3) If the request for prior authorization is for an urgent
+2 health care service, the utilization review entity shall respond
+3 with an authorization or adverse determination not later than
+4 twenty-four (24) hours after receiving the request.
+5 (4) If the request for prior authorization is:
+6 (A) for a health care service other than the health care
+7 services described in subdivisions (2) and (3);
+8 (B) for a prescription drug that:
+9 (i) has an annualized net price of more than one hundred
+10 dollars ($100) and not more than five thousand dollars
+11 ($5,000) and
+12 (ii) is not subject to subdivision (1); or
+13 (C) for a prescription drug that has an annualized net
+14 price of more than five thousand dollars ($5,000);
+15 the utilization review entity shall respond with an
+16 authorization or adverse determination not later than
+17 forty-eight (48) hours after receiving the request.
+18 (c) If a utilization review entity issues an adverse determination
+19 in a response under subsection (b), the response must include the
+20 following information:
+21 (1) Specific reasons for the adverse determination.
+22 (2) Suggested alternatives to the requested health care service.
+23 (d) A health care provider shall respond not later than
+24 forty-eight (48) hours after receiving an adverse determination
+25 under subsection (b) if the health care provider:
+26 (1) needs to correct a typographical, clerical, or spelling
+27 error; or
+28 (2) accepts an alternative suggested by the utilization review
+29 entity.
+30 (e) Not later than forty-eight (48) hours after receiving a health
+31 care provider's response under subsection (d), the utilization
+32 review entity shall:
+33 (1) render a prior authorization or adverse determination
+34 based on the information provided in the health care
+35 provider's response; and
+36 (2) notify the health care provider of the authorization or
+37 adverse determination.
+38 (f) A health care provider may appeal an adverse determination
+39 received under subsection (b) or (e). The health care provider shall
+40 notify the utilization review entity of an appeal not later than
+41 twenty-four (24) hours after receiving notice of the adverse
+42 determination.
+2025 IN 480—LS 7146/DI 141
+
+18
+1 (g) A utilization review entity shall respond to an appeal under
+2 subsection (f) not later than twenty-four (24) hours after receiving
+3 notice of the appeal.
+4 SECTION 35. IC 27-1-37.5-24 IS ADDED TO THE INDIANA
+5 CODE AS A NEW SECTION TO READ AS FOLLOWS
+6 [EFFECTIVE JULY 1, 2025]: Sec. 24. (a) A utilization review entity
+7 shall allow a covered individual and a covered individual's health
+8 care provider at least twenty-four (24) hours (excluding weekends
+9 and state and federal legal holidays) after an emergency admission
+10 or provision of emergency health care services for the covered
+11 individual or health care provider to notify the utilization review
+12 entity of the emergency admission or provision of the emergency
+13 health care service.
+14 (b) A utilization review entity shall cover emergency health care
+15 services necessary to screen and stabilize a covered individual. If
+16 a health care provider certifies in writing to a utilization review
+17 entity not later than seventy-two (72) hours (excluding weekends
+18 and state and federal legal holidays) after a covered individual's
+19 emergency admission that the covered individual's condition
+20 required the emergency health care service, the certification will
+21 create a presumption that the emergency health care service was
+22 medically necessary. The presumption may be rebutted only if the
+23 utilization review entity can establish, with clear and convincing
+24 evidence, that the emergency health care service was not medically
+25 necessary.
+26 (c) The medical necessity of an emergency health care service
+27 may not be based on whether the service was provided by a
+28 participating or nonparticipating provider. Any restriction on the
+29 coverage of an emergency health care service provided by a
+30 nonparticipating provider may not be greater than the restriction
+31 that applies when the service is provided by a participating
+32 provider.
+33 SECTION 36. IC 27-1-37.5-25 IS ADDED TO THE INDIANA
+34 CODE AS A NEW SECTION TO READ AS FOLLOWS
+35 [EFFECTIVE JULY 1, 2025]: Sec. 25. A utilization review entity
+36 may not revoke, limit, condition, or restrict an authorization if the
+37 health care provider begins providing the health care service not
+38 later than forty-five (45) days (excluding weekends and state and
+39 federal legal holidays) after the date the health care provider
+40 received the authorization.
+41 SECTION 37. IC 27-1-37.5-26 IS ADDED TO THE INDIANA
+42 CODE AS A NEW SECTION TO READ AS FOLLOWS
+2025 IN 480—LS 7146/DI 141
+
+19
+1 [EFFECTIVE JULY 1, 2025]: Sec. 26. (a) The authorization periods
+2 in this section do not apply if:
+3 (1) the health care provider has not begun providing the
+4 health care service within forty-five (45) days (excluding
+5 weekends and state and federal legal holidays) after receiving
+6 the authorization as set forth in section 25 of this chapter; and
+7 (2) the utilization review entity revokes, limits, conditions, or
+8 restricts the authorization.
+9 (b) An authorization for a health care service shall be valid for
+10 at least one (1) year after the date the health care provider receives
+11 the authorization.
+12 (c) The authorization period under subsection (b) is effective
+13 regardless of any changes in dosage for a prescription drug
+14 prescribed by the health care provider.
+15 (d) If a utilization review entity requires prior authorization for
+16 a health care service for the treatment of a chronic or long term
+17 care condition, an authorization shall remain valid for the length
+18 of the treatment. The utilization review entity may not require the
+19 covered individual to obtain prior authorization again for the
+20 health care service.
+21 SECTION 38. IC 27-1-37.5-27 IS ADDED TO THE INDIANA
+22 CODE AS A NEW SECTION TO READ AS FOLLOWS
+23 [EFFECTIVE JULY 1, 2025]: Sec. 27. (a) On receipt of information
+24 documenting an authorization from a covered individual or a
+25 covered individual's health care provider, a utilization review
+26 entity shall honor an authorization granted to a covered individual
+27 from a previous utilization review entity for at least the initial
+28 ninety (90) days of a covered individual's coverage under a new
+29 health plan.
+30 (b) During the time period described in subsection (a), a
+31 utilization review entity may perform its own review of the prior
+32 authorization request.
+33 (c) If there is a change in:
+34 (1) coverage of; or
+35 (2) approval criteria for;
+36 a previously authorized health care service, the change in coverage
+37 or approval criteria may not affect a covered individual who
+38 received authorization before the effective date of the change for
+39 the remainder of the plan year.
+40 (d) A utilization review entity shall continue to honor an
+41 authorization that the utilization review entity granted to a covered
+42 individual when the covered individual changes products under the
+2025 IN 480—LS 7146/DI 141
+
+20
+1 same health insurance company.
+2 SECTION 39. IC 27-1-37.5-28 IS ADDED TO THE INDIANA
+3 CODE AS A NEW SECTION TO READ AS FOLLOWS
+4 [EFFECTIVE JULY 1, 2025]: Sec. 28. If a utilization review entity
+5 fails to comply with the deadlines or other requirements under this
+6 chapter, the health care service subject to prior authorization shall
+7 be automatically deemed authorized by the utilization review
+8 entity.
+9 SECTION 40. IC 27-1-37.7 IS ADDED TO THE INDIANA CODE
+10 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]:
+12 Chapter 37.7. Step Therapy Protocol
+13 Sec. 1. This chapter applies to a policy or contract for coverage
+14 under a health plan that is issued, entered into, or renewed after
+15 June 30, 2025.
+16 Sec. 2. As used in this chapter, "covered individual" has the
+17 meaning set forth in IC 27-1-37.5-2.
+18 Sec. 3. As used in this chapter, "health plan" has the meaning
+19 set forth in IC 27-1-37.5-5.
+20 Sec. 4. As used in this chapter, "net price" has the meaning set
+21 forth in IC 27-1-37.5-5.8.
+22 Sec. 5. As used in this chapter, "step therapy protocol" means
+23 a protocol that specifies, as a condition of coverage under a health
+24 plan, the order in which certain prescription drugs must be used to
+25 treat a covered individual's condition.
+26 Sec. 6. (a) For purposes of this section, the annualized net price
+27 of a prescription drug must be determined by annualizing the
+28 average monthly net price of the prescription drug.
+29 (b) A health plan may not impose or enforce a step therapy
+30 protocol requirement for a prescription drug that:
+31 (1) is approved by the federal Food and Drug Administration;
+32 (2) is prescribed for the approved purpose; and
+33 (3) has an annualized net price of one hundred dollars ($100)
+34 or less.
+35 SECTION 41. IC 27-8-5.7-12 IS ADDED TO THE INDIANA
+36 CODE AS A NEW SECTION TO READ AS FOLLOWS
+37 [EFFECTIVE JULY 1, 2025]: Sec. 12. (a) This section applies to a
+38 policy of accident and sickness insurance that is issued, delivered,
+39 amended, or renewed after June 30, 2025.
+40 (b) An insurer may not deny a claim for reimbursement for a
+41 covered service or item provided to an insured on the sole basis
+42 that the referring provider is an out of network provider.
+2025 IN 480—LS 7146/DI 141
+
+21
+1 SECTION 42. IC 27-13-36.2-10 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 10. (a) This section applies to an
+4 individual contract and a group contract that is entered into,
+5 delivered, amended, or renewed after June 30, 2025.
+6 (b) A health maintenance organization may not deny a claim for
+7 reimbursement for a covered service or item provided to an
+8 enrollee on the sole basis that the referring provider is an out of
+9 network provider.
+2025 IN 480—LS 7146/DI 141

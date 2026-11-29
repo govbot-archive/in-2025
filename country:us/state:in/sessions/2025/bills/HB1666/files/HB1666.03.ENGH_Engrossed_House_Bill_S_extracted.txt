@@ -1,0 +1,1534 @@
+Title: 
+Official Title: 
+Source: versions - Engrossed House Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+*HB1666.2*
+Reprinted
+February 11, 2025
+HOUSE BILL No. 1666
+_____
+DIGEST OF HB 1666 (Updated February 10, 2025 4:57 pm - DI 147)
+Citations Affected: IC 12-15; IC 16-18; IC 16-19; IC 16-21; IC 25-1;
+IC 25-22.5; IC 27-1.
+Synopsis: Ownership of health care providers. Requires reporting of
+certain ownership information by: (1) a health care entity to the Indiana
+department of health (state department); (2) a physician group practice
+to the professional licensing agency; and (3) an insurer, a third party
+administrator, and a pharmacy benefit manager to the department of
+insurance. Requires a hospital to include certain ownership information
+in the hospital's annual fiscal report to the state department. Requires
+the professional licensing agency and the department of insurance to
+provide the ownership information to the state department. Requires
+the state department to post the ownership information on the state
+department's website. Sets forth penalties for a violation of the
+ownership reporting requirements. Amends the definition of "health
+care entity" for provisions governing health care entity mergers and
+acquisitions. Establishes the health care entity merger approval board
+(board) to evaluate and approve or deny proposed mergers and
+(Continued next page)
+Effective: Upon passage; July 1, 2025.
+McGuire, Smaltz, Shackleford,
+Goss-Reaves
+January 21, 2025, read first time and referred to Committee on Public Health.
+February 4, 2025, amended, reported — Do Pass.
+February 10, 2025, read second time, amended, ordered engrossed.
+HB 1666—LS 7760/DI 92
+
+Digest Continued
+acquisitions of health care entities. Requires an Indiana health care
+entity that is involved in a merger or acquisition with another health
+care entity to provide notice to the office of the attorney general.
+(Current law specifies that this notice requirement applies to an Indiana
+health care entity involved in a merger or acquisition with another
+health care entity with total assets of at least $10,000,000.) Allows the
+office of the attorney general to investigate the market concentration of
+a health care entity. Prohibits an Indiana health care entity from
+engaging in a merger or acquisition with another health care entity or
+a specified health care provider unless the health care entity has
+received approval from the board. Sets forth criteria for approving a
+health care entity merger or acquisition. Allows the attorney general to
+bring a civil action to enforce these provisions.
+HHBB 11666666——LLSS 77776600//DDII 9922
+
+Reprinted
+February 11, 2025
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1666
+A BILL FOR AN ACT to amend the Indiana Code concerning
+health.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-15-1-18.5, AS ADDED BY P.L.203-2023,
+2 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 18.5. (a) The payer affordability penalty fund is
+4 established for the purpose of receiving fines collected under
+5 IC 16-19-18-4, IC 16-21-6-3, IC 25-22.5-18-5, IC 27-1-4.5-7, and
+6 fines collected under IC 27-2-25.5 to be used for:
+7 (1) the state's share of the Medicaid program; and
+8 (2) a study of hospitals that are impacted by changes made in the
+9 disproportionate share hospital methodology payments set forth
+10 in Section 203 of the federal Consolidated Appropriations Act of
+11 2021.
+12 The office of the secretary shall perform the study and provide the
+13 results of the study described in subdivision (2) to the budget
+14 committee.
+15 (b) The fund shall be administered by the office of the secretary.
+16 (c) The expenses of administering the fund shall be paid from
+17 money in the fund.
+HB 1666—LS 7760/DI 92
+
+2
+1 (d) The treasurer of state shall invest the money in the fund not
+2 currently needed to meet the obligations of the fund in the same
+3 manner as other public money may be invested. Interest that accrues
+4 from these investments shall be deposited in the fund.
+5 (e) Money in the fund at the end of a state fiscal year does not revert
+6 to the state general fund.
+7 (f) Money in the fund is continually appropriated.
+8 SECTION 2. IC 16-18-2-79.1 IS ADDED TO THE INDIANA
+9 CODE AS A NEW SECTION TO READ AS FOLLOWS
+10 [EFFECTIVE JULY 1, 2025]: Sec. 79.1. "Controlling", for purposes
+11 of IC 16-19-16.5, has the meaning set forth in IC 16-19-16.5-1.
+12 "Controlling", for purposes of IC 16-21-6, has the meaning set
+13 forth in IC 16-21-6-0.3.
+14 SECTION 3. IC 16-18-2-160.5, AS AMENDED BY P.L.3-2008,
+15 SECTION 107, IS AMENDED TO READ AS FOLLOWS
+16 [EFFECTIVE JULY 1, 2025]: Sec. 160.5. (a) "Health care entity",
+17 for purposes of IC 16-19-16.5, has the meaning set forth in
+18 IC 16-19-16.5-2.
+19 (b) "Health care entity", for purposes of IC 16-41-42.1, has the
+20 meaning set forth in IC 16-41-42.1-1.
+21 SECTION 4. IC 16-19-3-35 IS ADDED TO THE INDIANA CODE
+22 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+23 1, 2025]: Sec. 35. (a) The state department shall cooperate with the
+24 Indiana professional licensing agency and the department of
+25 insurance to develop and implement a plan to:
+26 (1) collect the information described in IC 16-21-6-3(a)(14)
+27 through IC 16-21-6-3(a)(17), IC 25-22.5-18-3, and
+28 IC 27-1-4.5-5; and
+29 (2) make the information publicly available as set forth in this
+30 section.
+31 (b) Before December 1 of each year, the state department shall
+32 publicly post the information:
+33 (1) collected under IC 16-21-6-3(a)(14) through
+34 IC 16-21-6-3(a)(17); and
+35 (2) received from the:
+36 (A) Indiana professional licensing agency under
+37 IC 25-22.5-18-4; or
+38 (B) department of insurance under IC 27-1-4.5-6;
+39 on the state department's website.
+40 SECTION 5. IC 16-19-16.5 IS ADDED TO THE INDIANA CODE
+41 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]:
+HB 1666—LS 7760/DI 92
+
+3
+1 Chapter 16.5. Disclosure of Ownership Information
+2 Sec. 1. As used in this chapter, "controlling" has the meaning set
+3 forth in IC 23-1-43-8.
+4 Sec. 2. (a) As used in this chapter, except as provided in
+5 subsection (b), "health care entity" means any organization or
+6 business that provides diagnostic, medical, surgical, dental
+7 treatment, or rehabilitative care.
+8 (b) The term does not include the following:
+9 (1) A hospital.
+10 (2) A physician group practice (as defined in IC 25-22.5-18-2).
+11 (3) An insurer (as defined in IC 27-1-4.5-2).
+12 (4) A pharmacy benefit manager (as defined in IC 27-1-4.5-3).
+13 (5) A third party administrator (as defined in IC 27-1-4.5-4).
+14 Sec. 3. (a) Beginning July 1, 2025, and each July 1 thereafter,
+15 each health care entity that does business in Indiana shall file with
+16 the state department a report that includes the following
+17 information:
+18 (1) The name of each person or entity that has:
+19 (A) an ownership interest of at least five percent (5%);
+20 (B) a controlling interest; or
+21 (C) an interest as a private equity partner;
+22 in the health care entity.
+23 (2) The business address of each person or entity identified
+24 under subdivision (1). The business address must include a:
+25 (A) building number;
+26 (B) street name;
+27 (C) city name;
+28 (D) ZIP code; and
+29 (E) country name.
+30 The business address may not include a post office box
+31 number.
+32 (3) The business website, if applicable, of each person or
+33 entity identified under subdivision (1).
+34 (4) Any of the following identification numbers, if applicable,
+35 for a person or entity identified under subdivision (1):
+36 (A) National provider identifier (NPI).
+37 (B) Taxpayer identification number (TIN).
+38 (C) Employer identification number (EIN).
+39 (D) CMS certification number (CCN).
+40 (E) National Association of Insurance Commissioners
+41 (NAIC) identification number.
+42 (F) A personal identification number associated with a
+HB 1666—LS 7760/DI 92
+
+4
+1 license issued by the department of insurance.
+2 A report provided under this section may not include the
+3 Social Security number of any individual.
+4 (b) The state department may not charge a fee for a report
+5 submitted under this section.
+6 Sec. 4. (a) The state department shall cooperate with the Indiana
+7 professional licensing agency and the department of insurance to
+8 develop and implement a plan to:
+9 (1) collect the information described in section 3 of this
+10 chapter, IC 25-22.5-18-3, and IC 27-1-4.5-5; and
+11 (2) make the information publicly available as set forth in this
+12 section.
+13 (b) Before December 1 of each year, the state department shall
+14 publicly post the information:
+15 (1) collected under section 3 of this chapter; and
+16 (2) received from the:
+17 (A) Indiana professional licensing agency under
+18 IC 25-22.5-18-4; or
+19 (B) department of insurance under IC 27-1-4.5-6;
+20 on the state department's website.
+21 Sec. 5. (a) The state department may assess a health care entity
+22 that violates section 3 of this chapter a fine of one thousand dollars
+23 ($1,000) per day for which the report is past due.
+24 (b) A fine under this section shall be deposited into the payer
+25 affordability penalty fund established by IC 12-15-1-18.5.
+26 (c) The state department may waive a fine assessed under this
+27 section.
+28 (d) The state health commissioner may take action against an
+29 ambulatory outpatient surgical center or a birthing center under
+30 IC 16-21-3 for repeated violations of section 3 of this chapter.
+31 Sec. 6. (a) In addition to other penalties provided under this
+32 chapter, the state department shall adopt rules under IC 4-22-2
+33 that establish a schedule of civil penalties that may be levied upon
+34 a health care entity, other than an ambulatory outpatient surgical
+35 center or a birthing center, for repeated violations of section 3 of
+36 this chapter.
+37 (b) A penalty included in the schedule of civil penalties adopted
+38 under this chapter may not exceed ten thousand dollars ($10,000).
+39 (c) The state department may issue an order of compliance,
+40 impose a civil penalty included in the schedule of civil penalties
+41 adopted under subsection (a), or both, against a health care entity
+42 described in subsection (a) that:
+HB 1666—LS 7760/DI 92
+
+5
+1 (1) fails to comply with section 3 of this chapter or a rule
+2 adopted under this section; or
+3 (2) interferes with or obstructs the state department or the
+4 state department's designated agent in the performance of
+5 duties under this chapter.
+6 (d) An order of compliance may be issued under IC 4-21.5-3-6,
+7 IC 4-21.5-3-8, or IC 4-21.5-4. A civil penalty may be imposed only
+8 in a proceeding under IC 4-21.5-3-8.
+9 (e) A proceeding commenced to impose a civil penalty may be
+10 consolidated with any other proceeding commenced to enforce this
+11 chapter or a rule adopted under this chapter.
+12 Sec. 7. (a) Before December 1 of each year, the state department
+13 shall submit to the legislative council an annual report of the:
+14 (1) violations assessed; and
+15 (2) fines waived;
+16 under section 5 of this chapter in the previous calendar year.
+17 (b) A report described in this section must be submitted in an
+18 electronic format under IC 5-14-6.
+19 Sec. 8. (a) The state department shall issue a notice or bulletin
+20 on at least two (2) occasions to notify health care entities of the
+21 reporting requirements set forth in this chapter.
+22 (b) A notice or bulletin issued under this section must be posted
+23 on the state department's website in a manner that is easily
+24 accessible to health care entities.
+25 SECTION 6. IC 16-21-6-0.3 IS ADDED TO THE INDIANA CODE
+26 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+27 1, 2025]: Sec. 0.3. As used in this chapter, "controlling" has the
+28 meaning set forth in IC 23-1-43-8
+29 SECTION 7. IC 16-21-6-3, AS AMENDED BY P.L.152-2024,
+30 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2025]: Sec. 3. (a) Each hospital shall file with the state
+32 department a report for the preceding fiscal year within one hundred
+33 twenty (120) days after the end of the hospital's fiscal year. For the
+34 filing of a report, the state department may grant an extension of the
+35 time to file the report if the hospital shows good cause for the
+36 extension. The report must contain the following:
+37 (1) A copy of the hospital's balance sheet, including a statement
+38 describing the hospital's total assets and total liabilities.
+39 (2) A copy of the hospital's income statement.
+40 (3) A statement of changes in financial position.
+41 (4) A statement of changes in fund balance.
+42 (5) Accountant notes pertaining to the report.
+HB 1666—LS 7760/DI 92
+
+6
+1 (6) A copy of the hospital's report required to be filed annually
+2 under 42 U.S.C. 1395g, and other appropriate utilization and
+3 financial reports required to be filed under federal statutory law.
+4 (7) Net patient revenue and total number of paid claims, including
+5 providing the information as follows:
+6 (A) The net patient revenue and total number of paid claims
+7 for inpatient services for:
+8 (i) Medicare;
+9 (ii) Medicaid;
+10 (iii) commercial insurance, including inpatient services
+11 provided to patients participating in a fully-funded health
+12 insurance plan or a self-funded health insurance plan;
+13 (iv) self-pay; and
+14 (v) any other category of payer.
+15 (B) The net patient revenue and total number of paid claims
+16 for outpatient services for:
+17 (i) Medicare;
+18 (ii) Medicaid;
+19 (iii) commercial insurance, including outpatient services
+20 provided to patients participating in a fully-funded health
+21 insurance plan or a self-funded health insurance plan;
+22 (iv) self-pay; and
+23 (v) any other category of payer.
+24 (C) The total net patient revenue and total number of paid
+25 claims for:
+26 (i) Medicare;
+27 (ii) Medicaid;
+28 (iii) commercial insurance, including the total net patient
+29 revenue for services provided to patients participating in a
+30 fully-funded health insurance plan or a self-funded health
+31 insurance plan;
+32 (iv) self-pay; and
+33 (v) any other category of payer.
+34 (8) Net patient revenue and total number of paid claims from
+35 facility fees, including providing the information as follows:
+36 (A) The net patient revenue and total number of paid claims
+37 for inpatient services from facility fees for:
+38 (i) Medicare;
+39 (ii) Medicaid;
+40 (iii) commercial insurance, including inpatient services from
+41 facility fees provided to patients participating in a
+42 fully-funded health insurance plan or a self-funded health
+HB 1666—LS 7760/DI 92
+
+7
+1 insurance plan;
+2 (iv) self-pay; and
+3 (v) any other category of payer.
+4 (B) The net patient revenue and total number of paid claims
+5 for outpatient services from facility fees for:
+6 (i) Medicare;
+7 (ii) Medicaid;
+8 (iii) commercial insurance, including outpatient services
+9 from facility fees provided to patients participating in a
+10 fully-funded health insurance plan or a self-funded health
+11 insurance plan;
+12 (iv) self-pay; and
+13 (v) any other category of payer.
+14 (C) The total net patient revenue and total number of paid
+15 claims from facility fees for:
+16 (i) Medicare;
+17 (ii) Medicaid;
+18 (iii) commercial insurance, including the total net patient
+19 revenue from facility fees provided to patients participating
+20 in a fully-funded health insurance plan or a self-funded
+21 health insurance plan;
+22 (iv) self-pay; and
+23 (v) any other category of payer.
+24 (9) Net patient revenue and total number of paid claims from
+25 professional fees, including providing the information as follows:
+26 (A) The net patient revenue and total number of paid claims
+27 for inpatient services from professional fees for:
+28 (i) Medicare;
+29 (ii) Medicaid;
+30 (iii) commercial insurance, including inpatient services from
+31 professional fees provided to patients participating in a
+32 fully-funded health insurance plan or a self-funded health
+33 insurance plan;
+34 (iv) self-pay; and
+35 (v) any other category of payer.
+36 (B) The net patient revenue and total number of paid claims
+37 for outpatient services from professional fees for:
+38 (i) Medicare;
+39 (ii) Medicaid;
+40 (iii) commercial insurance, including outpatient services
+41 from professional fees provided to patients participating in
+42 a fully-funded health insurance plan or a self-funded health
+HB 1666—LS 7760/DI 92
+
+8
+1 insurance plan;
+2 (iv) self-pay; and
+3 (v) any other category of payer.
+4 (C) The total net patient revenue and total number of paid
+5 claims from professional fees for:
+6 (i) Medicare;
+7 (ii) Medicaid;
+8 (iii) commercial insurance, including the total net patient
+9 revenue from professional fees provided to patients
+10 participating in a fully-funded health insurance plan or a
+11 self-funded health insurance plan;
+12 (iv) self-pay; and
+13 (v) any other category of payer.
+14 (10) A statement including:
+15 (A) Medicare gross revenue;
+16 (B) Medicaid gross revenue;
+17 (C) other revenue from state programs;
+18 (D) revenue from local government programs;
+19 (E) local tax support;
+20 (F) charitable contributions;
+21 (G) other third party payments;
+22 (H) gross inpatient revenue;
+23 (I) gross outpatient revenue;
+24 (J) contractual allowance;
+25 (K) any other deductions from revenue;
+26 (L) charity care provided;
+27 (M) itemization of bad debt expense; and
+28 (N) an estimation of the unreimbursed cost of subsidized
+29 health services.
+30 (11) A statement itemizing donations.
+31 (12) A statement describing the total cost of reimbursed and
+32 unreimbursed research.
+33 (13) A statement describing the total cost of reimbursed and
+34 unreimbursed education separated into the following categories:
+35 (A) Education of physicians, nurses, technicians, and other
+36 medical professionals and health care providers.
+37 (B) Scholarships and funding to medical schools, and other
+38 postsecondary educational institutions for health professions
+39 education.
+40 (C) Education of patients concerning diseases and home care
+41 in response to community needs.
+42 (D) Community health education through informational
+HB 1666—LS 7760/DI 92
+
+9
+1 programs, publications, and outreach activities in response to
+2 community needs.
+3 (E) Other educational services resulting in education related
+4 costs.
+5 (14) The name of each person or entity that has:
+6 (A) an ownership interest of at least five percent (5%);
+7 (B) a controlling interest; or
+8 (C) an interest as a private equity partner;
+9 in the hospital.
+10 (15) The business address of each person or entity identified
+11 under subdivision (14). The business address must include a:
+12 (A) building number;
+13 (B) street name;
+14 (C) city name;
+15 (D) ZIP code; and
+16 (E) country name.
+17 The business address may not include a post office box
+18 number.
+19 (16) The business website, if applicable, of each person or
+20 entity identified under subdivision (14).
+21 (17) Any of the following identification numbers, if applicable,
+22 for a person or entity identified under subdivision (14):
+23 (A) National provider identifier (NPI).
+24 (B) Taxpayer identification number (TIN).
+25 (C) Employer identification number (EIN).
+26 (D) CMS certification number (CCN).
+27 (E) National Association of Insurance Commissioners
+28 (NAIC) identification number.
+29 (F) A personal identification number associated with a
+30 license issued by the department of insurance.
+31 A hospital may not include the Social Security number of any
+32 individual.
+33 (b) The information in the report filed under subsection (a) must be
+34 provided from reports or audits certified by an independent certified
+35 public accountant or by the state board of accounts.
+36 (c) A hospital that fails to file the report required under subsection
+37 (a) by the date required shall pay to the state department a fine of one
+38 thousand dollars ($1,000) per day for which the report is past due. A
+39 fine under this subsection shall be deposited into the payer affordability
+40 penalty fund established by IC 12-15-1-18.5.
+41 SECTION 8. IC 25-1-8.5-1.5 IS ADDED TO THE INDIANA
+42 CODE AS A NEW SECTION TO READ AS FOLLOWS
+HB 1666—LS 7760/DI 92
+
+10
+1 [EFFECTIVE UPON PASSAGE]: Sec. 1.5. As used in this chapter,
+2 "approval board" refers to the health care entity merger approval
+3 board established by section 3.5 of this chapter.
+4 SECTION 9. IC 25-1-8.5-2, AS ADDED BY P.L.95-2024,
+5 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 2. (a) As used in this chapter, "health care entity"
+7 means any of the following:
+8 (1) Any Except as provided in subsection (b), an organization
+9 or business that provides diagnostic, medical, surgical, dental
+10 treatment, or rehabilitative care.
+11 (2) An insurer that issues a policy of accident and sickness
+12 insurance (as defined in IC 27-8-5-1), except for the following
+13 types of coverage:
+14 (A) Accident only, credit, dental, vision, long term care, or
+15 disability income insurance.
+16 (B) Coverage issued as a supplement to liability insurance.
+17 (C) Automobile medical payment insurance.
+18 (D) A specified disease policy.
+19 (E) A policy that provides indemnity benefits not based on any
+20 expense incurred requirements, including a plan that provides
+21 coverage for:
+22 (i) hospital confinement, critical illness, or intensive care; or
+23 (ii) gaps for deductibles or copayments.
+24 (F) Worker's compensation or similar insurance.
+25 (G) A student health plan.
+26 (H) A supplemental plan that always pays in addition to other
+27 coverage.
+28 (3) A health maintenance organization (as defined in
+29 IC 27-13-1-19).
+30 (4) A pharmacy benefit manager (as defined in IC 27-1-24.5-12).
+31 (5) An administrator (as defined in IC 27-1-25-1).
+32 (6) A private equity partnership, regardless of where the private
+33 equity partnership is located, seeking to enter into a merger or
+34 acquisition with an entity described in subdivisions (1) through
+35 (5).
+36 (b) The term does not include:
+37 (1) a health care provider (as defined by IC 4-6-14-2) that is
+38 wholly owned by practitioners who:
+39 (A) are licensed in Indiana; and
+40 (B) routinely provide health care services in the
+41 practitioner owned practice;
+42 (2) the Medicaid program; or
+HB 1666—LS 7760/DI 92
+
+11
+1 (3) the Medicare program.
+2 SECTION 10. IC 25-1-8.5-3.5 IS ADDED TO THE INDIANA
+3 CODE AS A NEW SECTION TO READ AS FOLLOWS
+4 [EFFECTIVE UPON PASSAGE]: Sec. 3.5. (a) The health care entity
+5 merger approval board is established to:
+6 (1) evaluate; and
+7 (2) approve or deny;
+8 proposed mergers and acquisitions of health care entities under
+9 section 4.5 of this chapter.
+10 (b) The approval board is comprised of the following members:
+11 (1) The attorney general or the attorney general's designee.
+12 (2) The secretary of health and family or an individual
+13 designated by the governor.
+14 (3) The secretary of business affairs or an individual
+15 designated by the governor.
+16 (4) Two (2) members appointed by the governor after
+17 considering individuals recommended for appointment by the
+18 legislative council under subsection (c).
+19 (c) Before July 1, 2025, the legislative council shall recommend
+20 at least (2) individuals to the governor for appointment to the
+21 approval board under subsection (b)(4). Individuals recommended
+22 by the legislative council may not be members of the general
+23 assembly.
+24 (d) The office of the attorney general shall provide staff support
+25 to the approval board.
+26 (e) The members of the approval board shall annually elect a
+27 chair and vice chair from the membership of the board. Before
+28 August 1, 2025, the attorney general shall schedule a meeting of the
+29 approval board to elect the chair and vice chair. Thereafter, the
+30 approval board shall meet at the call of the chair. The chair elected
+31 under this subsection shall serve until a successor is elected in the
+32 following calendar year.
+33 (f) A member of the approval board serves a four (4) year term
+34 that expires June 30 of an odd-numbered year.
+35 (g) A member of the approval board serves at the pleasure of
+36 the appointing authority and may be reappointed to successive
+37 terms.
+38 (h) A vacancy on the approval board shall be filled by the
+39 appropriate appointing authority. An individual appointed to fill
+40 a vacancy serves for the unexpired term of the individual's
+41 predecessor.
+42 (i) Each member of the approval board who is not a state
+HB 1666—LS 7760/DI 92
+
+12
+1 employee is entitled to reimbursement for mileage, traveling
+2 expenses as provided under IC 4-13-1-4, and other expenses
+3 actually incurred in connection with the member's duties as
+4 provided in the state policies and procedures established by the
+5 Indiana department of administration and approved by the budget
+6 agency.
+7 (j) Each member of the approval board who is a state employee
+8 is entitled to reimbursement for traveling expenses as provided
+9 under IC 4-13-1-4 and other expenses actually incurred in
+10 connection with the member's duties as provided in the state
+11 policies and procedures established by the Indiana department of
+12 administration and approved by the budget agency.
+13 (k) Expenses paid under subsections (i) and (j) shall be paid
+14 from appropriations made to the office of the attorney general.
+15 SECTION 11. IC 25-1-8.5-3.7 IS ADDED TO THE INDIANA
+16 CODE AS A NEW SECTION TO READ AS FOLLOWS
+17 [EFFECTIVE JULY 1, 2025]: Sec. 3.7. (a) The office of the attorney
+18 general may at any time investigate the market concentration of a
+19 health care entity. The office of the attorney general may issue a
+20 civil investigative demand under IC 4-6-3 to a health care entity
+21 subject to an investigation conducted under this section.
+22 (b) The office of the attorney general shall keep confidential all
+23 nonpublic information obtained in the course of an investigation
+24 conducted under this section. Confidential information may not be
+25 released to the public.
+26 SECTION 12. IC 25-1-8.5-4, AS ADDED BY P.L.95-2024,
+27 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2025]: Sec. 4. (a) An Indiana health care entity that is
+29 involved in a merger or acquisition with another health care entity with
+30 total assets, including combined entities and holdings, of at least ten
+31 million dollars ($10,000,000) shall, at least ninety (90) days prior to the
+32 date of the merger or acquisition, provide written notice of the merger
+33 or acquisition to the office of the attorney general in a manner
+34 prescribed by the office of the attorney general.
+35 (b) The notice required by subsection (a) must include the following
+36 information from each health care entity:
+37 (1) Business address and federal tax number.
+38 (2) Name and contact information of a representative of the health
+39 care entity concerning the merger or acquisition.
+40 (3) Description of the health care entity.
+41 (4) Description of the merger or acquisition, including the
+42 anticipated timeline.
+HB 1666—LS 7760/DI 92
+
+13
+1 (5) A copy of any materials that have been submitted to a federal
+2 or state agency concerning the merger or acquisition.
+3 The notice submitted under this section must be certified before a
+4 notary public.
+5 (c) The office of the attorney general shall keep confidential all
+6 nonpublic information, and the confidential information may not be
+7 released to the public.
+8 (d) Not later than forty-five (45) days from the submission of a
+9 notice under subsection (a), the office of the attorney general:
+10 (1) shall review the information submitted with the notice; and
+11 (2) may analyze in writing any antitrust concerns with the merger
+12 or acquisition.
+13 The office of the attorney general shall provide any written analysis
+14 described in subdivision (2) to the person that submitted the notice
+15 under subsection (a).
+16 (e) The office of the attorney general may issue a civil investigative
+17 demand under IC 4-6-3 to a health care entity that has submitted a
+18 notice under this section for additional information.
+19 (f) Any information received or produced by the office of the
+20 attorney general under this section is confidential.
+21 SECTION 13. IC 25-1-8.5-4.5 IS ADDED TO THE INDIANA
+22 CODE AS A NEW SECTION TO READ AS FOLLOWS
+23 [EFFECTIVE JULY 1, 2025]: Sec. 4.5. (a) An Indiana health care
+24 entity may not engage in a merger or acquisition with another
+25 health care entity, or a health care provider described in section
+26 2(b) of this chapter, unless the health care entity has received
+27 approval from the approval board under this section.
+28 (b) Except as provided in subsection (c), not later than ninety
+29 (90) days after receiving notice under section 4 of this chapter, the
+30 approval board shall approve or deny the proposed merger or
+31 acquisition.
+32 (c) The approval board may extend the ninety (90) day period
+33 described in subsection (b) by not more than ninety (90) days for
+34 good cause.
+35 (d) After reviewing the information submitted with the notice
+36 under section 4 of this chapter, and any additional information
+37 obtained through a civil investigative demand under IC 4-6-3, the
+38 approval board shall provide to the person that submitted notice
+39 under section 4 of this chapter a written determination approving
+40 or denying the merger or acquisition.
+41 (e) The approval board may approve a proposed merger or
+42 acquisition. The office of the attorney general shall apply the
+HB 1666—LS 7760/DI 92
+
+14
+1 following criteria in determining whether to approve a proposed
+2 merger or acquisition:
+3 (1) The proposed merger or acquisition does not significantly
+4 diminish the availability or accessibility of health care
+5 services to the community affected by the merger or
+6 acquisition.
+7 (2) The proposed merger or acquisition is in the public
+8 interest.
+9 (3) The health care entity involved in the proposed merger or
+10 acquisition exercised due diligence in:
+11 (A) deciding to engage in the merger or acquisition;
+12 (B) identifying each person to engage in the merger or
+13 acquisition; and
+14 (C) negotiating the terms and conditions of the merger or
+15 acquisition.
+16 (4) The procedure used by the health care entity agreeing to
+17 merge or be acquired was adequate, including the use of
+18 appropriate expert assistance.
+19 (5) That any conflict of interest that potentially impacts
+20 competition in the relevant markets was disclosed to each
+21 health care entity or party involved in the merger or
+22 acquisition, including a conflict of interest related to:
+23 (A) board of director memberships of;
+24 (B) executives of;
+25 (C) experts retained by;
+26 (D) partnerships of; or
+27 (E) joint ventures of;
+28 each health care entity or party involved in the merger or
+29 acquisition.
+30 (6) That any management contract proposed under the
+31 merger or acquisition is for reasonably fair value.
+32 (7) This subdivision applies to an acquisition between health
+33 care entities. That the health care entity being acquired will
+34 receive full and fair market value under the proposed
+35 acquisition.
+36 (8) The proposed merger or acquisition complies with
+37 applicable state or federal law.
+38 (f) In determining whether the procedure described in
+39 subsection (e)(4) was adequate, the approval board may employ, at
+40 the expense of the health care entity initiating the merger or
+41 acquisition, reasonably necessary expert assistance.
+42 (g) The attorney general may bring a civil action to enforce this
+HB 1666—LS 7760/DI 92
+
+15
+1 section.
+2 (h) In bringing a civil action under subsection (g), the office of
+3 the attorney general may seek one (1) or more of the following,
+4 together with the costs and expenses of the suit, including
+5 reasonable attorney's fees, expenses related to litigation, and expert
+6 fees, in connection with a violation of this section:
+7 (A) Appropriate injunctive relief or other equitable relief,
+8 including disgorgement of any gains derived from the
+9 violation.
+10 (B) Civil penalty not to exceed fifteen million dollars
+11 ($15,000,000).
+12 (i) A denial under this section is subject to appeal under
+13 IC 4-21.5.
+14 SECTION 14. IC 25-22.5-18 IS ADDED TO THE INDIANA
+15 CODE AS A NEW CHAPTER TO READ AS FOLLOWS
+16 [EFFECTIVE JULY 1, 2025]:
+17 Chapter 18. Disclosure of Ownership Information
+18 Sec. 1. As used in this chapter, "controlling" has the meaning set
+19 forth in IC 23-1-43-8.
+20 Sec. 2. As used in this chapter, "physician group practice"
+21 means a physician practice that:
+22 (1) has at least one (1) physical location in Indiana; and
+23 (2) includes as practitioners two (2) or more physicians
+24 licensed under this article, regardless of the ownership
+25 structure of the practice.
+26 Sec. 3. (a) Beginning July 1, 2025, and each July 1 thereafter,
+27 each physician group practice that does business in Indiana shall
+28 file with the agency a report that includes the following
+29 information:
+30 (1) The name of each person or entity that has:
+31 (A) an ownership interest of at least five percent (5%);
+32 (B) a controlling interest; or
+33 (C) an interest as a private equity partner;
+34 in the physician group practice.
+35 (2) The business address of each person or entity identified
+36 under subdivision (1). The business address must include a:
+37 (A) building number;
+38 (B) street name;
+39 (C) city name;
+40 (D) ZIP code; and
+41 (E) country name.
+42 The business address may not include a post office box
+HB 1666—LS 7760/DI 92
+
+16
+1 number.
+2 (3) The business website, if applicable, of each person or
+3 entity identified under subdivision (1).
+4 (4) Any of the following identification numbers, if applicable,
+5 for a person or entity identified under subdivision (1):
+6 (A) National provider identifier (NPI).
+7 (B) Taxpayer identification number (TIN).
+8 (C) Employer identification number (EIN).
+9 (D) CMS certification number (CCN).
+10 (E) National Association of Insurance Commissioners
+11 (NAIC) identification number.
+12 (F) A personal identification number associated with a
+13 license issued by the department of insurance.
+14 A report provided under this section may not include the
+15 Social Security number of any individual.
+16 (b) The agency may not charge a fee for a report submitted
+17 under this section.
+18 Sec. 4. (a) The agency shall cooperate with the Indiana
+19 department of health and the department of insurance to develop
+20 and implement a plan to:
+21 (1) collect the information described in section 3 of this
+22 chapter, IC 16-19-16.5-3, IC 16-21-6-3(a)(14) through
+23 IC 16-21-6-3(a)(17), and IC 27-1-4.5-5; and
+24 (2) make the information publicly available as set forth in
+25 IC 16-19-3-35. IC 16-19-16.5-4.
+26 (b) Before September 1 of each year, the agency shall provide
+27 the information collected under section 3 of this chapter to the
+28 Indiana department of health.
+29 Sec. 5. (a) The agency may assess a physician group practice
+30 that:
+31 (1) has more than five (5) physicians as practitioners in the
+32 physician group practice; and
+33 (2) violates section 3 of this chapter;
+34 a fine of one thousand dollars ($1,000) per day for which the report
+35 is past due.
+36 (b) The agency may assess a physician group practice that:
+37 (1) has five (5) physicians or less as practitioners in the
+38 physician group practice; and
+39 (2) violates section 3 of this chapter;
+40 a fine of one hundred dollars ($100) per day for which the report
+41 is past due. A fine assessed under this subsection may not exceed
+42 ten thousand dollars ($10,000) in a calendar year.
+HB 1666—LS 7760/DI 92
+
+17
+1 (c) A fine under this section shall be deposited into the payer
+2 affordability penalty fund established by IC 12-15-1-18.5.
+3 (d) The agency may waive a fine assessed under this section.
+4 (e) The board may take disciplinary action against a licensee for
+5 repeated violations of section 3 of this chapter.
+6 Sec. 6. (a) Before December 1 of each year, the agency shall
+7 submit to the legislative council an annual report of the:
+8 (1) violations assessed; and
+9 (2) fines waived;
+10 under section 5 of this chapter in the previous calendar year.
+11 (b) A report described in this section must be submitted in an
+12 electronic format under IC 5-14-6.
+13 Sec. 7. (a) The agency shall issue a notice or bulletin on at least
+14 two (2) occasions to notify physician group practices of the
+15 reporting requirements set forth in this chapter.
+16 (b) A notice or bulletin issued under this section must be posted
+17 on the agency's website in a manner that is easily accessible to
+18 physician group practices.
+19 SECTION 15. IC 27-1-4.5 IS ADDED TO THE INDIANA CODE
+20 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2025]:
+22 Chapter 4.5. Disclosure of Ownership Information
+23 Sec. 1. As used in this chapter, "controlling" has the meaning set
+24 forth in IC 23-1-43-8.
+25 Sec. 2. As used in this chapter, "insurer" includes the following:
+26 (1) An insurer (as defined in IC 27-1-2-3(x)) that issues a
+27 policy of accident and sickness insurance (as defined in
+28 IC 27-8-5-1(a)). However, the term does not include the
+29 coverages described in IC 27-8-5-2.5(a).
+30 (2) A health maintenance organization (as defined in
+31 IC 27-13-1-19) that provides coverage for basic health care
+32 services (as defined in IC 27-13-1-4).
+33 (3) A managed care organization (as defined in
+34 IC 12-7-2-126.9) that provides services to a Medicaid
+35 recipient.
+36 (4) A prepaid health care delivery plan under IC 5-10-8-7(c)
+37 that provides group health coverage for state employees.
+38 Sec. 3. As used in this chapter, "pharmacy benefit manager" has
+39 the meaning set forth in IC 27-1-24.5-12.
+40 Sec. 4. As used in this chapter, "third party administrator"
+41 means an individual or entity that performs administrative services
+42 for an insurer or a self-funded health benefit plan, including:
+HB 1666—LS 7760/DI 92
+
+18
+1 (1) a self-funded health benefit plan that complies with the
+2 federal Employee Retirement Income Security Act (ERISA)
+3 of 1974 (29 U.S.C. 1001 et seq.); and
+4 (2) a self-insurance program established under IC 5-10-8-7(b).
+5 Sec. 5. (a) Beginning July 1, 2025, and each July 1 thereafter,
+6 each insurer, third party administrator, and pharmacy benefit
+7 manager that does business in Indiana shall file with the
+8 department a report that includes the following information:
+9 (1) The name of each person or entity that has:
+10 (A) an ownership interest of at least five percent (5%);
+11 (B) a controlling interest; or
+12 (C) an interest as a private equity partner;
+13 in the insurer, third party administrator, or pharmacy benefit
+14 manager.
+15 (2) The business address of each person or entity identified
+16 under subdivision (1). The business address must include a:
+17 (A) building number;
+18 (B) street name;
+19 (C) city name;
+20 (D) ZIP code; and
+21 (E) country name.
+22 The business address may not include a post office box
+23 number.
+24 (3) The business website, if applicable, of each person or
+25 entity identified under subdivision (1).
+26 (4) Any of the following identification numbers, if applicable,
+27 for a person or entity identified under subdivision (1):
+28 (A) National provider identifier (NPI).
+29 (B) Taxpayer identification number (TIN).
+30 (C) Employer identification number (EIN).
+31 (D) CMS certification number (CCN).
+32 (E) National Association of Insurance Commissioners
+33 (NAIC) identification number.
+34 (F) A personal identification number associated with a
+35 license issued by the department of insurance.
+36 A report provided under this section may not include the
+37 Social Security number of any individual.
+38 (b) The department may not charge a fee for a report submitted
+39 under this section.
+40 Sec. 6. (a) The department shall cooperate with the Indiana
+41 department of health and the Indiana professional licensing agency
+42 to develop and implement a plan to:
+HB 1666—LS 7760/DI 92
+
+19
+1 (1) collect the information described in section 5 of this
+2 chapter, IC 16-19-16.5-3, IC 16-21-6-3(a)(14) through
+3 IC 16-21-6-3(a)(17), and IC 25-22.5-18-3; and
+4 (2) make the information publicly available as set forth in
+5 IC 16-19-3-35. IC 16-19-16.5-4.
+6 (b) Before September 1 of each year, the department shall
+7 provide the information collected under section 5 of this chapter to
+8 the Indiana department of health.
+9 Sec. 7. (a) The department may assess:
+10 (1) an insurer;
+11 (2) a third party administrator; or
+12 (3) a pharmacy benefit manager;
+13 that violates section 5 of this chapter a fine of one thousand dollars
+14 ($1,000) per day for which the report is past due.
+15 (b) A fine under this section shall be deposited into the payer
+16 affordability penalty fund established by IC 12-15-1-18.5.
+17 (c) The department may waive a fine assessed under this section.
+18 (d) The department may take disciplinary action against:
+19 (1) an insurer;
+20 (2) a third party administrator; or
+21 (3) a pharmacy benefit manager;
+22 that is licensed under this title for repeated violations of section 5
+23 of this chapter.
+24 Sec. 8. (a) Before December 1 of each year, the department shall
+25 submit to the legislative council an annual report of the:
+26 (1) violations assessed; and
+27 (2) fines waived;
+28 under section 7 of this chapter in the previous calendar year.
+29 (b) A report described in this section must be submitted in an
+30 electronic format under IC 5-14-6.
+31 Sec. 9. (a) The department shall issue a notice or bulletin on at
+32 least two (2) occasions to notify insurers, third party
+33 administrators, and pharmacy benefit managers of the reporting
+34 requirements set forth in this chapter.
+35 (b) A notice or bulletin issued under this section must be posted
+36 on the department's website in a manner that is easily accessible to
+37 insurers, third party administrators, and pharmacy benefit
+38 managers.
+39 SECTION 16. An emergency is declared for this act.
+HB 1666—LS 7760/DI 92
+
+20
+COMMITTEE REPORT
+Mr. Speaker: Your Committee on Public Health, to which was
+referred House Bill 1666, has had the same under consideration and
+begs leave to report the same back to the House with the
+recommendation that said bill be amended as follows:
+Page 4, line 8, after "entity" strike "with".
+Page 4, strike line 9.
+Page 4, line 10, strike "million dollars ($10,000,000)".
+Page 4, delete line 42.
+Page 5, delete lines 1 through 19, begin a new paragraph and insert:
+"SECTION 5. IC 25-1-8.5-4.5 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE JULY 1, 2025]: Sec. 4.5. (a) An Indiana health care
+entity may not engage in a merger or acquisition with another
+health care entity unless the health care entity has received
+approval from the office of the attorney general under this section.
+(b) Except as provided in subsection (c), not later than ninety
+(90) days after receiving notice under section 4 of this chapter, the
+office of the attorney general shall approve or deny the proposed
+merger or acquisition.
+(c) The office of the attorney general may extend the ninety (90)
+day period described in subsection (b) by not more than ninety (90)
+days for good cause.
+(d) After reviewing the information submitted with the notice
+under section 4 of this chapter, and any additional information
+obtained through a civil investigative demand under IC 4-6-3, the
+office of the attorney general shall provide to the person that
+submitted notice under section 4 of this chapter a written
+determination approving or denying the merger or acquisition.
+(e) The office of the attorney general shall approve a proposed
+merger or acquisition if the following criteria are met:
+(1) The proposed merger or acquisition does not significantly
+diminish the availability or accessibility of health care
+services to the community affected by the merger or
+acquisition.
+(2) The proposed merger or acquisition is in the public
+interest.
+(3) The health care entity involved in the proposed merger or
+acquisition exercised due diligence in:
+(A) deciding to engage in the merger or acquisition;
+(B) identifying each person to engage in the merger or
+acquisition; and
+HB 1666—LS 7760/DI 92
+
+21
+(C) negotiating the terms and conditions of the merger or
+acquisition.
+(4) The procedure used by the health care entity agreeing to
+merge or be acquired was adequate, including the use of
+appropriate expert assistance.
+(5) That any conflict of interest that potentially impacts
+competition in the relevant markets was disclosed to each
+health care entity or party involved in the merger or
+acquisition, including a conflict of interest related to:
+(A) board of director memberships of;
+(B) executives of;
+(C) experts retained by;
+(D) partnerships of; or
+(E) joint ventures of;
+each health care entity or party involved in the merger or
+acquisition.
+(6) That any management contract proposed under the
+merger or acquisition is for reasonably fair value.
+(7) This subdivision applies to an acquisition between health
+care entities. That the health care entity being acquired will
+receive full and fair market value under the proposed
+acquisition.
+(8) The proposed merger or acquisition complies with
+applicable state or federal law.
+(f) In determining whether the procedure described in
+subsection (e)(4) was adequate, the office of the attorney general
+may employ, at the expense of the health care entity initiating the
+merger or acquisition, reasonably necessary expert assistance.
+(g) The attorney general may bring a civil action to enforce this
+section.
+(h) In bringing a civil action under subsection (g), the office of
+the attorney general may seek one (1) or more of the following,
+together with the costs and expenses of the suit, including
+reasonable attorney's fees, expenses related to litigation, and expert
+fees, in connection with a violation of this section:
+(A) Appropriate injunctive relief or other equitable relief,
+including disgorgement of any gains derived from the
+violation.
+(B) Civil penalty not to exceed fifteen million dollars
+($15,000,000).
+(i) A denial under this section is subject to appeal under
+IC 4-21.5.".
+HB 1666—LS 7760/DI 92
+
+22
+and when so amended that said bill do pass.
+(Reference is to HB 1666 as introduced.)
+BARRETT
+Committee Vote: yeas 9, nays 3.
+_____
+HOUSE MOTION
+Mr. Speaker: I move that House Bill 1666 be amended to read as
+follows:
+Page 2, line 11, delete "16-19-18," and insert "16-19-16.5,".
+Page 2, line 11, delete "16-19-18-1." and insert "16-19-16.5-1.".
+Page 2, delete line 12 through 42, begin a new paragraph and insert:
+"SECTION 3. IC 16-18-2-160.5, AS AMENDED BY P.L.3-2008,
+SECTION 107, IS AMENDED TO READ AS FOLLOWS
+[EFFECTIVE JULY 1, 2025]: Sec. 160.5. (a) "Health care entity",
+for purposes of IC 16-19-16.5, has the meaning set forth in
+IC 16-19-16.5-2.
+(b) "Health care entity", for purposes of IC 16-41-42.1, has the
+meaning set forth in IC 16-41-42.1-1.".
+SECTION 3. IC 16-19-16.5 IS ADDED TO THE INDIANA CODE
+AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+JULY 1, 2025]:
+Chapter 16.5. Disclosure of Ownership Information
+Sec. 1. As used in this chapter, "controlling" has the meaning set
+forth in IC 23-1-43-8.
+Sec. 2. (a) As used in this chapter, except as provided in
+subsection (b), "health care entity" means any organization or
+business that provides diagnostic, medical, surgical, dental
+treatment, or rehabilitative care.
+(b) The term does not include the following:
+(1) A hospital.
+(2) A physician group practice (as defined in IC 25-22.5-18-2).
+(3) An insurer (as defined in IC 27-1-4.5-2).
+(4) A pharmacy benefit manager (as defined in IC 27-1-4.5-3).
+(5) A third party administrator (as defined in IC 27-1-4.5-4).
+Sec. 3. (a) Beginning July 1, 2025, and each July 1 thereafter,
+each health care entity that does business in Indiana shall file with
+the state department a report that includes the following
+HB 1666—LS 7760/DI 92
+
+23
+information:
+(1) The name of each person or entity that has:
+(A) an ownership interest of at least five percent (5%);
+(B) a controlling interest; or
+(C) an interest as a private equity partner;
+in the health care entity.
+(2) The business address of each person or entity identified
+under subdivision (1). The business address must include a:
+(A) building number;
+(B) street name;
+(C) city name;
+(D) ZIP code; and
+(E) country name.
+The business address may not include a post office box
+number.
+(3) The business website, if applicable, of each person or
+entity identified under subdivision (1).
+(4) Any of the following identification numbers, if applicable,
+for a person or entity identified under subdivision (1):
+(A) National provider identifier (NPI).
+(B) Taxpayer identification number (TIN).
+(C) Employer identification number (EIN).
+(D) CMS certification number (CCN).
+(E) National Association of Insurance Commissioners
+(NAIC) identification number.
+(F) A personal identification number associated with a
+license issued by the department of insurance.
+A report provided under this section may not include the
+Social Security number of any individual.
+(b) The state department may not charge a fee for a report
+submitted under this section.
+Sec. 4. (a) The state department shall cooperate with the Indiana
+professional licensing agency and the department of insurance to
+develop and implement a plan to:
+(1) collect the information described in section 3 of this
+chapter, IC 25-22.5-18-3, and IC 27-1-4.5-5; and
+(2) make the information publicly available as set forth in this
+section.
+(b) Before December 1 of each year, the state department shall
+publicly post the information:
+(1) collected under section 3 of this chapter; and
+(2) received from the:
+HB 1666—LS 7760/DI 92
+
+24
+(A) Indiana professional licensing agency under
+IC 25-22.5-18-4; or
+(B) department of insurance under IC 27-1-4.5-6;
+on the state department's website.
+Sec. 5. (a) The state department may assess a health care entity
+that violates section 3 of this chapter a fine of one thousand dollars
+($1,000) per day for which the report is past due.
+(b) A fine under this section shall be deposited into the payer
+affordability penalty fund established by IC 12-15-1-18.5.
+(c) The state department may waive a fine assessed under this
+section.
+(d) The state health commissioner may take action against an
+ambulatory outpatient surgical center or a birthing center under
+IC 16-21-3 for repeated violations of section 3 of this chapter.
+Sec. 6. (a) In addition to other penalties provided under this
+chapter, the state department shall adopt rules under IC 4-22-2
+that establish a schedule of civil penalties that may be levied upon
+a health care entity, other than an ambulatory outpatient surgical
+center or a birthing center, for repeated violations of section 3 of
+this chapter.
+(b) A penalty included in the schedule of civil penalties adopted
+under this chapter may not exceed ten thousand dollars ($10,000).
+(c) The state department may issue an order of compliance,
+impose a civil penalty included in the schedule of civil penalties
+adopted under subsection (a), or both, against a health care entity
+described in subsection (a) that:
+(1) fails to comply with section 3 of this chapter or a rule
+adopted under this section; or
+(2) interferes with or obstructs the state department or the
+state department's designated agent in the performance of
+duties under this chapter.
+(d) An order of compliance may be issued under IC 4-21.5-3-6,
+IC 4-21.5-3-8, or IC 4-21.5-4. A civil penalty may be imposed only
+in a proceeding under IC 4-21.5-3-8.
+(e) A proceeding commenced to impose a civil penalty may be
+consolidated with any other proceeding commenced to enforce this
+chapter or a rule adopted under this chapter.
+Sec. 7. (a) Before December 1 of each year, the state department
+shall submit to the legislative council an annual report of the:
+(1) violations assessed; and
+(2) fines waived;
+under section 5 of this chapter in the previous calendar year.
+HB 1666—LS 7760/DI 92
+
+25
+(b) A report described in this section must be submitted in an
+electronic format under IC 5-14-6.
+Sec. 8. (a) The state department shall issue a notice or bulletin
+on at least two (2) occasions to notify health care entities of the
+reporting requirements set forth in this chapter.
+(b) A notice or bulletin issued under this section must be posted
+on the state department's website in a manner that is easily
+accessible to health care entities.".
+Delete page 3.
+Page 4, delete line 1 through 4.
+Page 7, line 40, delete "16-19-18-2," and insert "16-19-16.5-3,".
+Page 7, line 42, delete "16-19-18-3." and insert "16-19-16.5-4.".
+Page 10, line 19, delete "16-19-18-2," and insert "16-19-16.5-3,".
+Page 10, line 21, delete "16-19-18-3." and insert "16-19-16.5-4.".
+(Reference is to HB 1666 as printed February 4, 2025.)
+MCGUIRE
+_____
+HOUSE MOTION
+Mr. Speaker: I move that House Bill 1666 be amended to read as
+follows:
+Page 4, between lines 4 and 5, begin a new paragraph and insert:
+"SECTION 4. IC 25-1-8.5-2, AS ADDED BY P.L.95-2024,
+SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+JULY 1, 2025]: Sec. 2. (a) As used in this chapter, "health care entity"
+means any of the following:
+(1) Any Except as provided in subsection (b), an organization
+or business that provides diagnostic, medical, surgical, dental
+treatment, or rehabilitative care.
+(2) An insurer that issues a policy of accident and sickness
+insurance (as defined in IC 27-8-5-1), except for the following
+types of coverage:
+(A) Accident only, credit, dental, vision, long term care, or
+disability income insurance.
+(B) Coverage issued as a supplement to liability insurance.
+(C) Automobile medical payment insurance.
+(D) A specified disease policy.
+(E) A policy that provides indemnity benefits not based on any
+expense incurred requirements, including a plan that provides
+HB 1666—LS 7760/DI 92
+
+26
+coverage for:
+(i) hospital confinement, critical illness, or intensive care; or
+(ii) gaps for deductibles or copayments.
+(F) Worker's compensation or similar insurance.
+(G) A student health plan.
+(H) A supplemental plan that always pays in addition to other
+coverage.
+(3) A health maintenance organization (as defined in
+IC 27-13-1-19).
+(4) A pharmacy benefit manager (as defined in IC 27-1-24.5-12).
+(5) An administrator (as defined in IC 27-1-25-1).
+(6) A private equity partnership, regardless of where the private
+equity partnership is located, seeking to enter into a merger or
+acquisition with an entity described in subdivisions (1) through
+(5).
+(b) The term does not include:
+(1) a health care provider (as defined by IC 4-6-14-2) that is
+wholly owned by practitioners who:
+(A) are licensed in Indiana; and
+(B) routinely provide health care services in the
+practitioner owned practice;
+(2) the Medicaid program; or
+(3) the Medicare program.
+SECTION 5. IC 25-1-8.5-3.7 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE JULY 1, 2025]: Sec. 3.7. (a) The office of the attorney
+general may at any time investigate the market concentration of a
+health care entity. The office of the attorney general may issue a
+civil investigative demand under IC 4-6-3 to a health care entity
+subject to an investigation conducted under this section.
+(b) The office of the attorney general shall keep confidential all
+nonpublic information obtained in the course of an investigation
+conducted under this section. Confidential information may not be
+released to the public.".
+Page 5, line 4, delete "entity unless" and insert "entity, or a health
+care provider described in section 2(b) of this chapter, unless".
+Page 5, line 19, delete "shall" and insert "may".
+Page 5, line 20, delete "acquisition if the following criteria are met:"
+and insert "acquisition. The office of the attorney general shall
+apply the following criteria in determining whether to approve a
+proposed merger or acquisition:".
+HB 1666—LS 7760/DI 92
+
+27
+Renumber all SECTIONS consecutively.
+(Reference is to HB 1666 as printed February 4, 2025.)
+MCGUIRE
+_____
+HOUSE MOTION
+Mr. Speaker: I move that House Bill 1666 be amended to read as
+follows:
+Page 4, between lines 4 and 5, begin a new paragraph and insert:
+"SECTION 4. IC 25-1-8.5-1.5 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE UPON PASSAGE]: Sec. 1.5. As used in this chapter,
+"approval board" refers to the health care entity merger approval
+board established by section 3.5 of this chapter.
+SECTION 5. IC 25-1-8.5-3.5 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE UPON PASSAGE]: Sec. 3.5. (a) The health care entity
+merger approval board is established to:
+(1) evaluate; and
+(2) approve or deny;
+proposed mergers and acquisitions of health care entities under
+section 4.5 of this chapter.
+(b) The approval board is comprised of the following members:
+(1) The attorney general or the attorney general's designee.
+(2) The secretary of health and family or an individual
+designated by the governor.
+(3) The secretary of business affairs or an individual
+designated by the governor.
+(4) Two (2) members appointed by the governor after
+considering individuals recommended for appointment by the
+legislative council under subsection (c).
+(c) Before July 1, 2025, the legislative council shall recommend
+at least (2) individuals to the governor for appointment to the
+approval board under subsection (b)(4). Individuals recommended
+by the legislative council may not be members of the general
+assembly.
+(d) The office of the attorney general shall provide staff support
+to the approval board.
+(e) The members of the approval board shall annually elect a
+chair and vice chair from the membership of the board. Before
+HB 1666—LS 7760/DI 92
+
+28
+August 1, 2025, the attorney general shall schedule a meeting of the
+approval board to elect the chair and vice chair. Thereafter, the
+approval board shall meet at the call of the chair. The chair elected
+under this subsection shall serve until a successor is elected in the
+following calendar year.
+(f) A member of the approval board serves a four (4) year term
+that expires June 30 of an odd-numbered year.
+(g) A member of the approval board serves at the pleasure of
+the appointing authority and may be reappointed to successive
+terms.
+(h) A vacancy on the approval board shall be filled by the
+appropriate appointing authority. An individual appointed to fill
+a vacancy serves for the unexpired term of the individual's
+predecessor.
+(i) Each member of the approval board who is not a state
+employee is entitled to reimbursement for mileage, traveling
+expenses as provided under IC 4-13-1-4, and other expenses
+actually incurred in connection with the member's duties as
+provided in the state policies and procedures established by the
+Indiana department of administration and approved by the budget
+agency.
+(j) Each member of the approval board who is a state employee
+is entitled to reimbursement for traveling expenses as provided
+under IC 4-13-1-4 and other expenses actually incurred in
+connection with the member's duties as provided in the state
+policies and procedures established by the Indiana department of
+administration and approved by the budget agency.
+(k) Expenses paid under subsections (i) and (j) shall be paid
+from appropriations made to the office of the attorney general.".
+Page 5, line 5, delete "office of the attorney general" and insert
+"approval board".
+Page 5, line 8, delete "office of the attorney general" and insert
+"approval board".
+Page 5, line 10, delete "office of the attorney general" and insert
+"approval board".
+Page 5, line 16, delete "office of the attorney general" and insert
+"approval board".
+Page 5, line 19, delete "office of the attorney general" and insert
+"approval board".
+Page 6, line 15, delete "office of the attorney general" and insert
+"approval board".
+Page 11, after line 12, begin a new paragraph and insert:
+HB 1666—LS 7760/DI 92
+
+29
+"SECTION 9. An emergency is declared for this act.".
+Renumber all SECTIONS consecutively.
+(Reference is to HB 1666 as printed February 4, 2025.)
+MCGUIRE
+_____
+HOUSE MOTION
+Mr. Speaker: I move that House Bill 1666 be amended to read as
+follows:
+Page 2, line 11, delete "IC 16-19-18," and insert "IC 16-21-6,".
+Page 2, line 11, delete "IC 16-19-18-1." and insert "IC
+16-21-6-0.3.".
+Page 2, delete lines 12 through 42, begin a new paragraph and
+insert:
+"SECTION 3. IC 16-19-3-35 IS ADDED TO THE INDIANA CODE
+AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+1, 2025]: Sec. 35. (a) The state department shall cooperate with the
+Indiana professional licensing agency and the department of
+insurance to develop and implement a plan to:
+(1) collect the information described in IC 16-21-6-3(a)(14)
+through IC 16-21-6-3(a)(17), IC 25-22.5-18-3, and
+IC 27-1-4.5-5; and
+(2) make the information publicly available as set forth in this
+section.
+(b) Before December 1 of each year, the state department shall
+publicly post the information:
+(1) collected under IC 16-21-6-3(a)(14) through
+IC 16-21-6-3(a)(17); and
+(2) received from the:
+(A) Indiana professional licensing agency under
+IC 25-22.5-18-4; or
+(B) department of insurance under IC 27-1-4.5-6;
+on the state department's website.".
+Delete page 3.
+Page 4, delete lines 1 through 4, begin a new paragraph and insert:
+"SECTION 5. IC 16-21-6-0.3 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE JULY 1, 2025]: Sec. 0.3. As used in this chapter,
+"controlling" has the meaning set forth in IC 23-1-43-8
+HB 1666—LS 7760/DI 92
+
+30
+SECTION 6. IC 16-21-6-3, AS AMENDED BY P.L.152-2024,
+SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+JULY 1, 2025]: Sec. 3. (a) Each hospital shall file with the state
+department a report for the preceding fiscal year within one hundred
+twenty (120) days after the end of the hospital's fiscal year. For the
+filing of a report, the state department may grant an extension of the
+time to file the report if the hospital shows good cause for the
+extension. The report must contain the following:
+(1) A copy of the hospital's balance sheet, including a statement
+describing the hospital's total assets and total liabilities.
+(2) A copy of the hospital's income statement.
+(3) A statement of changes in financial position.
+(4) A statement of changes in fund balance.
+(5) Accountant notes pertaining to the report.
+(6) A copy of the hospital's report required to be filed annually
+under 42 U.S.C. 1395g, and other appropriate utilization and
+financial reports required to be filed under federal statutory law.
+(7) Net patient revenue and total number of paid claims, including
+providing the information as follows:
+(A) The net patient revenue and total number of paid claims
+for inpatient services for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including inpatient services
+provided to patients participating in a fully-funded health
+insurance plan or a self-funded health insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(B) The net patient revenue and total number of paid claims
+for outpatient services for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including outpatient services
+provided to patients participating in a fully-funded health
+insurance plan or a self-funded health insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(C) The total net patient revenue and total number of paid
+claims for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including the total net patient
+HB 1666—LS 7760/DI 92
+
+31
+revenue for services provided to patients participating in a
+fully-funded health insurance plan or a self-funded health
+insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(8) Net patient revenue and total number of paid claims from
+facility fees, including providing the information as follows:
+(A) The net patient revenue and total number of paid claims
+for inpatient services from facility fees for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including inpatient services from
+facility fees provided to patients participating in a
+fully-funded health insurance plan or a self-funded health
+insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(B) The net patient revenue and total number of paid claims
+for outpatient services from facility fees for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including outpatient services
+from facility fees provided to patients participating in a
+fully-funded health insurance plan or a self-funded health
+insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(C) The total net patient revenue and total number of paid
+claims from facility fees for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including the total net patient
+revenue from facility fees provided to patients participating
+in a fully-funded health insurance plan or a self-funded
+health insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(9) Net patient revenue and total number of paid claims from
+professional fees, including providing the information as follows:
+(A) The net patient revenue and total number of paid claims
+for inpatient services from professional fees for:
+(i) Medicare;
+HB 1666—LS 7760/DI 92
+
+32
+(ii) Medicaid;
+(iii) commercial insurance, including inpatient services from
+professional fees provided to patients participating in a
+fully-funded health insurance plan or a self-funded health
+insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(B) The net patient revenue and total number of paid claims
+for outpatient services from professional fees for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including outpatient services
+from professional fees provided to patients participating in
+a fully-funded health insurance plan or a self-funded health
+insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(C) The total net patient revenue and total number of paid
+claims from professional fees for:
+(i) Medicare;
+(ii) Medicaid;
+(iii) commercial insurance, including the total net patient
+revenue from professional fees provided to patients
+participating in a fully-funded health insurance plan or a
+self-funded health insurance plan;
+(iv) self-pay; and
+(v) any other category of payer.
+(10) A statement including:
+(A) Medicare gross revenue;
+(B) Medicaid gross revenue;
+(C) other revenue from state programs;
+(D) revenue from local government programs;
+(E) local tax support;
+(F) charitable contributions;
+(G) other third party payments;
+(H) gross inpatient revenue;
+(I) gross outpatient revenue;
+(J) contractual allowance;
+(K) any other deductions from revenue;
+(L) charity care provided;
+(M) itemization of bad debt expense; and
+(N) an estimation of the unreimbursed cost of subsidized
+HB 1666—LS 7760/DI 92
+
+33
+health services.
+(11) A statement itemizing donations.
+(12) A statement describing the total cost of reimbursed and
+unreimbursed research.
+(13) A statement describing the total cost of reimbursed and
+unreimbursed education separated into the following categories:
+(A) Education of physicians, nurses, technicians, and other
+medical professionals and health care providers.
+(B) Scholarships and funding to medical schools, and other
+postsecondary educational institutions for health professions
+education.
+(C) Education of patients concerning diseases and home care
+in response to community needs.
+(D) Community health education through informational
+programs, publications, and outreach activities in response to
+community needs.
+(E) Other educational services resulting in education related
+costs.
+(14) The name of each person or entity that has:
+(A) an ownership interest of at least five percent (5%);
+(B) a controlling interest; or
+(C) an interest as a private equity partner;
+in the hospital.
+(15) The business address of each person or entity identified
+under subdivision (14). The business address must include a:
+(A) building number;
+(B) street name;
+(C) city name;
+(D) ZIP code; and
+(E) country name.
+The business address may not include a post office box
+number.
+(16) The business website, if applicable, of each person or
+entity identified under subdivision (14).
+(17) Any of the following identification numbers, if applicable,
+for a person or entity identified under subdivision (14):
+(A) National provider identifier (NPI).
+(B) Taxpayer identification number (TIN).
+(C) Employer identification number (EIN).
+(D) CMS certification number (CCN).
+(E) National Association of Insurance Commissioners
+(NAIC) identification number.
+HB 1666—LS 7760/DI 92
+
+34
+(F) A personal identification number associated with a
+license issued by the department of insurance.
+A hospital may not include the Social Security number of any
+individual.
+(b) The information in the report filed under subsection (a) must be
+provided from reports or audits certified by an independent certified
+public accountant or by the state board of accounts.
+(c) A hospital that fails to file the report required under subsection
+(a) by the date required shall pay to the state department a fine of one
+thousand dollars ($1,000) per day for which the report is past due. A
+fine under this subsection shall be deposited into the payer affordability
+penalty fund established by IC 12-15-1-18.5.".
+Page 7, line 40, delete "chapter, IC 16-19-18-2," and insert
+"chapter, IC 16-21-6-3(a)(14) through IC 16-21-6-3(a)(17),".
+Page 7, line 42, delete "IC 16-19-18-3." and insert "IC 16-19-3-35.".
+Page 10, line 19, delete "IC 16-19-18-2," and insert "IC
+16-21-6-3(a)(14) through IC 16-21-6-3(a)(17),".
+Page 10, line 21, delete "IC 16-19-18-3." and insert "IC
+16-19-3-35.".
+Renumber all SECTIONS consecutively.
+(Reference is to HB 1666 as printed February 4, 2025.)
+BARRETT
+HB 1666—LS 7760/DI 92

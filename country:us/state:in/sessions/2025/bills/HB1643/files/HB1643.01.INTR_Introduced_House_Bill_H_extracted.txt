@@ -1,0 +1,349 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1643
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-5-2-15; IC 3-6-4.1; IC 3-9.
+Synopsis: Campaign finance. Specifies that the definition of
+"contribution" includes certain donations of property through a
+payment platform that acts as a conduit. Repeals a provision that allows
+the Indiana election commission (commission) to issue advisory
+opinions. Provides that an advisory opinion issued by the commission
+before July 1, 2025, is void. Specifies that money received by a
+candidate's committee as a contribution may be used in certain
+circumstances to pay for child care expenses. Provides that certain paid
+political advertising or campaign material does not falsely represent
+that the candidate is or has been an officeholder. Provides that, after
+December 31, 2026, the computer system developed and used by the
+election division to store campaign finance reports must enable the
+election division to provide for electronic submission, retrieval,
+storage, and disclosure of campaign finance reports of candidates for
+local office and school board office. Requires, after December 31,
+2026, that a: (1) committee for a candidate seeking election to a local
+office or school board office; and (2) political action committee; must
+file specified reports and statements electronically using a standardized
+software program or another approved format. Requires, after
+December 31, 2026, that each county election board and board of
+elections and registration have access to a particular computer system
+and software program for the purpose of managing filings by
+candidates seeking election to a local office or school board office.
+Requires, after December 31, 2026, each county election board to mail:
+(1) to each candidate required to file a campaign finance report with
+the county election board; and (2) 21 days before the campaign finance
+reports are due; a notice that states the date the campaign finance
+reports are due.
+Effective: July 1, 2025.
+Pierce K
+January 21, 2025, read first time and referred to Committee on Elections and
+Apportionment.
+2025 IN 1643—LS 7707/DI 144
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1643
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-5-2-15, AS AMENDED BY P.L.114-2012,
+2 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 15. (a) "Contribution" means a donation (whether
+4 characterized as an advance, a deposit, a gift, a loan, a subscription, or
+5 a contract or promise to make a donation) of property (as defined in
+6 IC 35-31.5-2-253) that satisfies both of the following:
+7 (1) The donation is made for the purpose of influencing any of the
+8 following:
+9 (A) The nomination or election to office of a candidate.
+10 (B) The election of delegates to a state constitutional
+11 convention.
+12 (C) The outcome of a public question.
+13 (2) The donation is accepted by any of the following:
+14 (A) A candidate.
+15 (B) A candidate's committee.
+16 (C) A regular party committee.
+17 (D) A political action committee.
+2025 IN 1643—LS 7707/DI 144
+
+2
+1 (E) A legislative caucus committee.
+2 (b) Whenever funds are transferred from one (1) committee to
+3 another, the accepting committee is considered to be receiving a
+4 contribution in the amount of the funds transferred.
+5 (c) Whenever a candidate or a committee accepts the personal
+6 services of a person whose compensation is being paid by a third
+7 person, the candidate or committee is considered to be receiving a
+8 contribution from the third person in the amount of the compensation
+9 paid.
+10 (d) The term defined in subsection (a) includes a donation of
+11 property (as defined in IC 35-31.5-2-253):
+12 (1) that satisfies subsection (a)(1) and (a)(2); and
+13 (2) through a payment platform that acts as a conduit.
+14 (d) (e) Notwithstanding subsection (a), whenever a candidate or a
+15 committee accepts the personal services of a volunteer who is not being
+16 compensated, the candidate or committee is not considered to be
+17 receiving a contribution.
+18 (e) (f) Notwithstanding subsection (a), whenever a political action
+19 committee accepts a donation of:
+20 (1) rent;
+21 (2) office expenses;
+22 (3) management fees;
+23 (4) costs of solicitations of contributions; or
+24 (5) other administrative costs;
+25 the committee is not considered to be receiving a contribution.
+26 SECTION 2. IC 3-6-4.1-25 IS AMENDED TO READ AS
+27 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 25. The commission
+28 may do any of the following hold hearings under IC 4-21.5 to
+29 administer Indiana election law.
+30 (1) Hold hearings under IC 4-21.5.
+31 (2) Issue advisory opinions.
+32 SECTION 3. IC 3-6-4.1-26 IS ADDED TO THE INDIANA CODE
+33 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+34 1, 2025]: Sec. 26. An advisory opinion issued by the commission
+35 before July 1, 2025, is void.
+36 SECTION 4. IC 3-9-2-5 IS AMENDED TO READ AS FOLLOWS
+37 [EFFECTIVE JULY 1, 2025]: Sec. 5. (a) A contribution:
+38 (1) authorized under subsection (c) or section 4 of this chapter;
+39 (2) to a committee by a corporation or labor organization; and
+40 (3) designated by that corporation or labor organization for
+41 disbursement to a specific candidate, central committee, or other
+42 regular party committee;
+2025 IN 1643—LS 7707/DI 144
+
+3
+1 is subject to the limitations in section 4 of this chapter.
+2 (b) A corporation or labor organization may make a donation to
+3 cover any amount of administrative costs (as described in
+4 IC 3-5-2-15(e)) IC 3-5-2-15(f)) to a political action committee
+5 established and controlled by the corporation or labor organization. A
+6 donation made under this subsection is not considered a contribution
+7 or an expenditure by the corporation or labor organization.
+8 (c) A corporation or labor organization may make a contribution to
+9 a political action committee if the contribution:
+10 (1) does not exceed any of the limits prescribed under section 4
+11 of this chapter; and
+12 (2) is designated for disbursement to a specific candidate or
+13 committee listed under section 4 of this chapter.
+14 SECTION 5. IC 3-9-3-4 IS AMENDED TO READ AS FOLLOWS
+15 [EFFECTIVE JULY 1, 2025]: Sec. 4. (a) Money received by a
+16 candidate or committee as a contribution may be used only:
+17 (1) to defray any expense reasonably related to the person's or
+18 committee's:
+19 (A) campaign for federal, state, legislative, or local office;
+20 (B) continuing political activity; or
+21 (C) activity related to service in an elected office;
+22 (2) to make an expenditure to any national, state, or local
+23 committee of any political party or another candidate's committee;
+24 or
+25 (3) upon dissolution of a committee, in a manner permitted under
+26 IC 3-9-1-12.
+27 (b) Except as described in subsection (a) and section 4.5 of this
+28 chapter, money received by a candidate or committee as a contribution
+29 may not be used for primarily personal purposes by the candidate or by
+30 any other person. except as described in subsection (a).
+31 (c) Money received as a contribution may be invested by a
+32 committee in an account with a financial institution, savings
+33 association, or credit union, or in any equity account. Any loss resulting
+34 from an investment under this subsection must be reported as a
+35 committee expenditure. Any gain resulting from an investment under
+36 this subsection must be reported as income.
+37 SECTION 6. IC 3-9-3-4.5 IS ADDED TO THE INDIANA CODE
+38 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+39 1, 2025]: Sec. 4.5. (a) For purposes of this section, "child care
+40 expenses" means expenses incurred for the care of a candidate's
+41 minor child, including:
+42 (1) direct care;
+2025 IN 1643—LS 7707/DI 144
+
+4
+1 (2) protection; and
+2 (3) supervision;
+3 of the candidate's minor child.
+4 (b) Money received by a candidate's committee as a
+5 contribution may be used to pay for child care expenses that are a
+6 direct result of any of the following:
+7 (1) The candidate's campaign activities.
+8 (2) The candidate's participation in continuing political
+9 activity.
+10 (3) If the candidate holds an elected office, the elected
+11 official's activity related to service in an elected office.
+12 SECTION 7. IC 3-9-3-5 IS AMENDED TO READ AS FOLLOWS
+13 [EFFECTIVE JULY 1, 2025]: Sec. 5. (a) This section does not apply
+14 to the following:
+15 (1) A communication relating to an election to a federal office.
+16 (2) A person whose sole act is, in the normal course of business,
+17 participating in the preparation, printing, distribution, or
+18 broadcast of the advertising or material containing the false
+19 representation.
+20 (b) As used in this section, "officeholder" refers to a person who
+21 holds an elected office.
+22 (c) A person may not knowingly or intentionally authorize, finance,
+23 sponsor, or participate in the preparation, distribution, or broadcast of
+24 paid political advertising or campaign material that falsely represents
+25 that a candidate in any election is or has been an officeholder.
+26 (d) For purposes of subsection (c), paid political advertising or
+27 campaign material that:
+28 (1) contains only:
+29 (A) a candidate's name; and
+30 (B) the office to which the candidate seeks election; and
+31 (2) does not contain the words "elect", "vote", or "for";
+32 does not falsely represent that the candidate is or has been an
+33 officeholder.
+34 SECTION 8. IC 3-9-4-4, AS AMENDED BY P.L.91-2019,
+35 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+36 JULY 1, 2025]: Sec. 4. (a) The election division shall develop a filing
+37 and coding system consistent with the purposes of this article. The
+38 election division and each county election board shall use the filing and
+39 coding system. The coding system must provide:
+40 (1) not more than ten (10) codes to account for various campaign
+41 expenditure items; and
+42 (2) a clear explanation of the kinds of expenditure items that must
+2025 IN 1643—LS 7707/DI 144
+
+5
+1 be accounted for under each code.
+2 (b) The election division shall develop and use a computer system
+3 to store campaign finance reports required to be filed under IC 3-9-5-6,
+4 IC 3-9-5-10, and IC 3-9-5-20.1. The computer system must enable the
+5 election division to do the following:
+6 (1) Identify all candidates or committees that received
+7 contributions from a contributor over the past three (3) years.
+8 (2) Identify all contributors to a candidate or committee over the
+9 past three (3) years.
+10 (3) Provide for electronic submission, retrieval, storage, and
+11 disclosure of campaign finance reports of candidates for the
+12 following:
+13 (A) Legislative office.
+14 (B) State office.
+15 (C) After December 31, 2026, local office.
+16 (D) After December 31, 2026, school board office.
+17 The election division shall provide training at no cost to
+18 candidates to enable candidates described in this subdivision to
+19 file campaign finance reports electronically.
+20 (c) The election division shall notify each candidate's committee
+21 that the election division will provide at the committee's request at no
+22 cost a standardized software program to permit the committee to install
+23 the software on a computer and generate an electronic version of the
+24 reports and statements required to be filed with the election division
+25 under this article. However, the election division is not required to
+26 provide or alter the software program to make the program compatible
+27 for installation or operation on a specific computer.
+28 (d) This subsection applies to the following committees:
+29 (1) A committee for a candidate seeking election to a state office.
+30 (2) A committee for a candidate seeking election to a legislative
+31 office.
+32 (3) After December 31, 2026, a committee for a candidate
+33 seeking election to a local office.
+34 (4) After December 31, 2026, a committee for a candidate
+35 seeking election to a school board office.
+36 (3) (5) A political action committee. that has received more than
+37 fifty thousand dollars ($50,000) in contributions since the close
+38 of the previous reporting period.
+39 The committee must file electronically the report or statement required
+40 under this article with the election division using a standardized
+41 software program supplied to the committee without charge under
+42 subsection (c) or another format approved by the election division. An
+2025 IN 1643—LS 7707/DI 144
+
+6
+1 electronic filing approved by the election division under this subsection
+2 may not require manual reentry into a computer system of the data
+3 contained in the report or statement in order to make the data available
+4 to the general public under subsection (g). (h).
+5 (e) This subsection applies to an electronic submission under
+6 subsection (b)(3). An electronic submission must be in a format
+7 previously approved by the election division that permits the election
+8 division or, after December 31, 2026, a county election board, to
+9 print out a hard copy of the report after the receipt of the electronic
+10 submission from the candidate. Filing of a report occurs under
+11 IC 3-5-2-24.5 on the date and at the time electronically recorded by the
+12 election division's computer system. If a discrepancy exists between the
+13 text of the electronic submission and the printed report, the text of the
+14 printed report prevails until an amendment is filed under this article to
+15 correct the discrepancy.
+16 (f) After December 31, 2026, each county election board must
+17 have access to the computer system and software program
+18 described by this section for the purpose of managing filings by
+19 candidates seeking election to a local office or school board office.
+20 (f) (g) The election division is not required to accept an electronic
+21 submission unless the submission complies with subsection (b)(3).
+22 Upon receiving approval from the commission, the election division
+23 may accept an electronic submission from candidates, committees, or
+24 persons described in subsection (b)(3).
+25 (g) (h) The election division shall make campaign finance reports
+26 stored on the computer system under subsection (b) available to the
+27 general public through an on-line online service.
+28 SECTION 9. IC 3-9-4-4.5, AS ADDED BY P.L.24-2020, SECTION
+29 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE JULY 1,
+30 2025]: Sec. 4.5. (a) As used in this section, "board" refers to either of
+31 the following:
+32 (1) A county election board.
+33 (2) A board of elections and registration.
+34 (b) A board may establish a system for electronic filing of reports
+35 required to be filed by a candidate or committee under this article.
+36 (c) If a board provides for electronic filing of reports, the board may
+37 not require a candidate or a committee to file its reports using the
+38 system established under this section.
+39 (d) This section expires January 1, 2027.
+40 SECTION 10. IC 3-9-4-14, AS AMENDED BY P.L.227-2023,
+41 SECTION 54, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]: Sec. 14. (a) The election division and each county
+2025 IN 1643—LS 7707/DI 144
+
+7
+1 election board shall do all of the following:
+2 (1) Ascertain whether candidates, committees, or other persons
+3 have:
+4 (A) failed to file statements of organization or reports; or
+5 (B) filed defective statements of organization or reports.
+6 (2) Give the following notices:
+7 (A) To delinquents to file a statement of organization or a
+8 report immediately upon receipt of the notice. A delinquency
+9 notice for a report must be given not later than thirty (30) days
+10 after the date the report was required to be filed. The election
+11 division or a county election board may, but is not required to,
+12 give delinquency notices at other times.
+13 (B) To persons filing defective reports to make a supplemental
+14 statement or report correcting all defects not later than noon
+15 five (5) calendar days after receipt of the notice.
+16 (3) Make available for public inspection a list of delinquents and
+17 persons who have failed to file the required supplemental
+18 statement or report. The election division and each county
+19 election board shall post a list of delinquents in a public place at
+20 or near the entrance of the commission's or board's respective
+21 offices.
+22 (b) The election division shall mail:
+23 (1) to each candidate required to file a campaign finance report
+24 with the election division; and
+25 (2) twenty-one (21) days before the campaign finance reports are
+26 due;
+27 a notice that states the date the campaign finance reports are due. The
+28 election division is required to mail notices only to candidates for state
+29 offices and legislative offices. A county election board may, but is not
+30 required to, implement this subsection for candidates for local offices.
+31 (c) After December 31, 2026, each county election board shall
+32 mail:
+33 (1) to each candidate required to file a campaign finance
+34 report with the county election board; and
+35 (2) twenty-one (21) days before the campaign finance reports
+36 are due;
+37 a notice that states the date the campaign finance reports are due.
+38 (c) (d) Notwithstanding any notice given to a delinquent under
+39 subsection (a), or (b), or (c), the delinquent remains liable for a civil
+40 penalty in the full amount permitted under this chapter for failing to file
+41 a campaign finance report or statement of organization not later than
+42 the date and time prescribed under this article.
+2025 IN 1643—LS 7707/DI 144

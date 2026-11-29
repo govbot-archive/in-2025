@@ -1,0 +1,1190 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 366
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 12-17.2; IC 20-19; IC 20-23-6-8; IC 20-26;
+IC 20-28; IC 20-29-5-7; IC 20-49-4-13.
+Synopsis: Education matters. Exempts public schools and charter
+schools from certain prekindergarten child care program requirements.
+Provides that the department of education, in cooperation with the
+office of family and social services, shall have oversight and inspection
+responsibilities for public schools and charter schools that participate
+in certain prekindergarten child care programs. Not later than October
+1, 2025, requires the department of education to submit a report to the
+general assembly concerning school bus driver safety education
+training. Creates the school improvement task force. Makes certain
+changes concerning the process of filling a school board vacancy.
+Provides that a superintendent is preferred (current law says required)
+to hold a master's degree from certain institutions. Repeals a limitation
+regarding school corporation spending on remediation programs for
+certain students. Provides that certain covered school buildings are not
+required to revert to a school corporation if the building is subject to
+ongoing renovations. Repeals certain school transfer requirements.
+Expands teacher incentive program rewards. Removes a requirement
+that a superintendent must discuss a plan for annual performance
+evaluations with a teacher or the teacher's representative. Increases
+certain advances from the common school fund to $18,000,000 or the
+product of $18,000 multiplied by a certain number of students.
+Effective: Upon passage; July 1, 2025.
+Rogers
+January 13, 2025, read first time and referred to Committee on Education and Career
+Development.
+2025 IN 366—LS 7233/DI 143
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 366
+A BILL FOR AN ACT to amend the Indiana Code concerning
+education.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 12-17.2-3.5-1, AS AMENDED BY P.L.225-2013,
+2 SECTION 6, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 1. (a) This chapter applies to all child care
+4 providers regardless of whether a provider is required to be licensed or
+5 registered under this article. However, except as provided in section
+6 4(b) of this chapter, a child care provider that is licensed under
+7 IC 12-17.2-4 or IC 12-17.2-5 is considered to be in compliance with
+8 this chapter.
+9 (b) If a school age child care program that is:
+10 (1) described in IC 12-17.2-2-8(10); and
+11 (2) located in a school building;
+12 is determined to be in compliance with a requirement of this chapter by
+13 another state regulatory authority, the school age child care program is
+14 considered to be in compliance with the requirement under this
+15 chapter.
+16 (c) If a prekindergarten child care program that is located in a
+17 public school (as defined in IC 20-18-2-15) or a charter school (as
+2025 IN 366—LS 7233/DI 143
+
+2
+1 defined in IC 20-24-1-4) is determined to be in compliance with a
+2 requirement of this chapter by another state regulatory authority,
+3 the prekindergarten child care program is considered to be in
+4 compliance with this chapter.
+5 SECTION 2. IC 12-17.2-7.2-2, AS AMENDED BY P.L.92-2024,
+6 SECTION 13, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+7 JULY 1, 2025]: Sec. 2. As used in this chapter, "eligible provider"
+8 refers to a provider that satisfies the following conditions:
+9 (1) The provider is:
+10 (A) a:
+11 (i) child care center licensed under IC 12-17.2-4;
+12 (ii) child care home licensed under IC 12-17.2-5; or
+13 (iii) child care ministry registered under IC 12-17.2-6;
+14 that meets the standards of quality recognized by a Level 3 or
+15 Level 4 paths to QUALITY program rating;
+16 (B) a public school, including a charter school;
+17 (C) a nonpublic school that is accredited by the state board of
+18 education or a national or regional accreditation agency that is
+19 recognized by the state board of education; or
+20 (D) a nonpublic school that is accredited to provide qualified
+21 early education services by an accrediting agency approved by
+22 the office of the secretary.
+23 (2) The provider:
+24 (A) provides qualified early education services to eligible
+25 children, limited eligibility children, and children of child care
+26 employees;
+27 (B) except for a provider described in subdivision (1)(B),
+28 complies with the agreement with the office concerning the
+29 delivery of qualified education services and the use of a
+30 prekindergarten voucher provided under this chapter; and
+31 (C) except for a provider described in subdivision (1)(B),
+32 complies with CCDF provider eligibility standards in
+33 accordance with federal requirements for health and safety.
+34 SECTION 3. IC 12-17.2-7.2-7.3, AS AMENDED BY P.L.92-2024,
+35 SECTION 19, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+36 JULY 1, 2025]: Sec. 7.3. Except for an eligible provider described
+37 in section 2(1)(B) of this chapter, the office shall require, for an
+38 eligible provider to enroll in the prekindergarten program, that the
+39 eligible provider agree to the following:
+40 (1) Comply on a continuing basis with the requirements under this
+41 chapter and rules for participation established by the office.
+42 (2) Maintain eligibility under this chapter throughout the
+2025 IN 366—LS 7233/DI 143
+
+3
+1 prekindergarten program year.
+2 (3) Report immediately any changes in eligibility status to the
+3 office, including the eligible provider's loss of national or regional
+4 accreditation.
+5 (4) Participate in any training and mandatory meetings required
+6 by the office.
+7 (5) Participate in all onsite visits conducted by the office,
+8 including fiscal auditing activities with regard to the
+9 prekindergarten program and prekindergarten program activity
+10 monitoring.
+11 (6) Allow the family of an eligible child, a limited eligibility
+12 child, or a child of a child care employee enrolled in the
+13 prekindergarten program of the eligible provider to visit at any
+14 time the prekindergarten program is in operation.
+15 (7) Maintain accurate online attendance records through the
+16 attendance portal for eligible children, limited eligibility children,
+17 and children of child care employees enrolled in the
+18 prekindergarten program and submit attendance records as
+19 required by the office.
+20 (8) Offer parental engagement and involvement activities in the
+21 prekindergarten program of the eligible provider in alignment
+22 with the family engagement framework adopted by the early
+23 learning advisory committee established by IC 12-17.2-3.8-5.
+24 (9) Complete, within the period established by the office, the
+25 Indiana early childhood family engagement toolkit, including the
+26 family engagement self-assessment, adopted by the early learning
+27 advisory committee.
+28 (10) Share information on the family engagement self-assessment
+29 described in subdivision (9) as required by the office.
+30 (11) Participate in research studies as required by the office.
+31 (12) Enforce minimum attendance requirements of at least
+32 eighty-five percent (85%) of the days that the prekindergarten
+33 program of the eligible provider is offered to an eligible child, a
+34 limited eligibility child, or a child of a child care employee.
+35 (13) Inform the office that an eligible child, a limited eligibility
+36 child, or a child of a child care employee has withdrawn from the
+37 prekindergarten program of the eligible provider not later than
+38 five (5) days after the child is withdrawn.
+39 (14) That retroactive repayment to the state may be required or
+40 future payments may be adjusted as a result of the withdrawal of
+41 an eligible child, a limited eligibility child, or a child of a child
+42 care employee or changes in the law.
+2025 IN 366—LS 7233/DI 143
+
+4
+1 (15) Maintain records of participation by the family of an eligible
+2 child, a limited eligibility child, or a child of a child care
+3 employee in family engagement activities and submit records as
+4 required by the office.
+5 (16) Promote the social, emotional, and behavioral health of an
+6 eligible child, a limited eligibility child, or a child of a child care
+7 employee and eliminate or severely limit the use of expulsion,
+8 suspension, and other exclusionary discipline practices.
+9 (17) Use the exclusionary discipline practices described in
+10 subdivision (16) only as a last resort in extraordinary
+11 circumstances when there is a determination of a serious safety
+12 threat that cannot otherwise be reduced or eliminated by the
+13 provision of reasonable modifications.
+14 (18) Inform and receive approval from the office before the
+15 eligible provider expels, suspends, or uses other exclusionary
+16 discipline practices.
+17 (19) Assist a parent or guardian, upon request by the parent or
+18 guardian, in obtaining information from, referral to, or both
+19 information from and referral to, the public school that serves the
+20 attendance area in which the parent or guardian resides for an
+21 educational evaluation and determination of eligibility for special
+22 education services if developmental delays or reasons to suspect
+23 a disability are observed by the parent, guardian, or teacher of an
+24 eligible child, a limited eligibility child, or a child of a child care
+25 employee during the prekindergarten program year.
+26 SECTION 4. IC 12-17.2-7.2-7.8, AS AMENDED BY P.L.92-2024,
+27 SECTION 20, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2025]: Sec. 7.8. (a) Except as provided in section 15 of this
+29 chapter, the office shall make random onsite inspections each year, as
+30 determined necessary by the office, at the facility of:
+31 (1) an eligible provider that receives a prekindergarten voucher
+32 under this chapter; or
+33 (2) a potential eligible provider or existing eligible provider that
+34 receives a grant under section 7.4 of this chapter.
+35 (b) Except as provided in section 15 of this chapter, the office
+36 may determine that an eligible provider is not eligible to receive a
+37 prekindergarten voucher under the prekindergarten program or that a
+38 potential eligible provider or existing eligible provider is not eligible
+39 to receive a grant under section 7.4 of this chapter if the eligible
+40 provider or the potential eligible provider or existing eligible provider:
+41 (1) fails to comply with this chapter; or
+42 (2) refuses to allow, during normal business hours, the office or
+2025 IN 366—LS 7233/DI 143
+
+5
+1 an agent of the office to inspect the facility at which the eligible
+2 provider or potential eligible provider or existing eligible provider
+3 operates a child care program for eligible children, limited
+4 eligibility children, or children of child care employees.
+5 SECTION 5. IC 12-17.2-7.2-15 IS ADDED TO THE INDIANA
+6 CODE AS A NEW SECTION TO READ AS FOLLOWS
+7 [EFFECTIVE JULY 1, 2025]: Sec. 15. The department of education,
+8 in cooperation with the office, shall have all oversight and
+9 inspection responsibilities required under this chapter for a
+10 provider described in section 2(1)(B) of this chapter.
+11 SECTION 6. IC 20-19-3-36 IS ADDED TO THE INDIANA CODE
+12 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+13 1, 2025]: Sec. 36. (a) Not later than October 1, 2025, the secretary
+14 of education shall compile and prepare a report concerning the
+15 following:
+16 (1) The feasibility of offering the school bus driver safety
+17 education training course described in IC 20-27-8-10 at
+18 several regional locations.
+19 (2) Any other recommendations, as determined by the
+20 department, to address the school bus driver shortage.
+21 (b) The secretary shall submit the report described in subsection
+22 (a) to the general assembly in an electronic format under IC 5-14-6.
+23 (c) This section expires July 1, 2026.
+24 SECTION 7. IC 20-19-13 IS ADDED TO THE INDIANA CODE
+25 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+26 JULY 1, 2025]:
+27 Chapter 13. School Improvement Task Force
+28 Sec. 1. As used in this chapter, "task force" refers to the school
+29 improvement task force established by section 2 of this chapter.
+30 Sec. 2. The school improvement task force is established.
+31 Sec. 3. (a) The task force consists of the following nine (9)
+32 members:
+33 (1) The following members appointed by the speaker of the
+34 house of representatives:
+35 (A) Two (2) legislative members from the house majority.
+36 (B) One (1) legislative member from the house minority.
+37 (2) The following members appointed by the president pro
+38 tempore of the senate:
+39 (A) Two (2) legislative members from the senate majority.
+40 (B) One (1) legislative member from the senate minority.
+41 (C) One (1) member from the distressed unit appeal board
+42 (DUAB).
+2025 IN 366—LS 7233/DI 143
+
+6
+1 (3) The secretary of education or the secretary's designee.
+2 (4) One (1) member appointed by the governor from the state
+3 board of education.
+4 (b) One (1) member appointed under subsection (a)(1)(A) and
+5 one (1) member appointed under subsection (a)(2)(A) shall serve as
+6 co-chairs for the task force.
+7 (c) The task force shall meet at the call of the co-chairs.
+8 (d) Five (5) members of the task force constitute a quorum.
+9 (e) The affirmative votes of a majority of the members
+10 appointed to the task force are required for the task force to take
+11 action of any measure.
+12 Sec. 4. (a) The members appointed under section 3 of this
+13 chapter shall serve on the task force until the task force's
+14 expiration.
+15 (b) If a member appointed under section 3 of this chapter is
+16 unable to serve on the task force for the entirety of the task force's
+17 duration, the vacancy shall be filled by the appointing authority
+18 designated under section 3 of this chapter.
+19 Sec. 5. (a) Each member of the task force who is not a state
+20 employee is entitled to the minimum salary per diem provided by
+21 IC 4-10-11-2.1(b). The member is also entitled to reimbursement
+22 for mileage, traveling expenses as provided under IC 4-13-1-4, and
+23 other expenses actually incurred in connection with the member's
+24 duties as provided in the state policies and procedures established
+25 by the Indiana department of administration and approved by the
+26 budget agency.
+27 (b) Each member of the task force who is a state employee is
+28 entitled to reimbursement for traveling expenses as provided under
+29 IC 4-13-1-4 and other expenses actually incurred in connection
+30 with the member's duties as provided in the state policies and
+31 procedures established by the Indiana department of
+32 administration and approved by the budget agency.
+33 (c) Each member of the task force who is a member of the
+34 general assembly is entitled to receive the same per diem, mileage,
+35 and travel allowances paid to members of the general assembly
+36 serving on interim study committees created by the legislative
+37 council. Per diem, mileage, and travel allowances paid under this
+38 subsection shall be paid from appropriations made to the
+39 legislative council or the legislative services agency.
+40 (d) Expenses paid under subsections (a) and (b) shall be paid
+41 from appropriations made to the department.
+42 Sec. 6. (a) The task force shall do the following:
+2025 IN 366—LS 7233/DI 143
+
+7
+1 (1) Discuss and recommend solutions to aid schools that are
+2 consistently failing academically or financially.
+3 (2) Discuss and recommend solutions to increase the
+4 effectiveness of the distressed unit appeal board (DUAB).
+5 (3) Prepare a report regarding the items described in
+6 subdivisions (1) and (2) for the general assembly.
+7 (b) Not later than October 31, 2025, the task force shall submit
+8 the report required under subsection (a)(3) to the general assembly
+9 in an electronic format under IC 5-14-6.
+10 Sec. 7. The department shall staff the task force.
+11 Sec. 8. This chapter expires July 1, 2026.
+12 SECTION 8. IC 20-23-6-8, AS AMENDED BY P.L.140-2018,
+13 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2025]: Sec. 8. (a) Consolidated schools are under the control
+15 and management of the consolidated governing body created under this
+16 chapter, and a new consolidated school corporation comes into
+17 existence:
+18 (1) at the time specified in the resolutions provided in section 3,
+19 4, 5.5, or 12.5 of this chapter; or
+20 (2) if a time is not specified, at the following times:
+21 (A) If a protest has not been filed and the creation is
+22 accomplished by the adoption of a joint resolution following
+23 publication of notice as provided in section 3 or 5.5 of this
+24 chapter, thirty (30) days after the adoption of the joint
+25 resolution.
+26 (B) If the creation is accomplished after an election as
+27 provided in section 6 of this chapter, thirty (30) days after the
+28 election.
+29 (b) The members of the governing body shall:
+30 (1) take an oath to faithfully discharge the duties of office; and
+31 (2) meet at least five (5) days before the time the new
+32 consolidated school corporation comes into existence to organize.
+33 (c) The governing body shall meet to reorganize at the time
+34 provided in IC 20-26-4-1(b). At the organization or reorganization
+35 meeting, the members of the governing body shall elect the following:
+36 (1) A president.
+37 (2) A secretary.
+38 (3) A treasurer.
+39 (d) The treasurer, before starting the duties of the treasurer's office,
+40 shall execute a bond to the acceptance of the county auditor. The fee
+41 for the bond shall be paid from the operations fund of the consolidated
+42 school corporation. Any vacancy occurring in the membership in any
+2025 IN 366—LS 7233/DI 143
+
+8
+1 governing body shall be filled in the manner provided in IC 20-26-4-4.
+2 IC 20-23-4-30.
+3 (e) The members of the governing body shall receive compensation
+4 in the manner provided in IC 20-26-4-7.
+5 (f) The governing body of a consolidated school corporation may
+6 elect and appoint personnel it considers necessary.
+7 SECTION 9. IC 20-26-4-4 IS REPEALED [EFFECTIVE JULY 1,
+8 2025]. Sec. 4. If fewer candidates have been elected to the school board
+9 than there were members to be elected, the governing body shall
+10 determine not later than noon December 31 following the election
+11 which incumbent member or members continue to hold office under
+12 Article 15, Section 3 of the Constitution of the State of Indiana until a
+13 successor is elected and qualified. However, if a vacancy in the
+14 membership of a governing body occurs, whether the vacancy was of
+15 an elected or appointed member, the remaining members of the
+16 governing body shall by majority vote fill the vacancy by appointing a
+17 person from within the boundaries of the school corporation, with the
+18 residence and other qualifications provided for a regularly elected or
+19 appointed board member filling the membership, to serve for the term
+20 or the balance of the term. However, this subsection does not apply to
+21 a vacancy:
+22 (1) of a member who serves on a governing body in an ex officio
+23 capacity; or
+24 (2) a vacancy in an appointed board membership if a plan,
+25 resolution, or law under which the school corporation operates
+26 specifically provides for filling vacancies by the appointing
+27 authority.
+28 SECTION 10. IC 20-26-4-4.5, AS AMENDED BY P.L.233-2015,
+29 SECTION 95, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+30 JULY 1, 2025]: Sec. 4.5. (a) The definitions in IC 3-5-2 apply to this
+31 section.
+32 (b) If a vacancy in a school board office exists because of the death
+33 of a school board member, the remaining members of the governing
+34 body shall meet and select an individual to fill the vacancy after the
+35 secretary of the governing body receives notice of the death under
+36 IC 5-8-6 and in accordance with section 4 of this chapter.
+37 IC 20-23-4-30.
+38 SECTION 11. IC 20-26-5-4, AS AMENDED BY P.L.36-2024,
+39 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+40 JULY 1, 2025]: Sec. 4. (a) In carrying out the school purposes of a
+41 school corporation, the governing body acting on the school
+42 corporation's behalf has the following specific powers:
+2025 IN 366—LS 7233/DI 143
+
+9
+1 (1) In the name of the school corporation, to sue and be sued and
+2 to enter into contracts in matters permitted by applicable law.
+3 However, a governing body may not use funds received from the
+4 state to bring or join in an action against the state, unless the
+5 governing body is challenging an adverse decision by a state
+6 agency, board, or commission.
+7 (2) To take charge of, manage, and conduct the educational affairs
+8 of the school corporation and to establish, locate, and provide the
+9 necessary schools, school libraries, other libraries where
+10 permitted by law, other buildings, facilities, property, and
+11 equipment.
+12 (3) To appropriate from the school corporation's general fund
+13 (before January 1, 2019) or the school corporation's operations
+14 fund (after December 31, 2018) an amount, not to exceed the
+15 greater of three thousand dollars ($3,000) per budget year or one
+16 dollar ($1) per pupil, not to exceed twelve thousand five hundred
+17 dollars ($12,500), based on the school corporation's ADM of the
+18 previous year (as defined in IC 20-43-1-7) to promote the best
+19 interests of the school corporation through:
+20 (A) the purchase of meals, decorations, memorabilia, or
+21 awards;
+22 (B) provision for expenses incurred in interviewing job
+23 applicants; or
+24 (C) developing relations with other governmental units.
+25 (4) To do the following:
+26 (A) Acquire, construct, erect, maintain, hold, and contract for
+27 construction, erection, or maintenance of real estate, real estate
+28 improvements, or an interest in real estate or real estate
+29 improvements, as the governing body considers necessary for
+30 school purposes, including buildings, parts of buildings,
+31 additions to buildings, rooms, gymnasiums, auditoriums,
+32 playgrounds, playing and athletic fields, facilities for physical
+33 training, buildings for administrative, office, warehouse, repair
+34 activities, or housing school owned buses, landscaping, walks,
+35 drives, parking areas, roadways, easements and facilities for
+36 power, sewer, water, roadway, access, storm and surface
+37 water, drinking water, gas, electricity, other utilities and
+38 similar purposes, by purchase, either outright for cash (or
+39 under conditional sales or purchase money contracts providing
+40 for a retention of a security interest by the seller until payment
+41 is made or by notes where the contract, security retention, or
+42 note is permitted by applicable law), by exchange, by gift, by
+2025 IN 366—LS 7233/DI 143
+
+10
+1 devise, by eminent domain, by lease with or without option to
+2 purchase, or by lease under IC 20-47-2, IC 20-47-3, or
+3 IC 20-47-5.
+4 (B) Repair, remodel, remove, or demolish, or to contract for
+5 the repair, remodeling, removal, or demolition of the real
+6 estate, real estate improvements, or interest in the real estate
+7 or real estate improvements, as the governing body considers
+8 necessary for school purposes.
+9 (C) Provide for conservation measures through utility
+10 efficiency programs or under a guaranteed savings contract as
+11 described in IC 36-1-12.5.
+12 (5) To acquire personal property or an interest in personal
+13 property as the governing body considers necessary for school
+14 purposes, including buses, motor vehicles, equipment, apparatus,
+15 appliances, books, furniture, and supplies, either by cash purchase
+16 or under conditional sales or purchase money contracts providing
+17 for a security interest by the seller until payment is made or by
+18 notes where the contract, security, retention, or note is permitted
+19 by applicable law, by gift, by devise, by loan, or by lease with or
+20 without option to purchase and to repair, remodel, remove,
+21 relocate, and demolish the personal property. All purchases and
+22 contracts specified under the powers authorized under subdivision
+23 (4) and this subdivision are subject solely to applicable law
+24 relating to purchases and contracting by municipal corporations
+25 in general and to the supervisory control of state agencies as
+26 provided in section 6 of this chapter.
+27 (6) To sell or exchange real or personal property or interest in real
+28 or personal property that, in the opinion of the governing body, is
+29 not necessary for school purposes, in accordance with IC 20-26-7
+30 and IC 20-26-7.1, to demolish or otherwise dispose of the
+31 property if, in the opinion of the governing body, the property is
+32 not necessary for school purposes and is worthless, and to pay the
+33 expenses for the demolition or disposition.
+34 (7) Except as provided under subsections (c) and (d), to lease any
+35 school property for a rental that the governing body considers
+36 reasonable or to permit the free use of school property for:
+37 (A) civic or public purposes; or
+38 (B) the operation of a school age child care program for
+39 children who are at least five (5) years of age and less than
+40 fifteen (15) years of age that operates before or after the school
+41 day, or both, and during periods when school is not in session;
+42 if the school property continues to be used primarily for
+2025 IN 366—LS 7233/DI 143
+
+11
+1 classroom instruction by the school corporation, is not subject to
+2 closure under IC 20-26-7-47, and is not a covered school building
+3 that must be made available for lease or purchase under
+4 IC 20-26-7.1. Under this subdivision, the governing body may
+5 enter into a lease or use agreement with a nonprofit corporation,
+6 community service organization, or other governmental entity, if
+7 the corporation, organization, or other governmental entity will
+8 use the property to be leased for civic or public purposes or for a
+9 school age child care program. However, if payment for the
+10 property subject to a lease or use agreement is made from money
+11 in the school corporation's debt service fund, all proceeds from
+12 the lease or use agreement must be deposited in the school
+13 corporation's debt service fund so long as payment for the
+14 property has not been made. The governing body may, at the
+15 governing body's option, use the procedure specified in
+16 IC 36-1-11-10 in leasing property under this subdivision. If the
+17 school property is not being used primarily for classroom
+18 instruction or is subject to closure under IC 20-26-7-47, the
+19 governing body must first comply with IC 20-26-7 and
+20 IC 20-26-7.1 before leasing the school property under this
+21 subdivision.
+22 (8) To do the following:
+23 (A) Employ, contract for, and discharge superintendents,
+24 supervisors, principals, teachers, librarians, athletic coaches
+25 (whether or not they are otherwise employed by the school
+26 corporation and whether or not they are licensed under
+27 IC 20-28-5), business managers, superintendents of buildings
+28 and grounds, janitors, engineers, architects, physicians,
+29 dentists, nurses, accountants, teacher aides performing
+30 noninstructional duties, educational and other professional
+31 consultants, data processing and computer service for school
+32 purposes, including the making of schedules, the keeping and
+33 analyzing of grades and other student data, the keeping and
+34 preparing of warrants, payroll, and similar data where
+35 approved by the state board of accounts as provided below,
+36 and other personnel or services as the governing body
+37 considers necessary for school purposes.
+38 (B) Fix and pay the salaries and compensation of persons and
+39 services described in this subdivision that are consistent with
+40 IC 20-28-9-1.5.
+41 (C) Classify persons or services described in this subdivision
+42 and to adopt a compensation plan with a salary range that is
+2025 IN 366—LS 7233/DI 143
+
+12
+1 consistent with IC 20-28-9-1.5.
+2 (D) Determine the number of the persons or the amount of the
+3 services employed or contracted for as provided in this
+4 subdivision.
+5 (E) Determine the nature and extent of the duties of the
+6 persons described in this subdivision.
+7 The compensation, terms of employment, and discharge of
+8 teachers are, however, subject to and governed by the laws
+9 relating to employment, contracting, compensation, and discharge
+10 of teachers. The compensation, terms of employment, and
+11 discharge of bus drivers are subject to and governed by laws
+12 relating to employment, contracting, compensation, and discharge
+13 of bus drivers.
+14 (9) Notwithstanding the appropriation limitation in subdivision
+15 (3), when the governing body by resolution considers a trip by an
+16 employee of the school corporation or by a member of the
+17 governing body to be in the interest of the school corporation,
+18 including attending meetings, conferences, or examining
+19 equipment, buildings, and installation in other areas, to permit the
+20 employee to be absent in connection with the trip without any loss
+21 in pay and to reimburse the employee or the member the
+22 employee's or member's reasonable lodging and meal expenses
+23 and necessary transportation expenses. To pay teaching personnel
+24 for time spent in sponsoring and working with school related trips
+25 or activities.
+26 (10) Subject to IC 20-27-13, to transport children to and from
+27 school, when in the opinion of the governing body the
+28 transportation is necessary, including considerations for the safety
+29 of the children. The transportation must be otherwise in
+30 accordance with applicable law.
+31 (11) To provide a lunch program for a part or all of the students
+32 attending the schools of the school corporation, including the
+33 establishment of kitchens, kitchen facilities, kitchen equipment,
+34 lunch rooms, the hiring of the necessary personnel to operate the
+35 lunch program, and the purchase of material and supplies for the
+36 lunch program, charging students for the operational costs of the
+37 lunch program, fixing the price per meal or per food item. To
+38 operate the lunch program as an extracurricular activity, subject
+39 to the supervision of the governing body. To participate in a
+40 surplus commodity or lunch aid program.
+41 (12) To:
+42 (A) purchase curricular materials and to furnish curricular
+2025 IN 366—LS 7233/DI 143
+
+13
+1 materials without cost; and
+2 (B) assess and collect a reasonable fee for lost or significantly
+3 damaged curricular materials.
+4 (13) To accept students transferred from other school corporations
+5 and to transfer students to other school corporations in accordance
+6 with applicable law.
+7 (14) To make budgets, to appropriate funds, and to disburse the
+8 money of the school corporation in accordance with applicable
+9 law. To borrow money against current tax collections and
+10 otherwise to borrow money, in accordance with IC 20-48-1.
+11 (15) To purchase insurance or to establish and maintain a
+12 program of self-insurance relating to the liability of the school
+13 corporation or the school corporation's employees in connection
+14 with motor vehicles or property and for additional coverage to the
+15 extent permitted and in accordance with IC 34-13-3-20. To
+16 purchase additional insurance or to establish and maintain a
+17 program of self-insurance protecting the school corporation and
+18 members of the governing body, employees, contractors, or agents
+19 of the school corporation from liability, risk, accident, or loss
+20 related to school property, school contract, school or school
+21 related activity, including the purchase of insurance or the
+22 establishment and maintenance of a self-insurance program
+23 protecting persons described in this subdivision against false
+24 imprisonment, false arrest, libel, or slander for acts committed in
+25 the course of the persons' employment, protecting the school
+26 corporation for fire and extended coverage and other casualty
+27 risks to the extent of replacement cost, loss of use, and other
+28 insurable risks relating to property owned, leased, or held by the
+29 school corporation. In accordance with IC 20-26-17, to:
+30 (A) participate in a state employee health plan under
+31 IC 5-10-8-6.7;
+32 (B) purchase insurance; or
+33 (C) establish and maintain a program of self-insurance;
+34 to benefit school corporation employees, including accident,
+35 sickness, health, or dental coverage, provided that a plan of
+36 self-insurance must include an aggregate stop-loss provision.
+37 (16) To make all applications, to enter into all contracts, and to
+38 sign all documents necessary for the receipt of aid, money, or
+39 property from the state, the federal government, or from any other
+40 source.
+41 (17) To defend a member of the governing body or any employee
+42 of the school corporation in any suit arising out of the
+2025 IN 366—LS 7233/DI 143
+
+14
+1 performance of the member's or employee's duties for or
+2 employment with, the school corporation, if the governing body
+3 by resolution determined that the action was taken in good faith.
+4 To save any member or employee harmless from any liability,
+5 cost, or damage in connection with the performance, including the
+6 payment of legal fees, except where the liability, cost, or damage
+7 is predicated on or arises out of the bad faith of the member or
+8 employee, or is a claim or judgment based on the member's or
+9 employee's malfeasance in office or employment.
+10 (18) To prepare, make, enforce, amend, or repeal rules,
+11 regulations, and procedures:
+12 (A) for the government and management of the schools,
+13 property, facilities, and activities of the school corporation, the
+14 school corporation's agents, employees, and pupils and for the
+15 operation of the governing body; and
+16 (B) that may be designated by an appropriate title such as
+17 "policy handbook", "bylaws", or "rules and regulations".
+18 (19) To ratify and approve any action taken by a member of the
+19 governing body, an officer of the governing body, or an employee
+20 of the school corporation after the action is taken, if the action
+21 could have been approved in advance, and in connection with the
+22 action to pay the expense or compensation permitted under
+23 IC 20-26-1 through IC 20-26-5, IC 20-26-7, IC 20-26-12-1,
+24 IC 20-40-12, and IC 20-48-1 or any other law.
+25 (20) To exercise any other power and make any expenditure in
+26 carrying out the governing body's general powers and purposes
+27 provided in this chapter or in carrying out the powers delineated
+28 in this section which is reasonable from a business or educational
+29 standpoint in carrying out school purposes of the school
+30 corporation, including the acquisition of property or the
+31 employment or contracting for services, even though the power or
+32 expenditure is not specifically set out in this chapter. The specific
+33 powers set out in this section do not limit the general grant of
+34 powers provided in this chapter except where a limitation is set
+35 out in IC 20-26-1 through IC 20-26-5, IC 20-26-7, IC 20-40-12,
+36 IC 20-40-18 (after December 31, 2018), and IC 20-48-1 by
+37 specific language or by reference to other law.
+38 (b) A superintendent hired under subsection (a)(8):
+39 (1) is not required to hold a teacher's license under IC 20-28-5;
+40 and
+41 (2) is required preferred to have obtained at least a master's
+42 degree from an accredited postsecondary educational institution.
+2025 IN 366—LS 7233/DI 143
+
+15
+1 (c) The governing body acting on the school corporation's behalf
+2 may renew a lease or memorandum of understanding described in
+3 IC 20-26-7.1-3(d) with a nonprofit organization as described in
+4 IC 20-26-7.1-3(d).
+5 (d) The governing body acting on the school corporation's behalf
+6 may lease any school property for a rental to one (1) or both of the
+7 following:
+8 (1) The Indiana School for the Blind and Visually Impaired
+9 established by IC 20-21-2-1.
+10 (2) The Indiana School for the Deaf established by IC 20-22-2-1.
+11 This subsection expires June 30, 2030.
+12 SECTION 12. IC 20-26-5-12, AS AMENDED BY P.L.270-2019,
+13 SECTION 10, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2025]: Sec. 12. Except for IC 20-26-4-1 IC 20-26-4-4, and
+15 IC 20-26-4-5, the powers given each school corporation in IC 20-26-1
+16 through IC 20-26-5, IC 20-26-7, IC 20-40-12, and IC 20-48-1 and the
+17 limitations on those powers set out in IC 20-26-1 through IC 20-26-5,
+18 IC 20-26-7, IC 20-26-7.1, IC 20-40-12, and IC 20-48-1 may not be
+19 construed to limit the authority of the governing body given by any
+20 other statute or rule.
+21 SECTION 13. IC 20-26-5-36 IS REPEALED [EFFECTIVE JULY
+22 1, 2025]. Sec. 36. (a) Each school year, the governing body of a school
+23 corporation may spend an amount for remediation programs for
+24 students enrolled in kindergarten through grade 12 not to exceed one
+25 percent (1%) of the state tuition support that the school corporation
+26 receives for the school year.
+27 (b) A remediation program for any subset of students enrolled in
+28 kindergarten through grade 12 must be in writing and adopted at a
+29 public hearing of the governing body of the school corporation before
+30 the governing body may spend money for the remediation program.
+31 (c) After the governing body of a school corporation adopts a
+32 remediation program under subsection (b), the school corporation shall
+33 promptly file the adopted plan with the department. The department
+34 shall review a plan for a remediation program adopted by the governing
+35 body of a school corporation and may comment on the plan.
+36 SECTION 14. IC 20-26-7.1-5, AS AMENDED BY P.L.36-2024,
+37 SECTION 6, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+38 JULY 1, 2025]: Sec. 5. (a) If:
+39 (1) a covered school building is sold to a charter school or state
+40 educational institution under section 4 of this chapter; and
+41 (2) the charter school or state educational institution described in
+42 subdivision (1) no longer intends to use the covered school
+2025 IN 366—LS 7233/DI 143
+
+16
+1 building for the purposes described in section 4(l) of this chapter;
+2 the charter school or state educational institution shall offer to transfer
+3 the covered school building back to the school corporation that initially
+4 sold the covered school building to the charter school or state
+5 educational institution.
+6 (b) If a school corporation described in subsection (a) declines the
+7 offer to transfer a covered school building back to the school
+8 corporation, the charter school or state educational institution may sell
+9 or transfer the covered school building to a third party. If a charter
+10 school or state educational institution sells or transfers a covered
+11 school building to a third party under this subsection, the charter school
+12 or state educational institution must transfer an amount equal to the
+13 gain in the property minus the adjusted basis (including costs of
+14 improvements to the covered school building) to the school corporation
+15 that initially sold the covered school building to the charter school or
+16 state educational institution. Gain and adjusted basis shall be
+17 determined in the manner prescribed by the Internal Revenue Code and
+18 the applicable Internal Revenue Service regulations and guidelines.
+19 (c) A charter school or state educational institution that purchases
+20 a covered school building assumes total control of the covered school
+21 building and must maintain the covered school building, including
+22 utilities, insurance, maintenance, and repairs. Except as provided in
+23 subsection (d), in the event a:
+24 (1) charter school does not use the covered school building for
+25 classroom instruction; or
+26 (2) state educational institution does not use the covered school
+27 building for an academic purpose;
+28 within two (2) years after acquiring the covered school building, the
+29 covered school building shall revert to the school corporation, which
+30 may sell or otherwise dispose of the covered school building under
+31 IC 36-1-11.
+32 (d) In the event a:
+33 (1) charter school does not use the covered school building for
+34 classroom instruction; or
+35 (2) state educational institution does not use the covered
+36 school building for an academic purpose;
+37 as a result of being engaged in ongoing renovations for an acquired
+38 covered school building, within two (2) years after acquiring an
+39 occupancy permit for the covered school building, the covered
+40 school building shall revert to the school corporation, which may
+41 sell or otherwise dispose of the covered school building under
+42 IC 36-1-11.
+2025 IN 366—LS 7233/DI 143
+
+17
+1 SECTION 15. IC 20-26-11-5 IS REPEALED [EFFECTIVE JULY
+2 1, 2025]. Sec. 5. (a) The parents of any student, regardless of the
+3 student's age, or the student after the student has become eighteen (18)
+4 years of age may request a transfer from a school corporation in which
+5 the student has a legal settlement to a transferee school corporation in
+6 Indiana or another state if the student may be better accommodated in
+7 the public schools of the transferee corporation. Whether the student
+8 can be better accommodated depends on such matters as:
+9 (1) crowded conditions of the transferee or transferor corporation;
+10 and
+11 (2) curriculum offerings at the high school level that are important
+12 to the vocational or academic aspirations of the student.
+13 (b) The request for transfer must be made in writing to the transferor
+14 corporation, which shall immediately mail a copy to the transferee
+15 corporation. The request for transfer must be made at the times
+16 provided under rules adopted by the state board. The transfer is
+17 effected if both the transferee and the transferor corporations approve
+18 the transfer not more than thirty (30) days after that mailing. If the
+19 transferor school corporation fails to act on the transfer request within
+20 thirty (30) days after the request is received, the transfer is considered
+21 approved. The transfer is denied when either school corporation mails
+22 a written denial by certified mail to the requesting parents or student at
+23 their last known address.
+24 (c) If a request for transfer is denied under subsection (b), an appeal
+25 may be taken to the state board by the requesting parents or student, if
+26 commenced not more than ten (10) days after the denial. An appeal is
+27 commenced by mailing a notice of appeal by certified mail to the
+28 superintendent of each school corporation and the state board. The
+29 secretary of education shall develop forms for this purpose, and the
+30 transferor corporation shall assist the parents or student in the
+31 mechanics of commencing the appeal. An appeal hearing must comply
+32 with section 15 of this chapter.
+33 SECTION 16. IC 20-26-11-6, AS AMENDED BY P.L.162-2024,
+34 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+35 JULY 1, 2025]: Sec. 6. (a) A school corporation may accept a
+36 transferring student without approval of the transferor corporation.
+37 under section 5 of this chapter.
+38 (b) A transferee corporation may not require a parent or student
+39 requesting transfer to the school corporation to pay transfer tuition or
+40 any other fee associated with the transfer of the student.
+41 SECTION 17. IC 20-26-11-8.5 IS REPEALED [EFFECTIVE JULY
+42 1, 2025]. Sec. 8.5. With regard to the transfer of responsibility for
+2025 IN 366—LS 7233/DI 143
+
+18
+1 paying transfer tuition for certain students from the county to the
+2 school corporation of the student's legal settlement as described in
+3 IC 20-8.1-6.1-5 (as amended by P.L.36-1994, before its repeal, now
+4 codified at section 8 of this chapter), P.L.36-1994 does not affect:
+5 (1) rights or liabilities accrued;
+6 (2) penalties incurred;
+7 (3) crimes committed; or
+8 (4) proceedings begun;
+9 before July 1, 1995. Those rights, liabilities, penalties, crimes, and
+10 proceedings continue and shall be imposed and enforced under prior
+11 law as if P.L.36-1994 had not been enacted.
+12 SECTION 18. IC 20-26-11-12, AS AMENDED BY P.L.146-2008,
+13 SECTION 470, IS AMENDED TO READ AS FOLLOWS
+14 [EFFECTIVE JULY 1, 2025]: Sec. 12. (a) If a student is transferred
+15 under section 5 of this chapter from a school corporation in Indiana to
+16 a public school corporation in another state, the transferor corporation
+17 shall pay the transferee corporation the full tuition fee charged by the
+18 transferee corporation. However, the amount of the full tuition fee may
+19 not exceed the amount charged by the transferor corporation for the
+20 same class of school, or if the school does not have the same
+21 classification, the amount may not exceed the amount charged by the
+22 geographically nearest school corporation in Indiana that has the same
+23 classification.
+24 (b) If a child is:
+25 (1) placed by or with the consent of the department of child
+26 services in an out-of-state institution or other facility; and
+27 (2) provided all educational programs and services by a public
+28 school corporation in the state where the child is placed, whether
+29 at the facility, the public school, or another location;
+30 the department of child services shall pay to the public school
+31 corporation in which the child is enrolled, the amount of transfer tuition
+32 specified in subsection (c).
+33 (c) The transfer tuition for which the department of child services
+34 is obligated under subsection (b) is equal to the following:
+35 (1) The amount under a written agreement among the department
+36 of child services, the institution or other facility, and the
+37 governing body of the public school corporation in the other state
+38 that specifies the amount and method of computing transfer
+39 tuition.
+40 (2) The full tuition fee charged by the transferee corporation, if
+41 subdivision (1) does not apply. However, the amount of the full
+42 tuition fee must not exceed the amount charged by the transferor
+2025 IN 366—LS 7233/DI 143
+
+19
+1 corporation for the same class of school, or if the school does not
+2 have the same classification, the amount must not exceed the
+3 amount charged by the geographically nearest school corporation
+4 in Indiana that has the same classification.
+5 (d) If a child is:
+6 (1) placed by or with the consent of the department of child
+7 services in an out-of-state institution or other facility; and
+8 (2) provided:
+9 (A) onsite educational programs and services either through
+10 the facility's employees or by contract with another person or
+11 organization that is not a public school corporation; or
+12 (B) educational programs and services by a nonpublic school;
+13 the department of child services shall pay in an amount and in the
+14 manner specified in a written agreement between the department of
+15 child services and the institution or other facility.
+16 (e) For purposes of IC 4-13-2, an agreement described in subsection
+17 (c) or (d) shall not be treated as a contract.
+18 SECTION 19. IC 20-28-5-19.5, AS AMENDED BY P.L.243-2023,
+19 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+20 JULY 1, 2025]: Sec. 19.5. (a) Not later than July 1, 2024, the state
+21 board shall adopt rules under IC 4-22-2 to establish early childhood
+22 and elementary school teacher content area licenses and required
+23 endorsements that must, at a minimum, include the following:
+24 (1) An elementary mathematics specialist license.
+25 (2) One (1) or more of the following:
+26 (A) An elementary mathematics teacher license.
+27 (B) An elementary mathematics and science teacher license.
+28 (3) The required literacy endorsement established by the
+29 department under section 19.7 of this chapter.
+30 (b) To be eligible to receive an elementary mathematics specialist
+31 license under subsection (a)(1), an individual must meet the following:
+32 (1) Hold one (1) or more of the following:
+33 (A) A valid early childhood education license.
+34 (B) An elementary generalist license.
+35 (C) A middle school mathematics license.
+36 (D) A secondary mathematics license.
+37 (2) Have three (3) years of successful teaching experience that
+38 includes the teaching of mathematics.
+39 (3) Have completed graduate course work in the following areas:
+40 (A) Specialized content knowledge for teaching mathematics
+41 focused on the following:
+42 (i) Number concepts and operations.
+2025 IN 366—LS 7233/DI 143
+
+20
+1 (ii) Proportional reasoning.
+2 (iii) Algebra and functions.
+3 (iv) Geometry and measurement.
+4 (v) Data analysis and probability.
+5 (B) Mathematics pedagogical content knowledge focused on
+6 the following:
+7 (i) Teaching.
+8 (ii) Learners and learning.
+9 (iii) Curriculum and assessment.
+10 (C) Leadership knowledge and skills.
+11 (4) Have completed a supervised practicum that includes working
+12 with a range of elementary student learners and elementary school
+13 teachers, both novice and experienced, in a variety of professional
+14 development settings.
+15 (c) If the state board establishes an elementary mathematics teacher
+16 license under subsection (a)(2)(A), an individual must complete the
+17 following to be eligible to receive the license:
+18 (1) Course work in the area of specialized content knowledge for
+19 teaching mathematics, focused on the following:
+20 (A) Number concepts and operations.
+21 (B) Proportional reasoning.
+22 (C) Algebra and functions.
+23 (D) Geometry and measurement.
+24 (E) Data analysis and probability.
+25 (2) Course work in the area of pedagogical content knowledge in
+26 at least one (1) science, technology, engineering, or mathematics
+27 field, focused on the following:
+28 (A) Teaching.
+29 (B) Learners and learning.
+30 (C) Curriculum and assessment.
+31 (3) A supervised practicum that includes working with a range of
+32 elementary student learners and elementary school teachers, both
+33 novice and experienced, in a variety of professional development
+34 settings.
+35 (d) If the state board establishes an elementary mathematics and
+36 science teacher license under subsection (a)(2)(B), an individual must
+37 complete the following to be eligible to receive the license:
+38 (1) Course work in the area of specialized content knowledge for
+39 teaching mathematics, focused on the following:
+40 (A) Number concepts and operations.
+41 (B) Proportional reasoning.
+42 (C) Algebra and functions.
+2025 IN 366—LS 7233/DI 143
+
+21
+1 (D) Geometry and measurement.
+2 (E) Data analysis and probability.
+3 (2) Course work in the area of specialized content knowledge for
+4 teaching at least one (1) of the following:
+5 (A) Biology.
+6 (B) Chemistry.
+7 (C) Earth and atmospheric sciences.
+8 (D) Physics.
+9 (3) Course work in the area of pedagogical content knowledge in
+10 at least one (1) science, technology, engineering, or mathematics
+11 field, focused on the following:
+12 (A) Teaching.
+13 (B) Learners and learning.
+14 (C) Curriculum and assessment.
+15 (4) A supervised practicum that includes working with a range of
+16 elementary student learners and elementary school teachers, both
+17 novice and experienced, in a variety of professional development
+18 settings.
+19 (e) To be eligible to receive the required literacy endorsement under
+20 subsection (a)(3), an individual must satisfy the requirements set forth
+21 in section 19.7 of this chapter.
+22 (f) The department shall develop an incentive program to:
+23 (1) assist teachers who pursue a content area license under this
+24 section; and
+25 (2) reward teachers who:
+26 (A) earn a content area license; or
+27 (B) earn a required literacy endorsement under this section; or
+28 (C) demonstrate proficiency by passing the written
+29 examination or alternative assessment described in section
+30 19.7(c)(2) of this chapter.
+31 The department shall require that the reward amount be
+32 distributed to a teacher by the teacher's school district. The
+33 department shall make recommendations to the general assembly in an
+34 electronic format under IC 5-14-6 regarding ways to accomplish the
+35 goals described in this subsection.
+36 SECTION 20. IC 20-28-5-19.7, AS AMENDED BY THE
+37 TECHNICAL CORRECTIONS BILL OF THE 2025 GENERAL
+38 ASSEMBLY, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+39 JULY 1, 2025]: Sec. 19.7. (a) Not later than July 1, 2024, the state
+40 board shall establish and require a literacy endorsement for individuals
+41 first licensed after June 30, 2025, to teach a content area involving
+42 literacy instruction, including special education, in prekindergarten
+2025 IN 366—LS 7233/DI 143
+
+22
+1 through grade 5.
+2 (b) Except as provided in section 19.8(a) 19.8 of this chapter,
+3 beginning July 1, 2027, the department may not renew a practitioner
+4 license or an accomplished practitioner license, or a comparable license
+5 under prior rules, issued to an individual who, based on the content
+6 area for which the individual is licensed, including special education,
+7 provides literacy instruction to students in prekindergarten through
+8 grade 5 unless the individual receives a literacy endorsement under this
+9 section.
+10 (c) To be eligible to receive a literacy endorsement, an individual
+11 must meet the following:
+12 (1) Complete eighty (80) hours of evidence based professional
+13 development that is:
+14 (A) aligned to the science of reading;
+15 (B) provided by an organization that is:
+16 (i) accredited by the International Dyslexia Association; or
+17 (ii) aligned with Knowledge and Practice Standards for
+18 Teachers of Reading (KPS) as determined by the
+19 department; or
+20 (C) approved by the department.
+21 (2) Demonstrate proficiency in scientifically based reading
+22 instruction skills aligned to the science of reading on by:
+23 (A) passing a written examination; or through
+24 (B) completing other procedures prescribed by the department
+25 in accordance with this section.
+26 (d) The eighty (80) hours of evidence based professional
+27 development required under subsection (c)(1) must provide
+28 individualized and on demand support. The evidence based
+29 professional development required under subsection (c)(1) must:
+30 (1) promote explicit, systematic, and cumulative instruction as the
+31 primary approach to literacy instruction;
+32 (2) align with both word recognition and language
+33 comprehension;
+34 (3) promote an understanding of how language, reading, and
+35 writing relate to each other;
+36 (4) promote strategies for differentiated instruction for:
+37 (A) students with:
+38 (i) reading difficulties; or
+39 (ii) disabilities; and
+40 (B) English language learners;
+41 (5) focus on phonemic awareness, phonics, fluency, vocabulary,
+42 and comprehension; and
+2025 IN 366—LS 7233/DI 143
+
+23
+1 (6) allow participants to implement the strategies into a classroom
+2 environment with the opportunity for feedback throughout the
+3 professional development experience.
+4 (e) The written examination required under subsection (c)(2) shall
+5 ensure the individual demonstrates the ability to:
+6 (1) effectively teach foundational reading skills, phonemic
+7 awareness, phonics, fluency, vocabulary, and comprehension;
+8 (2) implement reading instruction using high quality instructional
+9 materials aligned to the science of reading; and
+10 (3) provide effective instruction and interventions for students
+11 with reading deficiencies.
+12 (f) The department shall approve and provide the evidence based
+13 professional development necessary for an individual to receive a
+14 literacy endorsement under this section.
+15 (g) The department shall establish the procedure for an existing
+16 teacher to add the literacy endorsement established under this section
+17 to the teacher's license.
+18 (h) The state board shall adopt rules under IC 4-22-2 to do the
+19 following:
+20 (1) Adopt, validate, and implement the examination or other
+21 procedures required by subsection (c)(2).
+22 (2) Establish examination scores indicating proficiency.
+23 (3) Otherwise carry out the purposes of this section.
+24 SECTION 21. IC 20-28-8-6, AS AMENDED BY P.L.115-2024,
+25 SECTION 5, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+26 JULY 1, 2025]: Sec. 6. (a) A contract entered into by a governing body
+27 and its superintendent is subject to the following conditions:
+28 (1) If the superintendent holds a license under IC 20-28-5, the
+29 basic contract must be in the form of the regular teacher's
+30 contract.
+31 (2) (1) The contract may be altered or rescinded for a new one at
+32 any time by mutual consent of the governing body and the
+33 superintendent. The consent of both parties must be in writing and
+34 must be expressed in a manner consistent with this section and
+35 section 7 of this chapter.
+36 (3) (2) If the superintendent holds a license under IC 20-28-5, the
+37 rights of a superintendent as a teacher under any other law are not
+38 affected by the contract. However, if a right of a superintendent
+39 as a teacher under any other law conflicts with the conditions
+40 under subsection (b), subsection (b) governs.
+41 (4) (3) For a contract entered into or renewed after June 30, 2017,
+42 the conditions set forth under subsection (b).
+2025 IN 366—LS 7233/DI 143
+
+24
+1 (b) This subsection applies to contracts entered into or renewed after
+2 June 30, 2017. A contract entered into by a governing body and its
+3 superintendent is subject to the following conditions:
+4 (1) The contract must be for a term of at least one (1) year and not
+5 more than three (3) years. However, a contract may be extended
+6 for not more than an additional five (5) years beyond the term of
+7 the original contract.
+8 (2) If the contract contains a provision that establishes an amount
+9 the governing body must pay to the superintendent to buy out the
+10 contract, the amount may not be more than an amount equal to the
+11 lesser of:
+12 (A) the superintendent's salary for any one (1) year under the
+13 contract; or
+14 (B) two hundred fifty thousand dollars ($250,000).
+15 A superintendent's salary under clause (A) does not include
+16 benefits or any other forms of compensation that the
+17 superintendent receives as payment under the contract other than
+18 the superintendent's salary.
+19 (c) This subsection applies to a governing body in which at least two
+20 (2) members are elected. After June 30, 2021, a governing body may
+21 not enter into a contract with a superintendent under this section on or
+22 after the date of the election for two (2) or more members of the
+23 governing body until January 1 of the year immediately following the
+24 year of the election. However, this subsection does not apply if:
+25 (1) the membership of the governing body does not change as a
+26 result of the particular election; or
+27 (2) only one (1) new member is elected to the governing body.
+28 SECTION 22. IC 20-28-11.5-4, AS AMENDED BY P.L.200-2023,
+29 SECTION 18, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+30 JULY 1, 2025]: Sec. 4. (a) Each school corporation shall develop or
+31 adopt a plan for annual performance evaluations for each certificated
+32 employee. A plan must include performance evaluations for all
+33 certificated employees, conducted at least annually.
+34 (b) A plan under this section must include an annual designation of
+35 each certificated employee in one (1) of the following rating categories:
+36 (1) Highly effective.
+37 (2) Effective.
+38 (3) Improvement necessary.
+39 (4) Ineffective.
+40 The requirements for designation in each rating category must be
+41 determined by the school corporation.
+42 (c) The plan must:
+2025 IN 366—LS 7233/DI 143
+
+25
+1 (1) be in writing; and
+2 (2) be explained to the governing body in a public meeting;
+3 before the evaluations are conducted. Before explaining the plan to the
+4 governing body, the superintendent of the school corporation shall
+5 discuss the plan with teachers or the teachers' representative, if there
+6 is one. This discussion is not subject to the open door law (IC
+7 5-14-1.5). The plan is not subject to bargaining.
+8 (d) The evaluator shall discuss the evaluation with the certificated
+9 employee.
+10 (e) After a school corporation has assigned an evaluator to perform
+11 a certificated employee's evaluation, the certificated employee may
+12 request the school corporation to assign an evaluator other than the
+13 evaluator assigned to perform the certificated employee's evaluation.
+14 SECTION 23. IC 20-29-5-7 IS REPEALED [EFFECTIVE JULY 1,
+15 2025]. Sec. 7. (a) This section does not apply to the bargaining team for
+16 the exclusive representative.
+17 (b) The percentage of teacher positions the exclusive representative
+18 may appoint to serve on a statutory or locally created district wide
+19 committee may not exceed the percentage of teachers in the school
+20 corporation who are members of the exclusive representative. If
+21 multiplying the number of teacher positions on the committee by the
+22 percentage of teachers in the school corporation who are members of
+23 the exclusive representative does not produce a whole number, the
+24 product must be rounded up to the nearest whole number. The
+25 percentage of positions applies to the number of teacher positions on
+26 a committee and not to the total number of positions on a committee.
+27 (c) The percentage of teacher positions the exclusive representative
+28 may appoint to serve on a statutory or locally created school wide
+29 committee may not exceed the percentage of teachers in the school who
+30 are members of the exclusive representative. If multiplying the number
+31 of teacher positions on the committee by the percentage of teachers in
+32 the school who are members of the exclusive representative does not
+33 produce a whole number, the product must be rounded up to the nearest
+34 whole number. The percentage of positions applies to the number of
+35 teacher positions on a committee and not to the total number of
+36 positions on a committee.
+37 (d) A committee to which this section applies may not address
+38 subjects of bargaining under this article. A school employer's
+39 appointment of a teacher to a committee is not an unfair practice as it
+40 relates to the appointment of the teacher committee members.
+41 (e) By September 15 of each school year, the local president or other
+42 officer or designee of the exclusive representative shall certify by
+2025 IN 366—LS 7233/DI 143
+
+26
+1 affidavit to the school employer the number of teachers in each school
+2 and in the entire school corporation who are members of the exclusive
+3 representative.
+4 (f) By October 1 of each school year, the school employer shall
+5 provide the board with a copy of the affidavit submitted to the school
+6 employer under subsection (e). The board shall compile information
+7 included in the affidavit from each school corporation and post the
+8 information on the board's Internet web site. The information posted by
+9 the board under this subsection may only include aggregate data for
+10 each school corporation and may not include any information that
+11 would identify a particular school employee.
+12 SECTION 24. IC 20-49-4-13, AS AMENDED BY P.L.189-2023,
+13 SECTION 48, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2025]: Sec. 13. An advance to a school corporation or charter
+15 school for any school building construction program may not exceed
+16 the greater of the following:
+17 (1) Fifteen Eighteen million dollars ($15,000,000).
+18 ($18,000,000).
+19 (2) The product of fifteen eighteen thousand dollars ($15,000)
+20 ($18,000) multiplied by the number of students accommodated as
+21 a result of the school building construction program.
+22 However, if a school corporation or charter school has sustained loss
+23 by disaster, this limitation may be waived by the state board after
+24 consulting with the department and the budget agency.
+25 SECTION 25. [EFFECTIVE UPON PASSAGE] (a) The office of
+26 the secretary of family and social services established by
+27 IC 12-8-1.5-1 shall request approval from the United States
+28 Department of Health and Human Services to include:
+29 (1) a public school (as defined in IC 20-18-2-15); and
+30 (2) a charter school (as defined in IC 20-24-1-4);
+31 in the state plan for the federal Child Care and Development Fund
+32 voucher program (as defined in IC 12-14-31-1).
+33 (b) This SECTION expires July 1, 2026.
+34 SECTION 26. An emergency is declared for this act.
+2025 IN 366—LS 7233/DI 143
