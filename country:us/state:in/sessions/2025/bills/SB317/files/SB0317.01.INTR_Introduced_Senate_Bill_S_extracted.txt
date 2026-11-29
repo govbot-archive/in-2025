@@ -1,0 +1,1012 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 317
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 16-18-2-52.5; IC 16-21; IC 24-4.5-5-104;
+IC 24-5-24.8; IC 28-9; IC 32-28-16; IC 32-33-22; IC 34-25-1-1.5;
+IC 34-55-9.
+Synopsis: Health care debt and costs. Adds to the Indiana Code a new
+chapter that requires hospitals to do the following: (1) For any charges
+for health care services provided to a person after June 30, 2025, offer
+the person the opportunity to pay the charges through a payment plan
+that satisfies certain requirements. (2) Develop a written notice about
+any charity care program operated by the hospital, provide the notice
+to patients at the point of service, and conspicuously post the notice in
+specified areas. (3) Requires a hospital that reports an annual gross
+patient revenue of at least $20,000,000 to do the following: (A) Before
+billing a person for any emergency or medically necessary health care
+services provided to the person, offer to determine whether a person is
+eligible for any charity care program operated by the hospital. (B) If the
+hospital determines that person is eligible for the hospital's charity care
+program, offer to enroll the person in the program. (4) Prohibits a
+hospital that reports an annual gross patient revenue of at least
+$20,000,000 from billing a person for any emergency or medically
+necessary health care services that the hospital has provided to the
+person unless the hospital first communicates to the person a good faith
+estimate of the person's out-of-pocket costs for the services. Provides
+that the unpaid earnings of a consumer who resides in Indiana may not
+be attached by garnishment in satisfaction of: (1) any amount of health
+care debt owed or alleged to be owed by the consumer; or (2) in an
+action against the consumer in which a judgment has been entered, any
+amount of the judgment that represents health care debt determined to
+be owed by the consumer. Prohibits: (1) a health care provider; or (2)
+a third party furnisher of consumer information; from reporting or
+(Continued next page)
+Effective: Upon passage; July 1, 2025.
+Qaddoura, Charbonneau
+January 13, 2025, read first time and referred to Committee on Health and Provider
+Services.
+2025 IN 317—LS 7017/DI 101
+
+Digest Continued
+furnishing to a consumer reporting agency any information related to
+the health care debt of an eligible consumer (defined as a consumer
+who has a household income of not more than 500% of the federal
+poverty level). Provides that if information related to health care debt
+of an eligible consumer is reported to a consumer reporting agency in
+violation of these provisions: (1) the eligible consumer is relieved from
+any liability to pay the amount reported; and (2) the health care
+provider and any third party furnisher engaged by the health care
+provider may not collect or attempt to collect the amount reported.
+Requires a consumer reporting agency, upon request from an eligible
+consumer, to delete any record of health care debt that is maintained in
+the eligible consumer's file and reported or furnished in violation of
+these provisions. Prohibits a health care provider from: (1) charging or
+collecting interest on the unpaid balances of health care debt at an
+annual rate that exceeds 3%; or (2) initiating any delinquent account
+action with respect to health care debt during the pendency of an
+appeal by the consumer for the denial of insurance or other third party
+coverage. Provides that a person that violates these provisions commits
+a deceptive act that is actionable only by the attorney general under the
+Indiana statute concerning deceptive consumer sales. Amends the
+statute concerning adverse claims against deposit accounts to prohibit
+a depository financial institution that receives notice of an adverse
+claim based on health care debt owed or alleged to be owed by a
+consumer from: (1) recognizing the adverse claim in any manner; or (2)
+placing a hold on, or otherwise restricting withdrawal of funds from, a
+deposit account in which the consumer has an interest. Provides that:
+(1) any amount of health care debt owed or alleged to be owed by a
+consumer; or (2) in an action against a consumer in which a judgment
+has been entered, any amount of the judgment that represents health
+care debt determined to be owed by the consumer; does not constitute
+a lien against the consumer's principal residence or against certain
+personal property of the consumer. Provides that in any action filed in
+Indiana for the recovery of health care debt owed or alleged to be owed
+by a consumer, the court does not have and shall not entertain
+jurisdiction in any: (1) action of attachment against the real or personal
+property of the consumer; or (2) action of garnishment. Provides that
+in any action filed in Indiana for the recovery of health care debt owed
+or alleged to be owed by a consumer, the principal residence of the
+consumer is not liable to judgment or attachment or to be sold on
+execution against the consumer.
+22002255 IINN 331177——LLSS 77001177//DDII 110011
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 317
+A BILL FOR AN ACT to amend the Indiana Code concerning trade
+regulation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 16-18-2-52.5 IS AMENDED TO READ AS
+2 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 52.5. (a) "Charity care",
+3 for purposes of IC 16-21-6, IC 16-21-6.1, and IC 16-21-9, means the
+4 unreimbursed cost to a hospital of providing, funding, or otherwise
+5 financially supporting health care services:
+6 (1) to a person classified by the hospital as financially indigent or
+7 medically indigent on an inpatient or outpatient basis; and
+8 (2) to financially indigent patients through other nonprofit or
+9 public outpatient clinics, hospitals, or health care organizations.
+10 (b) As used in this section, "financially indigent" means an
+11 uninsured or underinsured person who is accepted for care with no
+12 obligation or a discounted obligation to pay for the services rendered
+13 based on the hospital's financial criteria and procedure used to
+14 determine if a patient is eligible for charity care. The criteria and
+15 procedure must include income levels and means testing indexed to the
+2025 IN 317—LS 7017/DI 101
+
+2
+1 federal poverty guidelines. A hospital may determine that a person is
+2 financially or medically indigent under the hospital's eligibility system
+3 after health care services are provided.
+4 (c) As used in this section, "medically indigent" means a person
+5 whose medical or hospital bills after payment by third party payors
+6 exceed a specified percentage of the patient's annual gross income as
+7 determined in accordance with the hospital's eligibility system, and
+8 who is financially unable to pay the remaining bill.
+9 SECTION 2. IC 16-21-6.1 IS ADDED TO THE INDIANA CODE
+10 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]:
+12 Chapter 6.1. Hospitals' Billing Practices and Financial
+13 Disclosures to Patients
+14 Sec. 1. (a) This section applies to health care services provided
+15 to a person by a hospital after June 30, 2025.
+16 (b) With respect to any bill that:
+17 (1) includes charges for health care services provided to a
+18 person by a hospital; and
+19 (2) is submitted to that person for payment;
+20 a hospital shall offer the person the opportunity to pay the listed
+21 charges through a payment plan that satisfies the requirements set
+22 forth in this section.
+23 (c) A hospital's offer under subsection (b) must:
+24 (1) be in writing and communicated in plain language;
+25 (2) include instructions for how the person may enter into a
+26 payment plan; and
+27 (3) if the offer is included in the bill for the charges to which
+28 the offer pertains, be printed in prominent type on the front
+29 of the first page of the bill.
+30 (d) A hospital may provide a person the offer required by
+31 subsection (b):
+32 (1) in a writing delivered to the person;
+33 (2) by electronic mail; or
+34 (3) through a mobile application or another Internet based
+35 method, if available;
+36 according to the person's expressed preference for
+37 communications.
+38 (e) If a person accepts a hospital's offer to enter into a payment
+39 plan under this section, the hospital shall provide, in the manner
+40 described in subsection (d), a written copy of the payment plan to
+41 the person not later than five (5) business days after the payment
+42 plan is executed by both parties. The plan must prominently
+2025 IN 317—LS 7017/DI 101
+
+3
+1 disclose:
+2 (1) subject to IC 24-5-24.8-12(b)(1), the rate of any interest
+3 that will be applied to unpaid balances under the plan; and
+4 (2) the date by which the account will be paid in full, assuming
+5 that all scheduled payments will be made when due.
+6 A person is not required to make a payment under the payment
+7 plan until a written copy of the payment plan has been provided to
+8 the person under this section in the manner described in subsection
+9 (d).
+10 (f) A hospital's payment plan under this section must satisfy the
+11 following:
+12 (1) The payment plan must allow payments to be made over
+13 a period of at least twenty-four (24) months.
+14 (2) The amount of any one (1) monthly payment may not
+15 exceed five percent (5%) of the person's gross monthly
+16 household income.
+17 (3) The first payment under the plan may not be due before
+18 ninety (90) days have elapsed from the latest date of service
+19 for the health care services to which the payment plan
+20 pertains.
+21 (4) Payments under the plan must be suspended without
+22 penalty during the pendency of any appeal by the person for
+23 the denial of insurance or other third party coverage for the
+24 health care services to which the payment plan pertains.
+25 Sec. 2. A hospital shall develop a written notice about any
+26 charity care program operated by the hospital and about the
+27 procedures by which a person may apply for any such charity care
+28 program. The notice must be in English and, to the extent
+29 practicable, in any other prevalent language used in the
+30 communities served by the hospital. The notice must be:
+31 (1) provided to a person at the time the person receives health
+32 care services, to the extent practicable; and
+33 (2) conspicuously posted in the following areas:
+34 (A) The general waiting area.
+35 (B) The waiting area for emergency services.
+36 (C) The business office.
+37 (D) Any other area that the hospital considers an
+38 appropriate area in which to provide notice of a charity
+39 care program.
+40 Sec. 3. (a) This section applies to:
+41 (1) a hospital that had gross patient revenue of at least twenty
+42 million dollars ($20,000,000) during the hospital's
+2025 IN 317—LS 7017/DI 101
+
+4
+1 immediately preceding fiscal year, as reported to the state
+2 department under IC 16-21-6-3; and
+3 (2) emergency or medically necessary health care services
+4 provided to a person by the hospital after June 30, 2025.
+5 (b) As used in this section, "gross patient revenue" has the
+6 meaning set forth in IC 16-21-6-1.
+7 (c) Before billing a person for any emergency or medically
+8 necessary health care services provided to the person, a hospital to
+9 which this section applies shall offer to determine whether the
+10 person is eligible for any charity care program operated by the
+11 hospital. If the person consents in writing to the hospital's offer, the
+12 hospital shall:
+13 (1) make the determination in accordance with the hospital's
+14 financial criteria and procedures used to determine a person's
+15 eligibility for the hospital's charity care program, including
+16 the use of income levels and means testing indexed to the
+17 federal poverty guidelines, as described in IC 16-18-2-52.5(b);
+18 and
+19 (2) provide to the person written notice of the determination
+20 in accordance with subsection (d) not later than fourteen (14)
+21 days after the person's written consent under this subsection.
+22 (d) After determining whether a person is eligible for the
+23 hospital's charity care program under subsection (c), the hospital
+24 shall provide to the person written notice of the determination. A
+25 notice under this section must include the following:
+26 (1) A statement notifying the person as to whether the person
+27 is eligible for the hospital's charity care program.
+28 (2) If the hospital has determined that the person is eligible
+29 for the hospital's charity care program, an offer to enroll the
+30 person in the program to the extent the hospital is able to do
+31 so under any:
+32 (A) funding limits;
+33 (B) enrollment limits; or
+34 (C) other limits, caps, or restrictions;
+35 applicable to the program at the time of the person's
+36 enrollment.
+37 (3) Instructions for how the person may enroll in the
+38 program.
+39 (e) A hospital may provide notice to a person under subsection
+40 (d):
+41 (1) in a writing delivered to the person;
+42 (2) by electronic mail; or
+2025 IN 317—LS 7017/DI 101
+
+5
+1 (3) through a mobile application or another Internet based
+2 method, if available;
+3 according to the preference expressed by the person to whom
+4 emergency or medically necessary health care services have been
+5 provided.
+6 Sec. 4. (a) This section applies to:
+7 (1) a hospital that had gross patient revenue of at least twenty
+8 million dollars ($20,000,000) during the hospital's
+9 immediately preceding fiscal year, as reported to the state
+10 department under IC 16-21-6-3; and
+11 (2) emergency or medically necessary health care services
+12 provided to a person by the hospital after June 30, 2025.
+13 (b) As used in this section, "gross patient revenue" has the
+14 meaning set forth in IC 16-21-6-1.
+15 (c) A hospital may not bill a person for any emergency or
+16 medically necessary health care services that the hospital has
+17 provided to the person unless the hospital first communicates to
+18 the person a good faith estimate of the person's out-of-pocket costs
+19 for the services after any expected payments or discounts from the
+20 following have been applied to the total charges for the services
+21 provided:
+22 (1) Any charity care program:
+23 (A) operated by the hospital; and
+24 (B) with respect to which the person has been:
+25 (i) determined to be eligible for; and
+26 (ii) enrolled in;
+27 under section 3 of this chapter.
+28 (2) A third party payor, including:
+29 (A) Medicare;
+30 (B) Medicaid or any other federal, state, or local indigent
+31 health care program, eligibility for which is based on
+32 financial need; or
+33 (C) commercial insurance;
+34 (d) A hospital may provide the good faith estimate required by
+35 this section:
+36 (1) in a writing delivered to the person;
+37 (2) by electronic mail; or
+38 (3) through a mobile application or another Internet based
+39 method, if available;
+40 according to the preference expressed by the person to whom
+41 health care services have been provided.
+42 (e) The good faith estimate required by this section after health
+2025 IN 317—LS 7017/DI 101
+
+6
+1 care services have been provided is separate from, and in addition
+2 to, any good faith estimate requested by an individual under
+3 IC 27-1-46 before nonemergency health care services are provided
+4 to the individual.
+5 SECTION 3. IC 16-21-9-7, AS AMENDED BY P.L.6-2012,
+6 SECTION 115, IS AMENDED TO READ AS FOLLOWS
+7 [EFFECTIVE JULY 1, 2025]: Sec. 7. (a) Each nonprofit hospital shall
+8 prepare an annual report of the community benefits plan. The report
+9 must include, in addition to the community benefits plan itself, the
+10 following background information:
+11 (1) The hospital's mission statement.
+12 (2) A disclosure of the health care needs of the community that
+13 were considered in developing the hospital's community benefits
+14 plan.
+15 (3) A disclosure of the amount and types of community benefits
+16 actually provided, including charity care. Charity care must be
+17 reported as a separate item from other community benefits.
+18 (b) Each nonprofit hospital shall annually file a report of the
+19 community benefits plan with the state department. For a hospital's
+20 fiscal year that ends before July 1, 2011, the report must be filed not
+21 later than one hundred twenty (120) days after the close of the
+22 hospital's fiscal year. For a hospital's fiscal year that ends after June 30,
+23 2011, the report must be filed at the same time the nonprofit hospital
+24 files its annual return described under Section 6033 of the Internal
+25 Revenue Code that is timely filed under Section 6072(e) of the Internal
+26 Revenue Code, including any applicable extension authorized under
+27 Section 6081 of the Internal Revenue Code.
+28 (c) Each nonprofit hospital shall prepare a statement that notifies the
+29 public that the annual report of the community benefits plan is:
+30 (1) public information;
+31 (2) filed with the state department; and
+32 (3) available to the public on request from the state department.
+33 This statement shall be posted in prominent places throughout the
+34 hospital, including the emergency room waiting area and the
+35 admissions office waiting area. The statement shall also be printed in
+36 the hospital patient guide or other material that provides the patient
+37 with information about the admissions criteria of the hospital.
+38 (d) Each nonprofit hospital shall develop, provide, and post a
+39 written notice about any charity care program operated by the hospital
+40 and how to apply for charity care. The notice must be in appropriate
+41 languages if possible. The notice must also be conspicuously posted in
+42 the following areas:
+2025 IN 317—LS 7017/DI 101
+
+7
+1 (1) The general waiting area.
+2 (2) The waiting area for emergency services.
+3 (3) The business office.
+4 (4) Any other area that the hospital considers an appropriate area
+5 in which to provide notice of a charity care program. in
+6 accordance with IC 16-21-6.1-2.
+7 SECTION 4. IC 24-4.5-5-104 IS AMENDED TO READ AS
+8 FOLLOWS [EFFECTIVE UPON PASSAGE]: Sec. 104. No
+9 Garnishment Before Judgment — (1) As used in this section,
+10 "consumer" means an individual whose principal residence is in
+11 Indiana. The term includes the following:
+12 (a) A protected consumer (as defined in IC 24-5-24.5-4).
+13 (b) A representative acting on behalf of a protected consumer
+14 (as defined in IC 24-5-24.5-4).
+15 (2) As used in this section, "health care debt" means an
+16 obligation or an alleged obligation of a consumer to pay an amount
+17 related to the receipt of health care services, products, or devices
+18 provided to a person by a health care provider. The term does not
+19 include debt charged to a credit card unless the credit card is
+20 issued under:
+21 (a) an open-end plan; or
+22 (b) a closed-end plan;
+23 offered specifically for the payment of health care services,
+24 products, or devices provided to a person.
+25 (3) As used in this section, "health care provider" means:
+26 (a) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+27 (b) a provider of ambulance services (as defined in
+28 IC 16-18-2-13.4).
+29 The term includes an affiliate, officer, agent, or employee of a
+30 person described in subdivision (a) or (b).
+31 (4) Notwithstanding any other law, the unpaid earnings of a
+32 consumer may not, at any time, be attached by garnishment or like
+33 proceedings in satisfaction of:
+34 (a) any amount of health care debt owed or alleged to be owed
+35 by the consumer; or
+36 (b) in an action against the consumer in which a judgment has
+37 been entered, any amount of the judgment that represents
+38 health care debt determined to be owed by the consumer.
+39 (5) Prior to entry of judgment in an action against the debtor, no a
+40 creditor may not attach unpaid earnings of the debtor by garnishment
+41 or like proceedings.
+42 SECTION 5. IC 24-5-24.8 IS ADDED TO THE INDIANA CODE
+2025 IN 317—LS 7017/DI 101
+
+8
+1 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2025]:
+3 Chapter 24.8. Prohibitions Concerning Health Care Debt
+4 Sec. 1. As used in this chapter, "affiliate" means any person who
+5 directly or indirectly:
+6 (1) controls;
+7 (2) is controlled by; or
+8 (3) is under the common control of;
+9 another person.
+10 Sec. 2. (a) As used in this chapter, "consumer" means an
+11 individual whose principal residence is in Indiana.
+12 (b) The term includes the following:
+13 (1) A protected consumer (as defined in IC 24-5-24.5-4).
+14 (2) A representative acting on behalf of a protected consumer
+15 (as defined in IC 24-5-24.5-4).
+16 Sec. 3. As used in this chapter, "consumer report" means any
+17 written, oral, or other communication of any information that:
+18 (1) is made by a consumer reporting agency;
+19 (2) bears on a consumer's creditworthiness, credit standing,
+20 credit capacity, character, general reputation, personal
+21 characteristics, or mode of living; and
+22 (3) is used or expected to be used or collected in whole or in
+23 part for the purpose of serving as a factor in establishing a
+24 consumer's eligibility for:
+25 (A) credit or insurance to be used primarily for personal,
+26 family, or household purposes;
+27 (B) employment purposes; or
+28 (C) any other purpose authorized under Section 604 of the
+29 federal Fair Credit Reporting Act (15 U.S.C. 1681b).
+30 Sec. 4. (a) As used in this chapter, "consumer reporting agency"
+31 means any person that, for monetary fees or dues, or on a
+32 cooperative nonprofit basis, regularly engages in whole or in part
+33 in the practice of assembling or evaluating consumer credit
+34 information or other information on consumers for the purpose of
+35 furnishing a consumer report to third parties.
+36 (b) The term does not include an entity designated as a
+37 commercially reasonable private consumer credit reporting entity
+38 under IC 24-4.5-7-404(5).
+39 Sec. 5. (a) As used in this chapter, "creditor" means any person
+40 that regularly:
+41 (1) extends, renews, or continues credit; or
+42 (2) arranges for the extension, renewal, or continuation of
+2025 IN 317—LS 7017/DI 101
+
+9
+1 credit.
+2 (b) The term includes any person that:
+3 (1) is an assignee of a person described in subsection (a); and
+4 (2) participates in the decision to extend, renew, or continue
+5 credit.
+6 Sec. 6. As used in this chapter, "delinquent account action",
+7 with respect to a consumer's delinquent account with a health care
+8 provider, means any action taken to initiate, or in furtherance of:
+9 (1) placing the customer's account for collection;
+10 (2) charging the customer's account to profit or loss; or
+11 (3) subjecting the customer's account to any similar action;
+12 whether taken through the health care provider's own actions or
+13 those of a third party furnisher.
+14 Sec. 7. As used in this chapter, "file", when used in connection
+15 with information on a consumer, means all the information on that
+16 consumer that is recorded and retained by a consumer reporting
+17 agency, regardless of how the information is stored.
+18 Sec. 8. (a) As used in this chapter, "health care debt" means an
+19 obligation or an alleged obligation of a consumer to pay an amount
+20 related to the receipt of health care services, products, or devices
+21 provided to a person by a health care provider.
+22 (b) The term does not include debt charged to a credit card
+23 unless the credit card is issued under:
+24 (1) an open-end plan; or
+25 (2) a closed-end plan;
+26 offered specifically for the payment of health care services,
+27 products, or devices provided to a person.
+28 Sec. 9. As used in this chapter, "health care provider" means:
+29 (1) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+30 (2) a provider of ambulance services (as defined in
+31 IC 16-18-2-13.4).
+32 The term includes an affiliate, officer, agent, or employee of a
+33 person described in subdivision (1) or (2).
+34 Sec. 10. (a) As used in this chapter, "third party furnisher"
+35 means a person that regularly and in the ordinary course of
+36 business furnishes to one (1) or more consumer reporting agencies
+37 information about the transactions and experiences of one (1) or
+38 more health care providers with one (1) or more consumers,
+39 including information regarding delinquent account actions,
+40 regardless of whether the delinquent account actions were taken
+41 by:
+42 (1) the person;
+2025 IN 317—LS 7017/DI 101
+
+10
+1 (2) the health care provider on whose behalf the person
+2 furnishes the information; or
+3 (3) any other person.
+4 (b) The term includes a collection agency (as defined in
+5 IC 25-11-1-1) that regularly and in the ordinary course of business
+6 engages in the activities described in subsection (a).
+7 (c) The term includes an affiliate, officer, agent, or employee of
+8 a person described in subsection (a) or (b).
+9 Sec. 11. (a) This section applies to health care debt related to
+10 health care services, products, or devices that are provided to a
+11 consumer by a health care provider after June 30, 2025.
+12 (b) As used in this section, "eligible consumer" means a
+13 consumer who has a household income of not more than five
+14 hundred percent (500%) of the federal poverty level, as verified by
+15 a health care provider under subsection (e).
+16 (c) In any bill that:
+17 (1) includes charges for health care services, products, or
+18 devices that are provided to a consumer by a health care
+19 provider after June 30, 2025; and
+20 (2) is submitted to that consumer for payment;
+21 a health care provider shall include a notice that the health care
+22 provider will not report or furnish to a consumer reporting agency
+23 any information related to health care debt incurred by the
+24 consumer in connection with the listed charges if the consumer
+25 provides the health care provider written income verification
+26 establishing that the consumer qualifies as an eligible consumer.
+27 (d) The notice required under subsection (c) must:
+28 (1) be in writing and communicated in plain language;
+29 (2) be printed in prominent type on the front of the first page
+30 of the bill; and
+31 (3) include instructions as to:
+32 (A) acceptable forms of documentation or proof of a
+33 consumer's household income that the consumer may
+34 submit to the health care provider;
+35 (B) the methods by which the consumer may submit the
+36 documentation or proof described in clause (A); and
+37 (C) the date by which the consumer must submit the
+38 documentation or proof described in clause (A), which
+39 must not be earlier than thirty (30) days after the date of
+40 the bill.
+41 (e) If:
+42 (1) a consumer submits a specified form of documentation or
+2025 IN 317—LS 7017/DI 101
+
+11
+1 proof of the consumer's household income under subsection
+2 (d)(3)(A) by the date required by subsection (d)(3)(C); and
+3 (2) the health care provider:
+4 (A) verifies the authenticity of the documentation or proof
+5 of household income using a commercially reasonable
+6 method of verification; and
+7 (B) determines that the consumer qualifies as an eligible
+8 consumer based on the consumer's household income;
+9 the health care provider shall provide to the consumer, in the
+10 manner described in subsection (h) and not later than five (5)
+11 business days after the health care provider receives the
+12 consumer's documentation or proof of income, a written
+13 confirmation that the consumer qualifies as an eligible consumer
+14 and that the health care provider will not report or furnish to a
+15 consumer reporting agency any information related to health care
+16 debt incurred by the consumer in connection with the charges
+17 listed in the bill described in subsection (c).
+18 (f) If a consumer, with respect to a bill described in subsection
+19 (c), does not submit a specified form of documentation or proof of
+20 the consumer's household income under subsection (d)(3)(A)
+21 within the time required by subsection (d)(3)(C), the health care
+22 provider is not prohibited from reporting or furnishing to a
+23 consumer reporting agency any information related to health care
+24 debt incurred by the consumer in connection with the charges
+25 listed in the bill described in subsection (c).
+26 (g) If:
+27 (1) a consumer submits a specified form of documentation or
+28 proof of the consumer's household income under subsection
+29 (d)(3)(A) by the date required by subsection (d)(3)(C); but
+30 (2) the health care provider:
+31 (A) cannot verify the authenticity of the documentation or
+32 proof of household income using a commercially
+33 reasonable method of verification; or
+34 (B) determines that the consumer does not qualify as an
+35 eligible consumer based on the consumer's household
+36 income;
+37 the health care provider shall provide to the consumer, in the
+38 manner described in subsection (h) and not later than five (5)
+39 business days after the health care provider receives the
+40 consumer's documentation or proof of income, a written notice
+41 that the consumer does not qualify as an eligible consumer as of the
+42 date of the notice. If the health care provider is a hospital, the
+2025 IN 317—LS 7017/DI 101
+
+12
+1 notice must include an additional offer to the consumer to enter
+2 into a payment plan offered by the hospital under IC 16-21-6.1-1.
+3 (h) A health care provider may provide a consumer a bill or
+4 notice described in this section:
+5 (1) in a writing delivered to the consumer;
+6 (2) by electronic mail; or
+7 (3) through a mobile application or another Internet based
+8 method, if available;
+9 according to the consumer's expressed preference for
+10 communications.
+11 (i) A health care provider that determines that a consumer
+12 qualifies as an eligible consumer under subsection (e) may, at the
+13 option of the health care provider and subject to any reasonable
+14 conditions that the health care provider may impose if a
+15 consumer's financial situation changes, apply that determination
+16 of eligibility with respect to any additional charges incurred by the
+17 consumer for health care services, products, or devices provided to
+18 the consumer after the date of service of the health care services,
+19 products, or devices the charges for which were the basis of the
+20 health care provider's original determination of the consumer's
+21 eligibility.
+22 (j) After June 30, 2025, a health care provider:
+23 (1) shall not report or furnish to a consumer reporting agency
+24 any information related to health care debt owed or alleged to
+25 be owed by an eligible consumer; and
+26 (2) shall include in any contract or agreement entered into
+27 with a third party furnisher a provision that prohibits the
+28 reporting or furnishing to a consumer reporting agency any
+29 information related to health care debt owed or alleged to be
+30 owed by an eligible consumer, including information
+31 concerning any delinquent account action taken with respect
+32 to health care debt owed or alleged to be owed by an eligible
+33 consumer.
+34 (k) In referring the delinquent account of an eligible consumer
+35 to a third party furnisher, a health care provider must provide to
+36 the third party furnisher a written notice that:
+37 (1) identifies the account as belonging to an eligible consumer;
+38 and
+39 (2) references the provision in the health care provider's
+40 contract or agreement with the third party furnisher that
+41 prohibits the reporting or furnishing to a consumer reporting
+42 agency of any information related to health care debt owed or
+2025 IN 317—LS 7017/DI 101
+
+13
+1 alleged to be owed by an eligible consumer, as described in
+2 subsection (j)(2).
+3 (l) If information related to health care debt or any portion of
+4 health care debt owed or alleged to be owed by an eligible
+5 consumer is reported or furnished to a consumer reporting agency
+6 in violation of this section:
+7 (1) the eligible consumer who owes or is alleged to owe the
+8 health care debt is relieved from any liability to pay the
+9 amount of health care debt reported or furnished; and
+10 (2) the health care provider and any third party furnisher
+11 engaged by the health care provider before or after the
+12 reporting or furnishing of the information may not collect or
+13 attempt to collect the amount reported or furnished.
+14 (m) If information related to health care debt or any portion of
+15 health care debt owed or alleged to be owed by an eligible
+16 consumer is reported or furnished to a consumer reporting agency
+17 in violation of this section, the eligible consumer may submit a
+18 request to the consumer reporting agency to delete any record of
+19 health care debt maintained in the file of the eligible consumer and
+20 reported or furnished in violation of this section. The consumer
+21 reporting agency shall, not later than five (5) business days after
+22 receiving the request, take all lawful and reasonable actions to
+23 delete, or cause to be deleted, from the eligible consumer's file the
+24 record of the health care debt. A consumer reporting agency may:
+25 (1) prescribe the form and manner in which an eligible
+26 consumer must submit to the consumer reporting agency a
+27 request under this subsection; and
+28 (2) require the eligible consumer to furnish proper
+29 identification and income verification in connection with
+30 submitting the request.
+31 A consumer reporting agency may not impose any fee or other
+32 charge on any eligible consumer in connection with fulfilling a
+33 request submitted under this subsection.
+34 Sec. 12. (a) This section applies to health care debt that is
+35 incurred by a consumer after June 30, 2025.
+36 (b) Notwithstanding any other law, a health care provider may
+37 not do either of the following:
+38 (1) Charge or collect interest on the unpaid balances of health
+39 care debt at a rate that exceeds an annual rate of three
+40 percent (3%).
+41 (2) Initiate any delinquent account action with respect to
+42 health care debt during the pendency of an appeal by the
+2025 IN 317—LS 7017/DI 101
+
+14
+1 consumer for the denial of insurance or other third party
+2 coverage for the health care services, products, or devices
+3 with respect to which the health care debt was incurred.
+4 Sec. 13. A creditor shall not obtain or use medical information
+5 (as defined in 15 U.S.C. 1681a(i)) pertaining to a consumer in
+6 connection with any determination of the consumer's eligibility, or
+7 continued eligibility, for credit, as set forth in 15 U.S.C.
+8 1681b(g)(2).
+9 Sec. 14. A person who violates this chapter commits a deceptive
+10 act that is actionable under IC 24-5-0.5 only by the attorney
+11 general under IC 24-5-0.5-4(c).
+12 Sec. 15. (a) The federal Fair Credit Reporting Act (15 U.S.C.
+13 1681 et seq.) does not exempt:
+14 (1) a health care provider;
+15 (2) a creditor;
+16 (3) a third party furnisher; or
+17 (4) a consumer reporting agency;
+18 subject to this chapter from complying with this chapter, except to
+19 the extent that this chapter is inconsistent with any provision of the
+20 federal Fair Credit Reporting Act (15 U.S.C. 1681 et seq.), and then
+21 only to the extent of the inconsistency, as provided in 15 U.S.C.
+22 1681t(a).
+23 (b) This chapter does not annul, alter, or affect any rights and
+24 remedies available to a consumer under the federal Fair Credit
+25 Reporting Act (15 U.S.C. 1681 et seq.), including:
+26 (1) limitations on the furnishing of medical information (as
+27 defined in 15 U.S.C. 1681a(i)) about a consumer by a
+28 consumer reporting agency under 15 U.S.C. 1681b(g);
+29 (2) the right to request information in the consumer's file
+30 under 15 U.S.C. 1681g;
+31 (3) the right to dispute the completeness or accuracy of any
+32 item of information in the consumer's file under 15 U.S.C.
+33 1681i;
+34 (4) any applicable damages, costs, and attorney's fees
+35 available to the consumer under:
+36 (A) 15 U.S.C. 1681n for a person's willful noncompliance
+37 with the federal act; or
+38 (B) 15 U.S.C. 1681o for a person's negligent noncompliance
+39 with the federal act; and
+40 (5) any other applicable rights and remedies available to the
+41 consumer under the federal act.
+42 Sec. 16. (a) This chapter does not annul, alter, or affect any
+2025 IN 317—LS 7017/DI 101
+
+15
+1 obligations or duties of:
+2 (1) a health care provider;
+3 (2) a creditor;
+4 (3) a third party furnisher; or
+5 (4) a consumer reporting agency;
+6 under the federal Health Insurance Portability and Accountability
+7 Act (HIPAA) (P.L. 104-191) with respect to a consumer.
+8 (b) This chapter does not annul, alter, or affect any rights of a
+9 consumer under the federal Health Insurance Portability and
+10 Accountability Act (HIPAA) (P.L. 104-191).
+11 SECTION 6. IC 28-9-2-3.5 IS ADDED TO THE INDIANA CODE
+12 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+13 UPON PASSAGE]: Sec. 3.5. "Consumer" means an individual
+14 whose principal residence is in Indiana. The term includes the
+15 following:
+16 (1) A protected consumer (as defined in IC 24-5-24.5-4).
+17 (2) A representative acting on behalf of a protected consumer
+18 (as defined in IC 24-5-24.5-4).
+19 SECTION 7. IC 28-9-2-6.5 IS ADDED TO THE INDIANA CODE
+20 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+21 UPON PASSAGE]: Sec. 6.5. (a) "Health care debt" means an
+22 obligation or an alleged obligation of a consumer to pay an amount
+23 related to the receipt of health care services, products, or devices
+24 provided to a person by a health care provider.
+25 (b) The term does not include debt charged to a credit card
+26 unless the credit card is issued under:
+27 (1) an open-end plan; or
+28 (2) a closed-end plan;
+29 offered specifically for the payment of health care services,
+30 products, or devices provided to a person.
+31 SECTION 8. IC 28-9-2-6.6 IS ADDED TO THE INDIANA CODE
+32 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+33 UPON PASSAGE]: Sec. 6.6. "Health care provider" means:
+34 (1) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+35 (2) a provider of ambulance services (as defined in
+36 IC 16-18-2-13.4).
+37 The term includes an affiliate, officer, agent, or employee of a
+38 person described in subdivision (1) or (2).
+39 SECTION 9. IC 28-9-3-1 IS AMENDED TO READ AS FOLLOWS
+40 [EFFECTIVE UPON PASSAGE]: Sec. 1. Except upon the conditions
+41 specified in sections 3 and 4 of this chapter, and subject to the
+42 prohibition set forth in section 1.5 of this chapter with respect to an
+2025 IN 317—LS 7017/DI 101
+
+16
+1 adverse claim based on health care debt owed or alleged to be owed
+2 by a consumer, notice to a depository financial institution of an
+3 adverse claim does not require the depository financial institution to:
+4 (1) recognize the adverse claim in any manner; or
+5 (2) place a hold on, or otherwise restrict withdrawal of funds
+6 from, a deposit account.
+7 SECTION 10. IC 28-9-3-1.5 IS ADDED TO THE INDIANA CODE
+8 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+9 UPON PASSAGE]: Sec. 1.5. (a) This section applies to an adverse
+10 claim that is based upon:
+11 (1) any amount of health care debt owed or alleged to be owed
+12 by a consumer who has an interest in a deposit account, either
+13 individually or jointly or with another person; or
+14 (2) in an action:
+15 (A) against a consumer who has an interest in a deposit
+16 account, either individually or jointly or with another
+17 person; and
+18 (B) in which a judgment has been entered;
+19 any amount of the judgment that represents health care debt
+20 determined to be owed by the consumer.
+21 (b) If a depository financial institution receives notice of an
+22 adverse claim described in subsection (a), the depository financial
+23 institution may not:
+24 (1) recognize the adverse claim in any manner; or
+25 (2) place a hold on, or otherwise restrict withdrawal of funds
+26 from, a deposit account in which the consumer who is the
+27 subject of the adverse claim has an interest, either
+28 individually or jointly or with another person.
+29 SECTION 11. IC 32-28-16 IS ADDED TO THE INDIANA CODE
+30 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+31 UPON PASSAGE]:
+32 Chapter 16. Prohibition Against Lien on Principal Residence of
+33 a Consumer for Health Care Debt
+34 Sec. 1. (a) As used in this chapter, "consumer" means an
+35 individual whose principal residence is in Indiana.
+36 (b) The term includes the following:
+37 (1) A protected consumer (as defined in IC 24-5-24.5-4).
+38 (2) A representative acting on behalf of a protected consumer
+39 (as defined in IC 24-5-24.5-4).
+40 Sec. 2. (a) As used in this chapter, "health care debt" means an
+41 obligation or an alleged obligation of a consumer to pay an amount
+42 related to the receipt of health care services, products, or devices
+2025 IN 317—LS 7017/DI 101
+
+17
+1 provided to a person by a health care provider.
+2 (b) The term does not include debt charged to a credit card
+3 unless the credit card is issued under:
+4 (1) an open-end plan; or
+5 (2) a closed-end plan;
+6 offered specifically for the payment of health care services,
+7 products, or devices provided to a person.
+8 Sec. 3. As used in this chapter, "health care provider" means:
+9 (1) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+10 (2) a provider of ambulance services (as defined in
+11 IC 16-18-2-13.4).
+12 The term includes an affiliate, officer, agent, or employee of a
+13 person described in subdivision (1) or (2).
+14 Sec. 4. As used in this chapter, "principal residence", with
+15 respect to a consumer, means real or personal property that:
+16 (1) is located in Indiana;
+17 (2) the consumer:
+18 (A) owns; or
+19 (B) is buying under contract;
+20 whether solely or jointly with another person; and
+21 (3) constitutes the principal place of residence of:
+22 (A) the consumer; or
+23 (B) a dependent of the consumer.
+24 Sec. 5. (a) Notwithstanding any other law:
+25 (1) any amount of health care debt owed or alleged to be owed
+26 by a consumer; or
+27 (2) in an action against a consumer in which a judgment has
+28 been entered, any amount of the judgment that represents
+29 health care debt determined to be owed by the consumer;
+30 does not constitute a lien against the consumer's principal
+31 residence.
+32 (b) A person having any ownership or other interest in an
+33 amount described in subsection (a)(1) or (a)(2) may not assert,
+34 claim, enter, or enforce a lien against the consumer's principal
+35 residence.
+36 SECTION 12. IC 32-33-22 IS ADDED TO THE INDIANA CODE
+37 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+38 UPON PASSAGE]:
+39 Chapter 22. Prohibition Against Lien on Certain Personal
+40 Property of a Consumer for Health Care Debt
+41 Sec. 1. (a) As used in this chapter, "consumer" means an
+42 individual whose principal residence is in Indiana.
+2025 IN 317—LS 7017/DI 101
+
+18
+1 (b) The term includes the following:
+2 (1) A protected consumer (as defined in IC 24-5-24.5-4).
+3 (2) A representative acting on behalf of a protected consumer
+4 (as defined in IC 24-5-24.5-4).
+5 Sec. 2. (a) As used in this chapter, "health care debt" means an
+6 obligation or an alleged obligation of a consumer to pay an amount
+7 related to the receipt of health care services, products, or devices
+8 provided to a person by a health care provider.
+9 (b) The term does not include debt charged to a credit card
+10 unless the credit card is issued under:
+11 (1) an open-end plan; or
+12 (2) a closed-end plan;
+13 offered specifically for the payment of health care services,
+14 products, or devices provided to a person.
+15 Sec. 3. As used in this chapter, "health care provider" means:
+16 (1) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+17 (2) a provider of ambulance services (as defined in
+18 IC 16-18-2-13.4).
+19 The term includes an affiliate, officer, agent, or employee of a
+20 person described in subdivision (1) or (2).
+21 Sec. 4. As used in this chapter, "personal property", with
+22 respect to a consumer, means any of the following that the
+23 consumer owns, or has an ownership interest in, whether solely or
+24 jointly with another person:
+25 (1) A motor vehicle (as defined in IC 9-13-2-105(a)) that is
+26 used as the consumer's primary vehicle for transporting the
+27 consumer to and from work, school, or other daily activities.
+28 (2) A deposit account (as defined in IC 28-9-2-5).
+29 (3) Any other:
+30 (A) tangible personal property, to the extent of the amount
+31 of the exemption allowed debtors under
+32 IC 34-55-10-2(c)(2) for tangible personal property, as
+33 amended by rules adopted by the department of financial
+34 institutions under IC 34-55-10-2.5; or
+35 (B) intangible personal property (including choses in
+36 action and cash, but excluding debts owing and income
+37 owing), to the extent of the amount of the exemption
+38 allowed debtors under IC 34-55-10-2(c)(3) for intangible
+39 personal property, as amended by rules adopted by the
+40 department of financial institutions under IC 34-55-10-2.5.
+41 Sec. 5. (a) Notwithstanding any other law:
+42 (1) any amount of health care debt owed or alleged to be owed
+2025 IN 317—LS 7017/DI 101
+
+19
+1 by a consumer; or
+2 (2) in an action against a consumer in which a judgment has
+3 been entered, any amount of the judgment that represents
+4 health care debt determined to be owed by the consumer;
+5 does not constitute a lien against the personal property of the
+6 consumer.
+7 (b) A person having any ownership or other interest in an
+8 amount described in subsection (a)(1) or (a)(2) may not assert,
+9 claim, enter, or enforce a lien against the consumer's personal
+10 property.
+11 SECTION 13. IC 34-25-1-1.5 IS ADDED TO THE INDIANA
+12 CODE AS A NEW SECTION TO READ AS FOLLOWS
+13 [EFFECTIVE UPON PASSAGE]: Sec. 1.5. (a) As used in this section,
+14 "consumer" means an individual whose principal residence is in
+15 Indiana. The term includes the following:
+16 (1) A protected consumer (as defined in IC 24-5-24.5-4).
+17 (2) A representative acting on behalf of a protected consumer
+18 (as defined in IC 24-5-24.5-4).
+19 (b) As used in this section, "health care debt" means an
+20 obligation or an alleged obligation of a consumer to pay an amount
+21 related to the receipt of health care services, products, or devices
+22 provided to a person by a health care provider. The term does not
+23 include debt charged to a credit card unless the credit card is
+24 issued under:
+25 (1) an open-end plan; or
+26 (2) a closed-end plan;
+27 offered specifically for the payment of health care services,
+28 products, or devices provided to a person.
+29 (c) As used in this section, "health care provider" means:
+30 (1) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+31 (2) a provider of ambulance services (as defined in
+32 IC 16-18-2-13.4).
+33 The term includes an affiliate, officer, agent, or employee of a
+34 person described in subdivision (1) or (2).
+35 (d) In any action filed, in a court of competent jurisdiction in
+36 Indiana, for the recovery of health care debt owed or alleged to be
+37 owed by a consumer, the court does not have and shall not
+38 entertain jurisdiction in any:
+39 (1) action of attachment under IC 34-25-2 against the real or
+40 personal property of the consumer; or
+41 (2) action of garnishment under IC 34-25-3;
+42 upon, or any time after, the filing of the complaint in the action for
+2025 IN 317—LS 7017/DI 101
+
+20
+1 the recovery of health care debt owed or alleged to be owed by the
+2 consumer.
+3 SECTION 14. IC 34-55-9-0.5 IS ADDED TO THE INDIANA
+4 CODE AS A NEW SECTION TO READ AS FOLLOWS
+5 [EFFECTIVE UPON PASSAGE]: Sec. 0.5. As used in this chapter,
+6 the following terms have the following meanings:
+7 (1) "Consumer" means an individual whose principal
+8 residence is in Indiana. The term includes the following:
+9 (A) A protected consumer (as defined in IC 24-5-24.5-4).
+10 (B) A representative acting on behalf of a protected
+11 consumer (as defined in IC 24-5-24.5-4).
+12 (2) "Health care debt" means an obligation or an alleged
+13 obligation of a consumer to pay an amount related to the
+14 receipt of health care services, products, or devices provided
+15 to a person by a health care provider. The term does not
+16 include debt charged to a credit card unless the credit card is
+17 issued under:
+18 (A) an open-end plan; or
+19 (B) a closed-end plan;
+20 offered specifically for the payment of health care services,
+21 products, or devices provided to a person.
+22 (3) "Health care provider" means:
+23 (A) a hospital or facility listed in IC 16-39-7-1(a)(13); or
+24 (B) a provider of ambulance services (as defined in
+25 IC 16-18-2-13.4).
+26 The term includes an affiliate, officer, agent, or employee of
+27 a person described in clause (A) or (B).
+28 (4) "Principal residence", with respect to a consumer, means
+29 real or personal property that:
+30 (A) is located in Indiana;
+31 (B) the consumer:
+32 (i) owns; or
+33 (ii) is buying under contract;
+34 whether solely or jointly with another person; and
+35 (C) constitutes the principal place of residence of:
+36 (i) the consumer; or
+37 (ii) a dependent of the consumer.
+38 SECTION 15. IC 34-55-9-1 IS AMENDED TO READ AS
+39 FOLLOWS [EFFECTIVE UPON PASSAGE]: Sec. 1. (a) Except as
+40 provided in subsection (b), the following real estate is liable to all
+41 judgments and attachments and to be sold on execution against the
+42 debtor owing owning the real estate or for whose use the real estate is
+2025 IN 317—LS 7017/DI 101
+
+21
+1 held:
+2 (1) All lands of the judgment debtor, whether in possession,
+3 remainder, or reversion.
+4 (2) All rights of redeeming mortgaged lands and all lands held by
+5 virtue of any land office certificate.
+6 (3) Lands or any estate or interest in land held by anyone in trust
+7 for or to the use of another.
+8 (4) All chattels real of the judgment debtor.
+9 (b) In any action filed, in a court of competent jurisdiction in
+10 Indiana, for the recovery of health care debt owed or alleged to be
+11 owed by a consumer, the principal residence of the consumer is not
+12 liable to judgment or attachment or to be sold on execution against
+13 the consumer.
+14 SECTION 16. IC 34-55-9-2 IS AMENDED TO READ AS
+15 FOLLOWS [EFFECTIVE UPON PASSAGE]: Sec. 2. (a) Except as
+16 provided in subsection (b), all final judgments for the recovery of
+17 money or costs in the circuit court and other courts of record of general
+18 original jurisdiction in Indiana, whether state or federal, constitute a
+19 lien upon real estate and chattels real liable to execution in the county
+20 where the judgment has been duly entered and indexed in the judgment
+21 docket as provided by law:
+22 (1) after the time the judgment was entered and indexed; and
+23 (2) until the expiration of ten (10) years after the rendition of the
+24 judgment;
+25 exclusive of any time during which the party was restrained from
+26 proceeding on the lien by an appeal, an injunction, the death of the
+27 defendant, or the agreement of the parties entered of record.
+28 (b) A final judgment for the recovery of money or costs in any
+29 action filed, in a court of competent jurisdiction in Indiana, for the
+30 recovery of health care debt owed or alleged to be owed by a
+31 consumer does not constitute a lien upon the principal residence of
+32 the consumer.
+33 SECTION 17. An emergency is declared for this act.
+2025 IN 317—LS 7017/DI 101

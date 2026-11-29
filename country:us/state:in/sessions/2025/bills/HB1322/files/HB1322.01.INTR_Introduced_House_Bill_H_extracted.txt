@@ -1,0 +1,166 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1322
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 4-13-1-28; IC 5-10.3-5-8; IC 5-10.4-3-10.5;
+IC 5-13-9.
+Synopsis: Blockchain technology; state investment in Bitcoin.
+Provides that not later than March 1, 2026, the department of
+administration (department) shall issue a request for information for
+purposes of exploring how the use of blockchain technology could be
+used by a state agency to: (1) achieve greater cost efficiency and cost
+effectiveness; and (2) improve consumer convenience, experience, data
+security, and data privacy. Requires the department to compile a report
+concerning the request for information and submit the report to the
+legislative council not later than October 1, 2026. Allows funds held by
+the public employees' retirement fund, the state teachers' retirement
+fund, or public officers of the state to be invested in certain Bitcoin
+exchange traded funds.
+Effective: July 1, 2025.
+Criswell, Teshka, Lindauer
+January 13, 2025, read first time and referred to Committee on Government and Regulatory
+Reform.
+2025 IN 1322—LS 6634/DI 119
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1322
+A BILL FOR AN ACT to amend the Indiana Code concerning state
+and local administration.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 4-13-1-28 IS ADDED TO THE INDIANA CODE
+2 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]: Sec. 28. (a) As used in this section, "blockchain
+4 technology" means distributed ledger technology that uses a
+5 distributed, decentralized, shared, and replicated ledger that may
+6 be public or private, permissioned or permissionless, and that may
+7 include the use of electronic currencies or electronic tokens as a
+8 medium of electronic exchange.
+9 (b) As used in this section, "distributed ledger technology"
+10 means:
+11 (1) a data base that is consensually shared and synchronized
+12 across multiple sites, institutions, or geographies allowing for
+13 public witnesses to transactions; and
+14 (2) supporting infrastructure for a data base described in
+15 subdivision (1).
+16 (c) Not later than March 1, 2026, the department shall issue a
+17 request for information in compliance with IC 5-23-4.5 for
+2025 IN 1322—LS 6634/DI 119
+
+2
+1 purposes of exploring how the use of blockchain technology could
+2 be used by a state agency to:
+3 (1) achieve greater cost efficiency and cost effectiveness; and
+4 (2) improve consumer:
+5 (A) convenience;
+6 (B) experience;
+7 (C) data security; and
+8 (D) data privacy.
+9 (d) The request for information shall include participation from
+10 the following state agencies:
+11 (1) The office of the secretary of state.
+12 (2) The office of the secretary of family and social services (IC
+13 12-8-1.5-1).
+14 (3) The department of workforce development (IC 22-4.1-2-1).
+15 (4) The department of child services (IC 31-25-1-1).
+16 (e) A state agency described in subsection (d) shall assist a
+17 respondent with any reasonable request for assistance or
+18 information needed for the respondent to complete the response to
+19 the request for information.
+20 (f) The department shall set a deadline of not later than July 1,
+21 2026, for submission of responses to the request for information.
+22 (g) Subject to IC 5-23-4.5-3, the department shall prepare a
+23 report that includes:
+24 (1) information regarding the responses to the request for
+25 information, including a copy of a response for which the
+26 person who submits the response waives confidentiality in
+27 writing;
+28 (2) any recommendations by the department regarding the
+29 request for information or the responses to the request for
+30 information; and
+31 (3) any other information that the department determines is
+32 relevant to the request for information.
+33 (h) Not later than October 1, 2026, the department shall submit
+34 the report prepared under subsection (g) to the legislative council
+35 in an electronic format under IC 5-14-6.
+36 (i) This section expires December 31, 2026.
+37 SECTION 2. IC 5-10.3-5-8 IS ADDED TO THE INDIANA CODE
+38 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+39 1, 2025]: Sec. 8. (a) The following definitions apply throughout this
+40 section:
+41 (1) "Approved Bitcoin exchange traded fund" means a spot
+42 Bitcoin exchange traded fund that has been approved for
+2025 IN 1322—LS 6634/DI 119
+
+3
+1 listing on national securities exchanges by the United States
+2 Securities and Exchange Commission under 15 U.S.C.
+3 78f(b)(2).
+4 (2) "Bitcoin" means a digital asset that is issued and
+5 transferred via a distributed, open-source protocol used by a
+6 peer to peer computer network through which transactions
+7 are recorded on a public transaction ledger known as the
+8 Bitcoin blockchain.
+9 (3) "Bitcoin futures exchange traded fund" means an
+10 exchange traded fund that:
+11 (A) holds Bitcoin futures contracts as an asset of the fund;
+12 and
+13 (B) does not own and store Bitcoin as an asset of the fund.
+14 (4) "Spot Bitcoin exchange traded fund":
+15 (A) means an exchange traded fund that owns and stores
+16 Bitcoin as an asset of the fund; and
+17 (B) does not include a Bitcoin futures exchange traded
+18 fund.
+19 (b) The board may invest or reinvest funds that are held by the
+20 board and available for investment in approved Bitcoin exchange
+21 traded funds.
+22 SECTION 3. IC 5-10.4-3-10.5 IS ADDED TO THE INDIANA
+23 CODE AS A NEW SECTION TO READ AS FOLLOWS
+24 [EFFECTIVE JULY 1, 2025]: Sec. 10.5. (a) The definitions in
+25 IC 5-10.3-5-8 apply throughout this section.
+26 (b) The board may invest or reinvest funds that are held by the
+27 board and available for investment in approved Bitcoin exchange
+28 traded funds.
+29 SECTION 4. IC 5-13-9-1, AS AMENDED BY P.L.102-2014,
+30 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2025]: Sec. 1. (a) Except as provided in subsection (b), in
+32 addition to any other statutory power to make investments, each county
+33 treasurer and each fiscal officer of any political subdivision other than
+34 a county, under the guidelines established, respectively, by the board
+35 of county commissioners of each county and the fiscal body of any
+36 other subdivision, and any other officer of a local government entity
+37 authorized by statute or court order to make investments, may invest
+38 any funds held by each in accordance with this chapter.
+39 (b) The treasurer of state may invest funds under sections 2(a)(3),
+40 and 2.5, and 2.6 of this chapter.
+41 (c) The funds that may be invested under this chapter include money
+42 raised by bonds issued for a future specific purpose, sinking funds,
+2025 IN 1322—LS 6634/DI 119
+
+4
+1 depreciation reserve funds, gift, bequest or endowment, and any other
+2 funds available for investment.
+3 SECTION 5. IC 5-13-9-2.6 IS ADDED TO THE INDIANA CODE
+4 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+5 1, 2025]: Sec. 2.6. (a) The definitions in IC 5-10.3-5-8 apply
+6 throughout this section.
+7 (b) Each officer designated in section 1 of this chapter may
+8 invest or reinvest funds that are held by the officer and available
+9 for investment in approved Bitcoin exchange traded funds.
+2025 IN 1322—LS 6634/DI 119

@@ -1,0 +1,358 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1213
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 27-1-13-18; IC 32-17-14.
+Synopsis: Insurance and transfer on death deeds. Changes the
+applicability date for provisions regarding insurance coverage on
+property transferred by a transfer on death deed from after June 30,
+2025, to after December 31, 2025. Removes language regarding
+coverage under a casualty insurance policy or liability insurance policy
+on property transferred by a transfer on death deed. Makes
+corresponding changes.
+Effective: July 1, 2025.
+Lehman
+January 8, 2025, read first time and referred to Committee on Insurance.
+2025 IN 1213—LS 7156/DI 141
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1213
+A BILL FOR AN ACT to amend the Indiana Code concerning
+property.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 27-1-13-18, AS AMENDED BY P.L.161-2024,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 18. (a) This section applies to a loss or damages
+4 incurred after June 30, 2025, December 31, 2025, for a policy of
+5 insurance that is described in:
+6 (1) Class 3 3(a) of IC 27-1-5-1; or
+7 (2) Class 2 2(h) of IC 27-1-5-1. except for a policy of insurance
+8 that is described in Class 2(j) of IC 27-1-5-1.
+9 (b) This section applies regardless of whether the policy of
+10 insurance was created before, on, or after July 1, 2025, January 1,
+11 2026, unless the application of this section to the policy of insurance
+12 would:
+13 (1) for a policy issued before July 1, 2025, January 1, 2026, give
+14 a right to a beneficiary that the beneficiary was not reasonably
+15 intended to have, other than the beneficiary's right to insurance
+16 coverage until the time limitation described in subsection (e); or
+17 (2) for a policy issued at any time, relieve a beneficiary from a
+2025 IN 1213—LS 7156/DI 141
+
+2
+1 duty or liability imposed on the insured by the terms of the policy.
+2 (c) The following definitions apply throughout this section:
+3 (1) "Beneficiary" has the meaning set forth in IC 32-17-14-3(1).
+4 (2) "Insurable interest" means an insured's interest in real or
+5 personal property, concerning which the insured is entitled to the
+6 benefits of insurance coverage under a property and casualty
+7 insurance policy or liability insurance policy.
+8 (3) "Insured" means a person who is entitled to the benefits of
+9 insurance coverage under a property and casualty insurance
+10 policy or liability insurance policy.
+11 (4) "Named insured" means a person identified by name as an
+12 insured under a property and casualty insurance policy or liability
+13 insurance policy.
+14 (5) "Property and casualty insurance policy or liability insurance
+15 policy" means a policy of insurance that is described in Class 2
+16 2(h) or Class 3 3(a) of IC 27-1-5-1.
+17 (6) "Transfer" means an ownership change in a named insured's
+18 insurable interest in real or personal property to a beneficiary of
+19 a transfer on death transfer deed that occurs as a consequence of
+20 the named insured's death.
+21 (7) "Transferee" means a person who has acquired or received a
+22 named insured's insurable interest in real or personal property
+23 through a transfer.
+24 (8) "Transfer on death transfer" deed" has the meaning set forth
+25 in IC 32-17-14-3(17). IC 32-17-14-3(16).
+26 (d) Subject to subsection (e), each transferee of a named insured's
+27 insurable interest in real or personal property is also an insured to the
+28 extent of the named insured's insurable interest in real or personal
+29 property that the transferee has acquired or received through a transfer.
+30 (e) Except as provided in subsections (f) and (g) and IC 32-38-3-1,
+31 for a period of sixty (60) days immediately following the death of the
+32 insured, each transferee is an insured under a property and casualty
+33 insurance policy or liability insurance policy insuring the real or
+34 personal property the transferee acquired or received through a
+35 transfer. At the time of the insured's death, the transferee succeeds to
+36 the rights and obligations of the insured under the property and
+37 casualty insurance policy or liability insurance policy, to the extent of
+38 the insured's insurable interest in real or personal property that the
+39 transferee has acquired or received through a transfer, for the sixty (60)
+40 day period.
+41 (f) If a property and casualty insurance policy or liability insurance
+42 policy has a policy expiration date that is less than sixty (60) days after
+2025 IN 1213—LS 7156/DI 141
+
+3
+1 the death of the insured, insurance coverage continues for either:
+2 (1) thirty (30) days; or
+3 (2) the policy expiration date;
+4 whichever is later.
+5 (g) If a transferee obtains a property and casualty insurance policy
+6 or liability insurance policy insuring the real or personal property the
+7 transferee acquired or received through a transfer, the transferee is not
+8 an insured on the insurance policy described in subsection (e) once the
+9 transferee's property and casualty insurance policy or liability insurance
+10 policy becomes effective.
+11 SECTION 2. IC 32-17-14-11, AS AMENDED BY P.L.99-2024,
+12 SECTION 19, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2025]: Sec. 11. (a) A transfer on death deed transfers the
+14 interest provided to the beneficiary if the transfer on death deed is:
+15 (1) executed by the owner or owner's legal representative; and
+16 (2) recorded with the recorder of deeds in the county in which the
+17 real property is situated before the death of the owner.
+18 (b) A transfer on death deed is void if it is not recorded with the
+19 recorder of deeds in the county in which the real property is situated
+20 before the death of the owner.
+21 (c) A transfer on death deed is not required to be supported by
+22 consideration or delivered to the grantee beneficiary.
+23 (d) A transfer on death deed may be used to transfer an interest in
+24 real property to either a revocable or an irrevocable trust.
+25 (e) If the owner records a transfer on death deed, the effect of the
+26 recording the transfer on death deed is determined as follows:
+27 (1) If the owner's interest in the real property is as a tenant by the
+28 entirety, the conveyance is inoperable and void unless the other
+29 spouse joins in the conveyance.
+30 (2) If the owner's interest in the real property is as a joint tenant
+31 with rights of survivorship, the conveyance severs the joint
+32 tenancy and the cotenancy becomes a tenancy in common.
+33 (3) If the owner's interest in the real property is as a joint tenant
+34 with rights of survivorship and the property is subject to a
+35 beneficiary designation, a conveyance of any joint owner's interest
+36 has no effect on the original beneficiary designation for the
+37 nonsevering joint tenant.
+38 (4) If the owner's interest is as a tenant in common, the owner's
+39 interest passes to the beneficiary as a transfer on death transfer.
+40 (5) If the owner's interest is a life estate determined by the owner's
+41 life, the conveyance is inoperable and void.
+42 (6) If the owner's interest is any other interest, the interest passes
+2025 IN 1213—LS 7156/DI 141
+
+4
+1 in accordance with this chapter and the terms and conditions of
+2 the conveyance establishing the interest. If a conflict exists
+3 between the conveyance establishing the interest and this chapter,
+4 the terms and conditions of the conveyance establishing the
+5 interest prevail.
+6 (f) A beneficiary designation in a transfer on death deed may be
+7 worded in substance as "(insert owner's name) conveys and warrants
+8 (or quitclaims) to (insert owner's name), TOD to (insert beneficiary's
+9 name)". This example is not intended to be exhaustive.
+10 (g) A transfer on death deed using the phrase "pay on death to" or
+11 the abbreviation "POD" may not be construed to require the liquidation
+12 of the real property being transferred.
+13 (h) This section does not preclude other methods of conveying real
+14 property that are permitted by law and have the effect of postponing
+15 enjoyment of an interest in real property until after the death of the
+16 owner. This section applies only to transfer on death deeds and does
+17 not invalidate any deed that is otherwise effective by law to convey title
+18 to the interest and estates provided in the deed.
+19 (i) The endorsement of the county auditor under IC 36-2-11-14 and
+20 IC 36-2-9-18 is necessary to record a transfer on death deed under this
+21 section.
+22 (j) For a transfer on death deed executed after December 31, 2024,
+23 2025, the transfer on death deed may include the following warning:
+24 "WARNING: After the death of the owner, the owner's insurance
+25 policy is required by IC 27-1-13-18 to cover the real property
+26 transferred for a period of time as set forth in IC 27-1-13-18(e)
+27 and IC 27-1-13-18(f). Once the period of time as set forth in
+28 IC 27-1-13-18(e) and IC 27-1-13-18(f) expires, the insurance
+29 policy may no longer cover the real property and the beneficiary
+30 of a transfer on death deed and the real property may become
+31 uninsured.".
+32 A transfer on death deed is not invalid due to the failure to include the
+33 warning described in this subsection, or due to a defect in the wording
+34 of the warning described in this subsection.
+35 SECTION 3. IC 32-17-14-26, AS AMENDED BY P.L.2-2024,
+36 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+37 JULY 1, 2025]: Sec. 26. (a) If an agreement between the owner and a
+38 transferring entity is required to carry out a transfer on death transfer
+39 as described in section 7 of this chapter, a transferring entity may not
+40 adopt rules for the making, execution, acceptance, and revocation of a
+41 beneficiary designation that are inconsistent with this chapter.
+42 (b) The following rules apply to a beneficiary designation:
+2025 IN 1213—LS 7156/DI 141
+
+5
+1 (1) A beneficiary designation or a request for registration of
+2 property in beneficiary form must be made in writing, signed by
+3 the owner, dated, and, in the case of a transfer on death deed,
+4 compliant with all requirements for the recording of deeds.
+5 (2) A security that is not registered in the name of the owner may
+6 be registered in beneficiary form on instructions given by a broker
+7 or person delivering the security.
+8 (3) A beneficiary designation may designate one (1) or more
+9 primary beneficiaries and one (1) or more contingent
+10 beneficiaries.
+11 (4) On property registered in beneficiary form, a primary
+12 beneficiary is the person shown immediately following the
+13 transfer on death direction. Words indicating that the person is a
+14 primary beneficiary are not required. The name of a contingent
+15 beneficiary in the registration must have the words "contingent
+16 beneficiary" or words of similar meaning to indicate the
+17 contingent nature of the interest being transferred.
+18 (5) Multiple surviving beneficiaries share equally in the property
+19 being transferred unless a different percentage or fractional share
+20 is stated for each beneficiary. If a percentage or fractional share
+21 is designated for multiple beneficiaries, the surviving
+22 beneficiaries share in the proportion that their designated shares
+23 bear to each other.
+24 (6) A transfer of unequal shares to multiple beneficiaries for
+25 property registered in beneficiary form may be expressed in
+26 numerical form following the name of the beneficiary in the
+27 registration.
+28 (7) A transfer on death transfer of property also transfers any
+29 interest, rent, royalties, earnings, dividends, or credits earned or
+30 declared on the property but not paid or credited before the
+31 owner's death.
+32 (8) If a distribution by a transferring entity under a transfer on
+33 death transfer results in fractional shares in a security or other
+34 property that is not divisible, the transferring entity may distribute
+35 the fractional shares in the name of all beneficiaries as tenants in
+36 common or as the beneficiaries may direct, or the transferring
+37 entity may sell the property that is not divisible and distribute the
+38 proceeds to the beneficiaries in the proportions to which they are
+39 entitled.
+40 (9) On the death of the owner, the property, minus all amounts
+41 and charges owed by the owner to the transferring entity, belongs
+42 to the surviving beneficiaries and, in the case of substitute
+2025 IN 1213—LS 7156/DI 141
+
+6
+1 beneficiaries permitted under section 22 of this chapter, the lineal
+2 descendants of designated beneficiaries who did not survive the
+3 owner are entitled to the property as follows:
+4 (A) If there are multiple primary beneficiaries and a primary
+5 beneficiary does not survive the owner and does not have a
+6 substitute under section 22 of this chapter, the share of the
+7 nonsurviving beneficiary is allocated among the surviving
+8 beneficiaries in the proportion that their shares bear to each
+9 other.
+10 (B) If there are no surviving primary beneficiaries and there
+11 are no substitutes for the nonsurviving primary beneficiaries
+12 under section 22 of this chapter, the property belongs to the
+13 surviving contingent beneficiaries in equal shares or according
+14 to the percentages or fractional shares stated in the
+15 registration.
+16 (C) If there are multiple contingent beneficiaries and a
+17 contingent beneficiary does not survive the owner and does not
+18 have a substitute under section 22 of this chapter, the share of
+19 the nonsurviving contingent beneficiary is allocated among the
+20 surviving contingent beneficiaries in the proportion that their
+21 shares bear to each other.
+22 (10) If a trustee designated as a beneficiary:
+23 (A) does not survive the owner;
+24 (B) resigns; or
+25 (C) is unable or unwilling to execute the trust as trustee and no
+26 successor trustee is appointed in the twelve (12) months
+27 following the owner's death;
+28 the transferring entity may make the distribution as if the trust did
+29 not survive the owner.
+30 (11) If a trustee is designated as a beneficiary and no affidavit of
+31 certification of trust or probated will creating an express trust is
+32 presented to the transferring entity within the twelve (12) months
+33 after the owner's death, the transferring entity may make the
+34 distribution as if the trust did not survive the owner.
+35 (12) If the transferring entity is not presented evidence during the
+36 twelve (12) months after the owner's death that there are lineal
+37 descendants of a nonsurviving beneficiary for whom LDPS
+38 distribution applies who survived the owner, the transferring
+39 entity may make the transfer as if the nonsurviving beneficiary's
+40 descendants also failed to survive the owner.
+41 (13) If a beneficiary cannot be located at the time the transfer is
+42 made to located beneficiaries, the transferring entity shall hold the
+2025 IN 1213—LS 7156/DI 141
+
+7
+1 missing beneficiary's share. If the missing beneficiary's share is
+2 not claimed by the beneficiary or by the beneficiary's personal
+3 representative or successor during the twelve (12) months after
+4 the owner's death, the transferring entity shall transfer the share
+5 as if the beneficiary did not survive the owner.
+6 (14) A transferring entity has no obligation to attempt to locate a
+7 missing beneficiary, to pay interest on the share held for a missing
+8 beneficiary, or to invest the share in any different property.
+9 (15) Cash, interest, rent, royalties, earnings, or dividends payable
+10 to a missing beneficiary may be held by the transferring entity at
+11 interest or reinvested by the transferring entity in the account or
+12 in a dividend reinvestment account associated with a security held
+13 for the missing beneficiary.
+14 (16) If a transferring entity is required to make a transfer on death
+15 transfer to a minor or an incapacitated adult, the transfer may be
+16 made under the Indiana Uniform Transfers to Minors Act, the
+17 Indiana Uniform Custodial Trust Act, or a similar law of another
+18 state.
+19 (17) A written request for the execution of a transfer on death
+20 transfer may be made by any beneficiary, a beneficiary's legal
+21 representative or attorney in fact, or the owner's personal
+22 representative.
+23 (18) A transfer under a transfer on death deed occurs
+24 automatically upon the owner's death, subject to the
+25 requirements of subdivision (20), and does not require a request
+26 for the execution of the transfer.
+27 (19) A written request for the execution of a transfer on death
+28 transfer must be accompanied by the following:
+29 (A) A certificate or instrument evidencing ownership of the
+30 contract, account, security, or property.
+31 (B) Proof of the deaths of the owner and any nonsurviving
+32 beneficiary.
+33 (C) An inheritance tax waiver from states that require it.
+34 (D) In the case of a request by a legal representative, a copy of
+35 the instrument creating the legal authority or a certified copy
+36 of the court order appointing the legal representative.
+37 (E) Any other proof of the person's entitlement that the
+38 transferring entity may require.
+39 (20) For purposes of providing notice to the county, on the death
+40 of an owner whose transfer on death deed has been recorded, the
+41 beneficiary shall file an affidavit in the office of the recorder of
+42 the county in which the real property is located. The affidavit
+2025 IN 1213—LS 7156/DI 141
+
+8
+1 must be endorsed by the county auditor under IC 36-2-11-14 in
+2 order to be recorded. The affidavit must contain the following:
+3 (A) The legal description of the property.
+4 (B) The date of death of the owner.
+5 (C) The name and address of each designated beneficiary who
+6 survives the owner or is in existence on the date of the owner's
+7 death.
+8 (D) The name of each designated beneficiary who has not
+9 survived the owner's death or is not in existence on the date of
+10 the owner's death.
+11 (E) A cross-reference to the recorded transfer on death deed.
+12 A failure by the beneficiary to file the affidavit under this
+13 subdivision or a delay by the county recorder in recording the
+14 affidavit does not affect the validity of the transfer on death
+15 transfer to the beneficiary under this chapter. However, until the
+16 affidavit is recorded, the transfer on death beneficiary or
+17 beneficiaries named in the transfer on death deed and the estate
+18 of the deceased owner are jointly and severally liable for property
+19 taxes assessed with respect to the real property under IC 6-1.1 for
+20 assessment years beginning with the assessment year in which the
+21 owner's death occurs.
+22 (c) A beneficiary designation is presumed to be valid. A party may
+23 rely on the presumption of validity unless the party has actual
+24 knowledge that the beneficiary designation was not validly executed.
+25 A person who acts in good faith reliance on a transfer on death deed is
+26 immune from liability to the same extent as if the person had dealt
+27 directly with the named owner and the named owner had been
+28 competent and not incapacitated.
+2025 IN 1213—LS 7156/DI 141

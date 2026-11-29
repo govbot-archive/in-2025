@@ -1,0 +1,451 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 11
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 24-4-24; IC 24-4.9-2-10; IC 24-5-0.5-3;
+IC 34-6-2; IC 34-21.7.
+Synopsis: Minor access and use of social media. Requires a social
+media operator to restrict a minor user's access to social media without
+first obtaining verifiable parental consent for the minor user. Defines
+a "minor user" as an individual who is less than 16 years of age.
+Establishes a civil cause of action to allow a parent or legal guardian
+of a minor user who accesses social media without verifiable parental
+consent to bring a suit against the social media operator. Allows any
+person to bring an action for injunctive relief against a social media
+operator if the social media operator fails to implement a verifiable
+parental consent method. Allows the attorney general to: (1) bring an
+action against a social media operator that fails to implement a
+verifiable parental consent method; and (2) issue a civil investigative
+demand if the attorney general has reasonable cause to believe that any
+person is engaged in a violation. Creates a civil cause of action if a
+minor user is subject to social media bullying.
+Effective: July 1, 2025.
+Bohacek
+January 8, 2025, read first time and referred to Committee on Judiciary.
+2025 IN 11—LS 6058/DI 149
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 11
+A BILL FOR AN ACT to amend the Indiana Code concerning trade
+regulation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 24-4-24 IS ADDED TO THE INDIANA CODE AS
+2 A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]:
+4 Chapter 24. Verifiable Parental Consent for Social Media
+5 Sec. 1. As used in this chapter, "minor user" means an
+6 individual less than sixteen (16) years of age.
+7 Sec. 2. As used in this chapter, "person" has the meaning set
+8 forth in IC 24-4-23-6.
+9 Sec. 3. As used in this chapter, "social media" has the meaning
+10 set forth in IC 4-2-6-15.5.
+11 Sec. 4. As used in this chapter, "social media operator" means
+12 a person that owns, operates, or hosts social media that is
+13 accessible in Indiana.
+14 Sec. 5. As used in this chapter, "verifiable parental consent"
+15 means consent of a minor user's parent or legal guardian that is
+16 obtained through a method that is reasonably designed to ensure
+17 that the person providing the consent is a parent or legal guardian
+2025 IN 11—LS 6058/DI 149
+
+2
+1 of the minor user.
+2 Sec. 6. (a) A social media operator must not allow a minor user
+3 to access social media without obtaining verifiable parental consent
+4 allowing the minor user to access the social media.
+5 (b) A social media operator must:
+6 (1) provide notice to the parent or legal guardian who has
+7 provided verifiable parental consent under this section that
+8 consent may be revoked at any time; and
+9 (2) establish a procedure to allow a parent or legal guardian
+10 to revoke an executed verifiable parental consent.
+11 Sec. 7. (a) If:
+12 (1) a social media operator violates section 6 of this chapter;
+13 and
+14 (2) a minor user accesses social media;
+15 the parent or legal guardian of the minor user who accessed the
+16 social media may bring an action against the social media operator.
+17 (b) A parent or legal guardian who prevails in an action brought
+18 under this section is entitled to:
+19 (1) either:
+20 (A) actual damages; or
+21 (B) liquidated damages of up to one thousand dollars
+22 ($1,000);
+23 (2) injunctive relief; and
+24 (3) court costs, reasonable attorney's fees, and other
+25 reasonable expenses of litigation, including expert witness
+26 fees.
+27 Sec. 8. (a) If a social media operator violates section 6 of this
+28 chapter, any person may bring an action for injunctive relief.
+29 (b) A person that prevails in an action brought under this
+30 section is entitled to:
+31 (1) injunctive relief; and
+32 (2) court costs, reasonable attorney's fees, and other
+33 reasonable expenses of litigation, including expert witness
+34 fees.
+35 Sec. 9. (a) This section applies to a person that uses or purports
+36 to obtain verifiable parental consent to grant or deny a minor
+37 user's access to social media.
+38 (b) A person to which this section applies, and any third party
+39 verification service used by a person to which this section applies,
+40 may not retain identifying information of the:
+41 (1) minor user seeking access to social media; or
+42 (2) parent or legal guardian of the minor user;
+2025 IN 11—LS 6058/DI 149
+
+3
+1 unless retention of the identifying information is required by a
+2 court order.
+3 (c) An individual whose identifying information is retained in
+4 violation of this section may bring an action against the person that
+5 unlawfully retained the individual's identifying information. An
+6 individual who prevails in an action described in this section is
+7 entitled to:
+8 (1) either:
+9 (A) actual damages; or
+10 (B) liquidated damages of up to one thousand dollars
+11 ($1,000);
+12 (2) injunctive relief; and
+13 (3) court costs, reasonable attorney's fees, and other
+14 reasonable expenses of litigation, including expert witness
+15 fees.
+16 Sec. 10. A social media operator must use commercially
+17 reasonable methods to secure all information collected and
+18 transmitted under this chapter.
+19 Sec. 11. If a social media operator violates section 6 of this
+20 chapter, the attorney general may bring an action to obtain any of
+21 the following against the social media operator:
+22 (1) Injunctive relief.
+23 (2) A civil penalty of not more than two hundred fifty
+24 thousand dollars ($250,000).
+25 (3) The attorney general's reasonable costs of:
+26 (A) the investigation of the violation; and
+27 (B) maintaining the action.
+28 Sec. 12. If the attorney general has reasonable cause to believe
+29 that any person has violated this chapter, the attorney general may
+30 issue a civil investigative demand under IC 4-6-3-3.
+31 Sec. 13. In an action filed under section 7, 8, 9, or 11 of this
+32 chapter, any information collected about a minor user is
+33 confidential. The clerk of the court shall place all records of the
+34 minor user in an envelope marked "confidential" inside the court's
+35 file pertaining to the minor user. Records placed in the confidential
+36 envelope may only be released to:
+37 (1) the judge or any authorized staff member;
+38 (2) a party and the party's attorney;
+39 (3) the parent or legal guardian of a minor user who accessed
+40 the social media; or
+41 (4) any person having a legitimate interest in the work of the
+42 court or in a particular case as determined by the presiding
+2025 IN 11—LS 6058/DI 149
+
+4
+1 judge or the judge's successor who shall consider the best
+2 interests, safety, and welfare of the minor user.
+3 SECTION 2. IC 24-4.9-2-10, AS AMENDED BY P.L.98-2024,
+4 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2025]: Sec. 10. "Personal information" means:
+6 (1) a Social Security number that is not encrypted or redacted;
+7 (2) an individual's first and last names, or first initial and last
+8 name, and one (1) or more of the following data elements that are
+9 not encrypted or redacted:
+10 (A) A driver's license number.
+11 (B) A state identification card number.
+12 (C) A credit card number.
+13 (D) A financial account number or debit card number in
+14 combination with a security code, password, or access code
+15 that would permit access to the person's account; or
+16 (3) information collected by an adult oriented website operator,
+17 or their designee, under IC 24-4-23; or
+18 (4) information collected by a social media operator, or their
+19 designee, under IC 24-4-24.
+20 The term does not include information that is lawfully obtained from
+21 publicly available information or from federal, state, or local
+22 government records lawfully made available to the general public.
+23 SECTION 3. IC 24-5-0.5-3, AS AMENDED BY P.L.104-2024,
+24 SECTION 42, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+25 JULY 1, 2025]: Sec. 3. (a) A supplier may not commit an unfair,
+26 abusive, or deceptive act, omission, or practice in connection with a
+27 consumer transaction. Such an act, omission, or practice by a supplier
+28 is a violation of this chapter whether it occurs before, during, or after
+29 the transaction. An act, omission, or practice prohibited by this section
+30 includes both implicit and explicit misrepresentations.
+31 (b) Without limiting the scope of subsection (a), the following acts,
+32 and the following representations as to the subject matter of a
+33 consumer transaction, made orally, in writing, or by electronic
+34 communication, by a supplier, are deceptive acts:
+35 (1) That such subject of a consumer transaction has sponsorship,
+36 approval, performance, characteristics, accessories, uses, or
+37 benefits it does not have which the supplier knows or should
+38 reasonably know it does not have.
+39 (2) That such subject of a consumer transaction is of a particular
+40 standard, quality, grade, style, or model, if it is not and if the
+41 supplier knows or should reasonably know that it is not.
+42 (3) That such subject of a consumer transaction is new or unused,
+2025 IN 11—LS 6058/DI 149
+
+5
+1 if it is not and if the supplier knows or should reasonably know
+2 that it is not.
+3 (4) That such subject of a consumer transaction will be supplied
+4 to the public in greater quantity than the supplier intends or
+5 reasonably expects.
+6 (5) That replacement or repair constituting the subject of a
+7 consumer transaction is needed, if it is not and if the supplier
+8 knows or should reasonably know that it is not.
+9 (6) That a specific price advantage exists as to such subject of a
+10 consumer transaction, if it does not and if the supplier knows or
+11 should reasonably know that it does not.
+12 (7) That the supplier has a sponsorship, approval, or affiliation in
+13 such consumer transaction the supplier does not have, and which
+14 the supplier knows or should reasonably know that the supplier
+15 does not have.
+16 (8) That such consumer transaction involves or does not involve
+17 a warranty, a disclaimer of warranties, or other rights, remedies,
+18 or obligations, if the representation is false and if the supplier
+19 knows or should reasonably know that the representation is false.
+20 (9) That the consumer will receive a rebate, discount, or other
+21 benefit as an inducement for entering into a sale or lease in return
+22 for giving the supplier the names of prospective consumers or
+23 otherwise helping the supplier to enter into other consumer
+24 transactions, if earning the benefit, rebate, or discount is
+25 contingent upon the occurrence of an event subsequent to the time
+26 the consumer agrees to the purchase or lease.
+27 (10) That the supplier is able to deliver or complete the subject of
+28 the consumer transaction within a stated period of time, when the
+29 supplier knows or should reasonably know the supplier could not.
+30 If no time period has been stated by the supplier, there is a
+31 presumption that the supplier has represented that the supplier
+32 will deliver or complete the subject of the consumer transaction
+33 within a reasonable time, according to the course of dealing or the
+34 usage of the trade.
+35 (11) That the consumer will be able to purchase the subject of the
+36 consumer transaction as advertised by the supplier, if the supplier
+37 does not intend to sell it.
+38 (12) That the replacement or repair constituting the subject of a
+39 consumer transaction can be made by the supplier for the estimate
+40 the supplier gives a customer for the replacement or repair, if the
+41 specified work is completed and:
+42 (A) the cost exceeds the estimate by an amount equal to or
+2025 IN 11—LS 6058/DI 149
+
+6
+1 greater than ten percent (10%) of the estimate;
+2 (B) the supplier did not obtain written permission from the
+3 customer to authorize the supplier to complete the work even
+4 if the cost would exceed the amounts specified in clause (A);
+5 (C) the total cost for services and parts for a single transaction
+6 is more than seven hundred fifty dollars ($750); and
+7 (D) the supplier knew or reasonably should have known that
+8 the cost would exceed the estimate in the amounts specified in
+9 clause (A).
+10 (13) That the replacement or repair constituting the subject of a
+11 consumer transaction is needed, and that the supplier disposes of
+12 the part repaired or replaced earlier than seventy-two (72) hours
+13 after both:
+14 (A) the customer has been notified that the work has been
+15 completed; and
+16 (B) the part repaired or replaced has been made available for
+17 examination upon the request of the customer.
+18 (14) Engaging in the replacement or repair of the subject of a
+19 consumer transaction if the consumer has not authorized the
+20 replacement or repair, and if the supplier knows or should
+21 reasonably know that it is not authorized.
+22 (15) The act of misrepresenting the geographic location of the
+23 supplier by listing an alternate business name or an assumed
+24 business name (as described in IC 23-0.5-3-4) in a local telephone
+25 directory if:
+26 (A) the name misrepresents the supplier's geographic location;
+27 (B) the listing fails to identify the locality and state of the
+28 supplier's business;
+29 (C) calls to the local telephone number are routinely forwarded
+30 or otherwise transferred to a supplier's business location that
+31 is outside the calling area covered by the local telephone
+32 directory; and
+33 (D) the supplier's business location is located in a county that
+34 is not contiguous to a county in the calling area covered by the
+35 local telephone directory.
+36 (16) The act of listing an alternate business name or assumed
+37 business name (as described in IC 23-0.5-3-4) in a directory
+38 assistance data base if:
+39 (A) the name misrepresents the supplier's geographic location;
+40 (B) calls to the local telephone number are routinely forwarded
+41 or otherwise transferred to a supplier's business location that
+42 is outside the local calling area; and
+2025 IN 11—LS 6058/DI 149
+
+7
+1 (C) the supplier's business location is located in a county that
+2 is not contiguous to a county in the local calling area.
+3 (17) The violation by a supplier of IC 24-3-4 concerning
+4 cigarettes for import or export.
+5 (18) The act of a supplier in knowingly selling or reselling a
+6 product to a consumer if the product has been recalled, whether
+7 by the order of a court or a regulatory body, or voluntarily by the
+8 manufacturer, distributor, or retailer, unless the product has been
+9 repaired or modified to correct the defect that was the subject of
+10 the recall.
+11 (19) The violation by a supplier of 47 U.S.C. 227, including any
+12 rules or regulations issued under 47 U.S.C. 227.
+13 (20) The violation by a supplier of the federal Fair Debt
+14 Collection Practices Act (15 U.S.C. 1692 et seq.), including any
+15 rules or regulations issued under the federal Fair Debt Collection
+16 Practices Act (15 U.S.C. 1692 et seq.).
+17 (21) A violation of IC 24-5-7 (concerning health spa services), as
+18 set forth in IC 24-5-7-17.
+19 (22) A violation of IC 24-5-8 (concerning business opportunity
+20 transactions), as set forth in IC 24-5-8-20.
+21 (23) A violation of IC 24-5-10 (concerning home consumer
+22 transactions), as set forth in IC 24-5-10-18.
+23 (24) A violation of IC 24-5-11 (concerning real property
+24 improvement contracts), as set forth in IC 24-5-11-14.
+25 (25) A violation of IC 24-5-12 (concerning telephone
+26 solicitations), as set forth in IC 24-5-12-23.
+27 (26) A violation of IC 24-5-13.5 (concerning buyback motor
+28 vehicles), as set forth in IC 24-5-13.5-14.
+29 (27) A violation of IC 24-5-14 (concerning automatic
+30 dialing-announcing devices), as set forth in IC 24-5-14-13.
+31 (28) A violation of IC 24-5-15 (concerning credit services
+32 organizations), as set forth in IC 24-5-15-11.
+33 (29) A violation of IC 24-5-16 (concerning unlawful motor
+34 vehicle subleasing), as set forth in IC 24-5-16-18.
+35 (30) A violation of IC 24-5-17 (concerning environmental
+36 marketing claims), as set forth in IC 24-5-17-14.
+37 (31) A violation of IC 24-5-19 (concerning deceptive commercial
+38 solicitation), as set forth in IC 24-5-19-11.
+39 (32) A violation of IC 24-5-21 (concerning prescription drug
+40 discount cards), as set forth in IC 24-5-21-7.
+41 (33) A violation of IC 24-5-23.5-7 (concerning real estate
+42 appraisals), as set forth in IC 24-5-23.5-9.
+2025 IN 11—LS 6058/DI 149
+
+8
+1 (34) A violation of IC 24-5-26 (concerning identity theft), as set
+2 forth in IC 24-5-26-3.
+3 (35) A violation of IC 24-5.5 (concerning mortgage rescue fraud),
+4 as set forth in IC 24-5.5-6-1.
+5 (36) A violation of IC 24-8 (concerning promotional gifts and
+6 contests), as set forth in IC 24-8-6-3.
+7 (37) A violation of IC 21-18.5-6 (concerning representations
+8 made by a postsecondary credit bearing proprietary educational
+9 institution), as set forth in IC 21-18.5-6-22.5.
+10 (38) A violation of IC 24-5-15.5 (concerning collection actions of
+11 a plaintiff debt buyer), as set forth in IC 24-5-15.5-6.
+12 (39) A violation of IC 24-14 (concerning towing services), as set
+13 forth in IC 24-14-10-1.
+14 (40) A violation of IC 24-5-14.5 (concerning misleading or
+15 inaccurate caller identification information), as set forth in
+16 IC 24-5-14.5-12.
+17 (41) A violation of IC 24-5-27 (concerning intrastate inmate
+18 calling services), as set forth in IC 24-5-27-27.
+19 (42) A violation of IC 15-21 (concerning sales of dogs by retail
+20 pet stores), as set forth in IC 15-21-7-4.
+21 (43) A violation of IC 24-4-23 (concerning the security of
+22 information collected and transmitted by an adult oriented website
+23 operator), as set forth in IC 24-4-23-14.
+24 (44) A violation of IC 24-4-24 (concerning the security of
+25 information collected and transmitted by a social media
+26 operator), as set forth in IC 24-4-24-10.
+27 (c) Any representations on or within a product or its packaging or
+28 in advertising or promotional materials which would constitute a
+29 deceptive act shall be the deceptive act both of the supplier who places
+30 such representation thereon or therein, or who authored such materials,
+31 and such other suppliers who shall state orally or in writing that such
+32 representation is true if such other supplier shall know or have reason
+33 to know that such representation was false.
+34 (d) If a supplier shows by a preponderance of the evidence that an
+35 act resulted from a bona fide error notwithstanding the maintenance of
+36 procedures reasonably adopted to avoid the error, such act shall not be
+37 deceptive within the meaning of this chapter.
+38 (e) It shall be a defense to any action brought under this chapter that
+39 the representation constituting an alleged deceptive act was one made
+40 in good faith by the supplier without knowledge of its falsity and in
+41 reliance upon the oral or written representations of the manufacturer,
+42 the person from whom the supplier acquired the product, any testing
+2025 IN 11—LS 6058/DI 149
+
+9
+1 organization, or any other person provided that the source thereof is
+2 disclosed to the consumer.
+3 (f) For purposes of subsection (b)(12), a supplier that provides
+4 estimates before performing repair or replacement work for a customer
+5 shall give the customer a written estimate itemizing as closely as
+6 possible the price for labor and parts necessary for the specific job
+7 before commencing the work.
+8 (g) For purposes of subsection (b)(15) and (b)(16), a telephone
+9 company or other provider of a telephone directory or directory
+10 assistance service or its officer or agent is immune from liability for
+11 publishing the listing of an alternate business name or assumed
+12 business name of a supplier in its directory or directory assistance data
+13 base unless the telephone company or other provider of a telephone
+14 directory or directory assistance service is the same person as the
+15 supplier who has committed the deceptive act.
+16 (h) For purposes of subsection (b)(18), it is an affirmative defense
+17 to any action brought under this chapter that the product has been
+18 altered by a person other than the defendant to render the product
+19 completely incapable of serving its original purpose.
+20 SECTION 4. IC 34-6-2-83.2 IS ADDED TO THE INDIANA CODE
+21 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+22 1, 2025]: Sec. 83.2. "Minor user", for purposes of IC 34-21.7, has
+23 the meaning set forth in IC 34-21.7-1-1.
+24 SECTION 5. IC 34-6-2-138.5 IS ADDED TO THE INDIANA
+25 CODE AS A NEW SECTION TO READ AS FOLLOWS
+26 [EFFECTIVE JULY 1, 2025]: Sec. 138.5. "Social media", for
+27 purposes of IC 34-21.7, has the meaning set forth in IC 34-21.7-1-1.
+28 SECTION 6. IC 34-6-2-138.6 IS ADDED TO THE INDIANA
+29 CODE AS A NEW SECTION TO READ AS FOLLOWS
+30 [EFFECTIVE JULY 1, 2025]: Sec. 138.6. "Social media bullying",
+31 for purposes of IC 34-21.7, has the meaning set forth in
+32 IC 34-21.7-1-1.
+33 SECTION 7. IC 34-21.7 IS ADDED TO THE INDIANA CODE AS
+34 A NEW ARTICLE TO READ AS FOLLOWS [EFFECTIVE JULY 1,
+35 2025]:
+36 ARTICLE 21.7. CAUSES OF ACTION: SOCIAL MEDIA
+37 BULLYING
+38 Chapter 1. Definitions
+39 Sec. 1. The following definitions apply throughout this article:
+40 (1) "Minor user" has the meaning set forth in IC 24-4-24-1.
+41 (2) "Social media" has the meaning set forth in IC 4-2-6-15.5.
+42 (3) "Social media bullying" means bullying (as defined in
+2025 IN 11—LS 6058/DI 149
+
+10
+1 IC 20-33-8-0.2) that occurs through the use of social media.
+2 Chapter 2. Social Media Bullying
+3 Sec. 1. (a) A minor user who is subject to social media bullying
+4 may bring a civil cause of action under this chapter.
+5 (b) The minor user, through a parent, guardian, custodian, or
+6 next friend, may bring an action against:
+7 (1) the individual who committed the social media bullying; or
+8 (2) the individual and a parent or legal guardian of the
+9 individual who committed the social media bullying if the
+10 individual was less than eighteen (18) years of age when the
+11 social media bullying occurred.
+12 Sec. 2. (a) A minor user who prevails in an action brought under
+13 this chapter is entitled to:
+14 (1) compensatory damages;
+15 (2) injunctive relief;
+16 (3) reasonable attorney's fees; and
+17 (4) court costs.
+18 (b) This section does not affect other rights or remedies
+19 available.
+20 Sec. 3. An action brought under this chapter must be filed not
+21 later than two (2) years from the date the minor user subject to the
+22 social media bullying reaches eighteen (18) years of age.
+2025 IN 11—LS 6058/DI 149

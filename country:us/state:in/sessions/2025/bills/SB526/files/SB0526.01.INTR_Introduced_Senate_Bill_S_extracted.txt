@@ -1,0 +1,255 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 526
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-11; IC 3-11.5.
+Synopsis: Absentee ballot retraction. Requires certain voting systems
+to include a feature that allows an absentee ballot to be retracted before
+tabulation of the ballot if the ballot is required to be rejected. Requires
+the public test of a voting system to test whether a rejected ballot is
+retracted. Voids a March 25, 2022, advisory opinion adopted by the
+Indiana election commission.
+Effective: July 1, 2025.
+Gaskill
+January 16, 2025, read first time and referred to Committee on Elections.
+2025 IN 526—LS 7472/DI 149
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 526
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-11-13-22, AS AMENDED BY P.L.227-2023,
+2 SECTION 97, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 22. (a) This section applies to:
+4 (1) a ballot card voting system; and
+5 (2) a voting system that includes features of a ballot card voting
+6 system and a direct record electronic voting system.
+7 (b) Not later than seventy-four (74) days before election day, for
+8 each county planning to use automatic tabulating machines at the next
+9 election, VSTOP shall provide each county election board with a
+10 randomly sorted list of unique identification numbers for the inventory
+11 of machines in the county maintained under IC 3-11-16-4. Starting at
+12 the top of the list, the county election board shall select machines in the
+13 list in the order listed so that:
+14 (1) if a machine to be selected in the list is not scheduled to be
+15 used in the upcoming election, the selection process will move to
+16 the next machine in the order listed;
+17 (2) each selected machine is scheduled to be used in the
+2025 IN 526—LS 7472/DI 149
+
+2
+1 upcoming election; and
+2 (3) the number of machines selected is not less than five percent
+3 (5%) of the machines in the county scheduled by the county
+4 election board to be used in the upcoming election.
+5 (c) The county election board shall test the machines as described
+6 in subsection (b) to ascertain that the machines will correctly do the
+7 following:
+8 (1) Count the votes cast for straight party tickets, for all
+9 candidates (including write-in candidates), and on all public
+10 questions.
+11 (2) Retract an absentee ballot card of a voter who is later
+12 found disqualified or whose ballot may not be counted, in
+13 accordance with IC 3-11.5-4-6, before the voter's ballot is
+14 tabulated.
+15 If an individual attending the public test requests that additional
+16 automatic tabulating machines be tested, then the county election board
+17 shall select and test additional machines from the list in the manner
+18 described in subsection (b).
+19 (d) If VSTOP does not provide the lists under subsection (b) not
+20 later than sixty (60) days before the election, the county election board
+21 shall establish and implement a procedure for random selection of not
+22 less than five percent (5%) of the machines in the county to be used in
+23 the upcoming election. The county election board shall then test the
+24 machines selected as described in subsection (c).
+25 (e) Not later than seven (7) days after conducting the test under
+26 subsection (c), the county election board shall certify to the election
+27 division that the test has been conducted in conformity with subsection
+28 (c). The testing under subsection (c) must begin before absentee voting
+29 begins in the office of the circuit court clerk under IC 3-11-10-26.
+30 (f) Public notice of the time and place shall be given at least
+31 forty-eight (48) hours before the test. The notice shall be published
+32 once in accordance with IC 5-3-1-4.
+33 (g) If a county election board determines that:
+34 (1) a ballot:
+35 (A) must be reprinted or corrected as provided by
+36 IC 3-11-2-16 because of the omission of a candidate, political
+37 party, or public question from the ballot; or
+38 (B) is an absentee ballot that a voter is entitled to recast under
+39 IC 3-11.5-4-2 because the absentee ballot includes a candidate
+40 for election to office who:
+41 (i) ceased to be a candidate; and
+42 (ii) has been succeeded by a candidate selected under
+2025 IN 526—LS 7472/DI 149
+
+3
+1 IC 3-13-1 or IC 3-13-2; and
+2 (2) ballots used in the test conducted under this section were not
+3 reprinted or corrected to remove the omission of a candidate,
+4 political party, or public question, or indicate the name of the
+5 successor candidate;
+6 the county election board shall conduct an additional public test
+7 described in subsection (c) using the reprinted or corrected ballots.
+8 Notice of the time and place of the additional test shall be given in
+9 accordance with IC 5-14-1.5, but publication of the notice in
+10 accordance with IC 5-3-1-4 is not required.
+11 (h) Notwithstanding IC 3-5-4-1.7, a county election board may send
+12 a signed form from a public test to the election division by electronic
+13 mail or fax.
+14 SECTION 2. IC 3-11-13-24, AS AMENDED BY P.L.193-2021,
+15 SECTION 52, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+16 JULY 1, 2025]: Sec. 24. (a) This subsection applies to a ballot card
+17 voting system. The test required by section 22 of this chapter must:
+18 (1) be conducted by processing a preaudited group of ballot cards
+19 marked so as to record a predetermined number of valid votes for
+20 each candidate and on each public question;
+21 (2) include for each office one (1) or more ballot cards that have
+22 votes in excess of the number allowed by law in order to test the
+23 ability of the automatic tabulating machines to reject the votes;
+24 and
+25 (3) include at least one (1) ballot from three (3) different precincts
+26 where an election will be conducted.
+27 (b) This subsection applies to a voting system that includes features
+28 of a ballot card voting system and a direct record electronic voting
+29 system. The test required by section 22 of this chapter must:
+30 (1) be conducted by the entry of:
+31 (A) a preaudited group of ballots; and
+32 (B) at least ten (10) ballots cast by using the headphone or a
+33 sip/puff device;
+34 so as to record a predetermined number of valid votes for each
+35 candidate and on each public question; and
+36 (2) include at least one (1) ballot for each office and public
+37 question that has votes in excess of the number allowed by law in
+38 order to test the ability of the voting system to reject the
+39 overvotes.
+40 (c) This subsection applies to a voting system described in
+41 subsections (a) and (b). The test required under section 22 of this
+42 chapter must include at least one (1) ballot that must be rejected
+2025 IN 526—LS 7472/DI 149
+
+4
+1 under IC 3-11.5-4-13, and the voting system must void the ballot in
+2 accordance with IC 3-11.5-4-6 before the ballot is tabulated.
+3 SECTION 3. IC 3-11-13-24.5, AS ADDED BY P.L.193-2021,
+4 SECTION 53, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2025]: Sec. 24.5. Immediately following the completion of the
+6 test required by section 22 of this chapter, the county election board
+7 shall enter the vote totals from the voting system tabulator tested under
+8 this chapter into the component of the voting system used by the county
+9 election board to tabulate and canvass the election results under
+10 IC 3-12-4. The board shall determine whether the component of the
+11 voting system properly tabulates and determines:
+12 (1) the votes cast in each of the precincts; and
+13 (2) the total for each candidate and public question on the ballots
+14 tested under this chapter; and
+15 (3) that a ballot designated as rejected under section 24(c) of
+16 this chapter is not included.
+17 SECTION 4. IC 3-11-14.5-5, AS AMENDED BY P.L.193-2021,
+18 SECTION 58, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+19 JULY 1, 2025]: Sec. 5. (a) The test required by this chapter must
+20 include the following:
+21 (1) The visual inspection of the voting system and ballot labels.
+22 (2) The manual entry of a preaudited group of ballots marked so
+23 as to record a predetermined number of valid votes for each
+24 candidate and on each public question.
+25 (3) At least one (1) ballot for each office that has votes in excess
+26 of the number allowed by law in order to test the ability of the
+27 electronic voting system to reject the overvotes.
+28 (b) The test required by this chapter must include the following:
+29 (1) The entry of a preaudited group of at least one (1) ballot from
+30 three (3) different precincts where an election will be conducted
+31 to:
+32 (1) (A) test the functionality of the system components used by
+33 a voter with disabilities to independently and privately cast a
+34 ballot; and
+35 (2) (B) record a predetermined number of valid votes for each
+36 candidate and on each public question.
+37 (2) At least one (1) ballot that must be rejected under
+38 IC 3-11.5-4-13 that the voting system must void in accordance
+39 with IC 3-11.5-4-6 before the ballot is tabulated.
+40 SECTION 5. IC 3-11-14.5-8, AS ADDED BY P.L.221-2005,
+41 SECTION 91, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]: Sec. 8. (a) Immediately following the completion of
+2025 IN 526—LS 7472/DI 149
+
+5
+1 the voting system test under section 5 of this chapter, the county
+2 election board shall enter the vote totals from the voting systems tested
+3 under this chapter into the component of the voting system used by the
+4 county election board to tabulate election results under IC 3-12-3.5.
+5 (b) The board shall determine whether this component of the voting
+6 system properly tabulates the votes cast in each of the precincts tested
+7 under this chapter, including that the system properly voided a
+8 rejected ballot under section 5(b)(2) of this chapter.
+9 SECTION 6. IC 3-11-15-26, AS AMENDED BY P.L.219-2013,
+10 SECTION 52, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]: Sec. 26. (a) The ballot counting software must be
+12 designed in a modular fashion and not be self-modifying. Modular
+13 programs must consist of code written in relatively small and easily
+14 identifiable sections, with each unit having a single entry point and a
+15 single exit point. Each module must have a specific function that can
+16 be tested and verified more or less independently of the remainder of
+17 the code.
+18 (b) A voting system must include a retraction feature that allows
+19 a vote cast on an absentee ballot that is:
+20 (1) scanned into:
+21 (A) a ballot card voting system; or
+22 (B) an optical scan ballot card system; or
+23 (2) entered into an electronic voting system;
+24 to be retracted if it is determined that the absentee ballot must be
+25 rejected under IC 3-11.5.
+26 (c) The retraction feature described in subsection (b) must
+27 assign a unique identification number to each absentee ballot. The
+28 unique identification number assigned to an absentee ballot may
+29 not include any of the following information about the voter who
+30 cast the absentee ballot:
+31 (1) Name.
+32 (2) Voter identification number assigned under IC 3-7-13-13.
+33 (3) Residence or mailing address.
+34 (4) Telephone number.
+35 (5) Social Security number.
+36 (6) Date of birth.
+37 (7) Date the voter registered.
+38 (8) Indiana driver's license or state identification number
+39 assigned by the bureau of motor vehicles.
+40 (d) A county election board must implement a procedure to keep
+41 the unique identification number described in this section secure
+42 from unauthorized access. All unique identification numbers and
+2025 IN 526—LS 7472/DI 149
+
+6
+1 any list that contains a unique identification number is exempt
+2 from disclosure, inspection, or copying under IC 5-14-3-4(b)(10).
+3 SECTION 7. IC 3-11.5-1-5 IS ADDED TO THE INDIANA CODE
+4 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+5 1, 2025]: Sec. 5. Advisory opinion 2022-8, adopted by the election
+6 commission on March 25, 2022, is void.
+7 SECTION 8. IC 3-11.5-8-1, AS ADDED BY P.L.157-2019,
+8 SECTION 35, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+9 JULY 1, 2025]: Sec. 1. (a) The county election board shall make an
+10 initial determination concerning whether any absentee ballot cast on an
+11 electronic voting system must be rejected for any grounds under
+12 IC 3-11.5-4-13.
+13 (b) If the county election board makes an initial determination under
+14 subsection (a) that an absentee ballot must be rejected, the county
+15 election board shall void the absentee ballot on the electronic voting
+16 system by retracting the absentee ballot from the voting system.
+2025 IN 526—LS 7472/DI 149
