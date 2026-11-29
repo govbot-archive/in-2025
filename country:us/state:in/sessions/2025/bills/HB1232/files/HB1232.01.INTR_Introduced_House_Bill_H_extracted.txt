@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1232
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 5-2-13-8; IC 10-13-3-35.
+Synopsis: IDACS. Clarifies that certain information shall be entered
+into the Indiana data and communication system (IDACS) within 24
+hours of the information's receipt. Provides that the state police
+department, in consultation with the criminal justice institute, may take
+certain actions for noncompliance. Makes conforming amendments.
+Effective: July 1, 2025.
+Shonkwiler
+January 9, 2025, read first time and referred to Committee on Veterans Affairs and Public
+Safety.
+2025 IN 1232—LS 7640/DI 116
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1232
+A BILL FOR AN ACT to amend the Indiana Code concerning
+public safety.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 5-2-13-8 IS AMENDED TO READ AS FOLLOWS
+2 [EFFECTIVE JULY 1, 2025]: Sec. 8. (a) An agency may apply to the
+3 criminal justice institute to receive grants from the fund under this
+4 chapter.
+5 (b) Subject to IC 10-13-3-35(d), the criminal justice institute shall
+6 approve or deny a grant application submitted under this chapter.
+7 (c) An agency may receive a grant in the amount of one hundred
+8 thousand dollars ($100,000) to train, equip, and pay the first three (3)
+9 years' salary for one (1) officer. An agency may receive a grant for an
+10 amount of up to one hundred thousand dollars ($100,000) to purchase
+11 equipment or hire and train persons to permit the agency to increase by
+12 one (1) the number of officers on patrol in the community. An agency
+13 may receive more than one (1) grant under this chapter.
+14 (d) A grant awarded under this chapter must be used to supplement
+15 funds available to an agency, and an agency may not use a grant to
+16 replace funds that the agency would normally spend for training,
+17 personnel, equipment, and other agency expenses.
+2025 IN 1232—LS 7640/DI 116
+
+2
+1 SECTION 2. IC 10-13-3-35, AS AMENDED BY P.L.23-2023,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 35. (a) On a daily basis, All law enforcement
+4 agencies shall enter into the Indiana data and communication system
+5 (IDACS) computer the following information within twenty-four
+6 (24) hours of receipt:
+7 (1) All information concerning stolen or recovered property,
+8 including the following:
+9 (A) Motor vehicles.
+10 (B) Firearms.
+11 (C) Securities.
+12 (D) Boats.
+13 (E) License plates.
+14 (F) Other stolen or recovered property.
+15 (2) All information concerning fugitives charged with a crime,
+16 including information concerning extradition.
+17 (3) All information concerning runaways, missing and
+18 unidentified persons, and missing children (as defined in
+19 IC 10-13-5-4), including information concerning the release of
+20 those persons to the custody of a parent or guardian.
+21 (4) Information contained in a protective order, including any
+22 modifications or extensions issued by a court and filed with a law
+23 enforcement agency as required in IC 5-2-9-6(f).
+24 (5) Information received from a court concerning a prohibited
+25 person under IC 33-24-6-15.
+26 (b) On a daily basis, All law enforcement agencies shall do the
+27 following with the information described in subsection (a) within
+28 twenty-four (24) hours of receipt:
+29 (1) Enter all information concerning missing children (as defined
+30 in IC 10-13-5-4) into the National Crime Information Center's
+31 Missing Person File.
+32 (2) Enter all information concerning warrants issued for a person
+33 who allegedly abducted or unlawfully retained a missing child
+34 into the National Crime Information Center's Wanted Person File.
+35 (3) Enter all information concerning unidentified persons into the
+36 National Crime Information Center's Unidentified Person File.
+37 (4) Enter all information concerning a protective order, a
+38 workplace violence restraining order, or a no contact order
+39 involving intimate partners into the National Crime Information
+40 Center's (NCIC) Protection Order File if the order qualifies under
+41 NCIC rules.
+42 (c) If a protective order, a no contact order, or a workplace violence
+2025 IN 1232—LS 7640/DI 116
+
+3
+1 restraining order is removed from a depository established under
+2 IC 5-2-9, the law enforcement agency responsible for the depository
+3 shall delete the information entered under subsection (a)(4) from the
+4 Indiana data and communication system (IDACS) computer.
+5 (d) Notwithstanding any other law, the department, in
+6 consultation with the institute, may determine that a law
+7 enforcement agency is ineligible to receive law enforcement
+8 training grants from the institute if the law enforcement agency
+9 fails to timely enter information in accordance with the
+10 requirements set forth in this section. The law enforcement agency
+11 remains ineligible for law enforcement training grants until the law
+12 enforcement agency remedies the deficiency in a manner
+13 prescribed by the department. The institute may not award a law
+14 enforcement training grant to a law enforcement agency that is
+15 determined to be ineligible for a grant under this subsection until
+16 the department notifies the institute that the law enforcement
+17 agency has remedied its deficiency.
+2025 IN 1232—LS 7640/DI 116

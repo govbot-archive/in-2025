@@ -1,0 +1,1312 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1637
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 10-19; IC 10-21; IC 13-17-9; IC 20-19-3-14;
+IC 22-12-7; IC 22-14-2; IC 22-15; IC 35-31.5-2-185; IC 36-7-2-9.1;
+IC 36-8-10.5.
+Synopsis: School and public safety matters. Provides for the
+appointment of a fire chief, or the fire chief's designee, to a county
+school safety commission. Establishes the office of school safety within
+the department of homeland security (department) for the purpose of
+coordinating and administering school security and safety resources.
+Changes the composition of the secured school safety board. Requires
+a school safety plan to include measures to annually inspect each
+protective door assembly on school buildings to ensure compliance
+with standards established by the fire prevention and building safety
+commission. Authorizes the department to issue enforcement orders in
+accordance with rules adopted by the board of firefighting personnel
+standards and education. Removes emergency medical services
+enforcement authority from the state fire marshal's management
+authority. Provides that the department, a fire department, or a
+volunteer fire department may open burn for fire training purposes if
+certain conditions are met. Makes various changes to provisions
+relating to the department's enforcement authority pertaining to the
+administrative adjudication of building fire and safety laws. Requires
+that a city, town, or county that requires a building permit for the
+construction of a Class 2 structure to allow the inspection to be
+conducted by third party inspectors. Amends the definition of "law
+enforcement officer" to include the state fire marshal and the executive
+director or fire investigator of the department. Repeals the provision
+establishing the department of education's division of school building
+physical security and safety. Makes conforming amendments.
+Effective: Upon passage; July 1, 2025.
+Bartels
+January 21, 2025, read first time and referred to Committee on Veterans Affairs and Public
+Safety.
+2025 IN 1637—LS 7685/DI 116
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1637
+A BILL FOR AN ACT to amend the Indiana Code concerning
+public safety.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 10-19-3.5 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]:
+4 Chapter 3.5. Office of School Safety
+5 Sec. 1. As used in this chapter, "director" refers to the director
+6 of the office of school safety appointed under section 5 of this
+7 chapter.
+8 Sec. 2. As used in this chapter, "office" refers to the office of
+9 school safety established in section 4 of this chapter.
+10 Sec. 3. As used in this chapter "physical security" refers to
+11 security measures that are designed to deny unauthorized access
+12 to a building or facility, including equipment and resources, and to
+13 protect individuals and property from damage or harm.
+14 Sec. 4. The office of school safety is established as an office
+15 within the department of homeland security for the purpose of
+16 coordinating and administering school safety resources.
+17 Sec. 5. The executive director shall appoint a director of the
+2025 IN 1637—LS 7685/DI 116
+
+2
+1 office. The director shall do the following:
+2 (1) Serve as the executive head of the office.
+3 (2) Advise executive state agencies and political subdivisions
+4 regarding state best practices concerning matters relating to
+5 school safety.
+6 (3) Oversee the duties of the office and coordinate school
+7 safety resources in consultation with other state agencies and
+8 provide leadership regarding school safety matters.
+9 Sec. 6. (a) The office shall:
+10 (1) establish and maintain guidelines for using professional
+11 architectural and engineering services to integrate physical
+12 security improvements and safety practices in the
+13 construction, renovation, repair, or alteration of a school
+14 facility;
+15 (2) carry out the office's responsibilities with regards to the
+16 school safety specialist training and certification program
+17 established by IC 10-21-1-13;
+18 (3) establish and maintain guidelines for establishing
+19 emergency response protocols in cooperation with other state
+20 agencies;
+21 (4) carry out the office's responsibilities to safe school
+22 committees established under IC 10-21-1-14;
+23 (5) coordinate the department's response and recovery
+24 assistance to a school in the event of a manmade or natural
+25 disaster;
+26 (6) provide information and guidance to assist school
+27 corporations or schools to establish mutual aid disaster
+28 assistance agreements with other schools or school
+29 corporations;
+30 (7) study and collect information to integrate lessons learned
+31 from previous school disasters throughout the country into
+32 the curriculum of the school safety specialist training and
+33 certification program established by IC 10-21-1-13 and
+34 guidelines established by the division under this subsection;
+35 (8) establish and maintain guidelines, in consultation with the
+36 department of education and institute for criminal justice, for
+37 developing and maintaining school safety plans as described
+38 in IC 10-21-1-10 and IC 10-21-1-11; and
+39 (9) assist the secured school safety board established by
+40 IC 10-21-1-3 in conducting the review and submitting the
+41 report as described in IC 10-21-1-8.
+42 (b) The office may:
+2025 IN 1637—LS 7685/DI 116
+
+3
+1 (1) request a meeting with a school corporation or charter
+2 school to review a school safety plan as described in
+3 IC 10-21-1-10;
+4 (2) request to provide an onsite safety review for a school
+5 corporation or charter school;
+6 (3) request to provide guidance or assistance relating to school
+7 safety matters to a school corporation or charter school;
+8 (4) provide assistance or guidance relating to school safety
+9 matters upon request by a nonpublic school that has
+10 voluntarily become accredited under IC 20-31-4.1 or is
+11 accredited by a national or regional accrediting agency that
+12 is recognized by the state board; and
+13 (5) provide assistance or guidance relating to school safety
+14 matters upon request by a county school safety commission
+15 established under IC 10-21-1-12.
+16 (c) The office shall maintain a secure website to provide school
+17 officials and public safety officials access to information that is
+18 considered classified under IC 5-14-3-4(b)(1), IC 5-14-3-4(b)(18),
+19 and IC 5-14-3-4(b)(19) or other sensitive information that may
+20 assist school officials and public safety officials in improving school
+21 safety or responding to a manmade or natural disaster.
+22 (d) The office shall maintain a public website that contains:
+23 (1) the guidelines established by the office under subsection
+24 (a);
+25 (2) best practices pertaining to school safety; and
+26 (3) any other information the office determines may be
+27 necessary to carry out the office's duties or responsibilities
+28 under this section.
+29 SECTION 2. IC 10-19-7-3, AS AMENDED BY P.L.56-2023,
+30 SECTION 78, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2025]: Sec. 3. (a) The state fire marshal appointed under
+32 IC 22-14-2-2 shall manage the department's administration of the
+33 following:
+34 (1) IC 16-31.
+35 (2) (1) IC 22-11.
+36 (3) (2) IC 22-12.
+37 (4) (3) IC 22-13.
+38 (5) (4) IC 22-14.
+39 (6) (5) IC 22-15.
+40 (b) In carrying out the duties under subsection (a), the state fire
+41 marshal shall do the following:
+42 (1) Provide department staff to support the fire prevention and
+2025 IN 1637—LS 7685/DI 116
+
+4
+1 building safety commission established by IC 22-12-2-1.
+2 (2) Partner with state agencies, including the Indiana department
+3 of health and state educational institutions, to develop public
+4 safety education and outreach programs.
+5 (c) The state fire marshal may not exercise any powers or perform
+6 any duties specifically assigned to either of the following:
+7 (1) The fire prevention and building safety commission.
+8 (2) The state building commissioner.
+9 (d) The state fire marshal may delegate the state fire marshal's
+10 authority to the appropriate department staff.
+11 SECTION 3. IC 10-21-1-3, AS AMENDED BY P.L.43-2021,
+12 SECTION 34, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2025]: Sec. 3. (a) The secured school safety board is
+14 established to approve or disapprove applications for matching grants
+15 to fund programs described in section 2(a)(1) of this chapter and grants
+16 described in section 2(a)(2) of this chapter to fund the initial set up
+17 costs for an active event warning system.
+18 (b) The board consists of seven (7) eleven (11) members appointed
+19 as follows:
+20 (1) The executive director of the department of homeland security
+21 or the executive director's designee. The executive director of the
+22 department of homeland security or the executive director's
+23 designee serves as the chairperson of the board.
+24 (2) The attorney general or the attorney general's designee.
+25 (3) The superintendent of the state police department or the
+26 superintendent's designee.
+27 (4) A local law enforcement officer appointed by the governor.
+28 (5) The secretary of education or the secretary's designee.
+29 (6) The director of the criminal justice institute or the director's
+30 designee.
+31 (7) An employee of a local school corporation or a charter school
+32 appointed by the governor.
+33 (8) An employee of a charter school appointed by the
+34 governor.
+35 (9) A school resource officer appointed by the governor.
+36 (10) An emergency medical responder appointed by the
+37 governor.
+38 (11) A firefighter appointed by the governor.
+39 (c) The board shall establish criteria to be used in evaluating
+40 applications for grants from the fund. These criteria must:
+41 (1) be consistent with the fund's goals; and
+42 (2) provide for an equitable distribution of grants to school
+2025 IN 1637—LS 7685/DI 116
+
+5
+1 corporations, charter schools, and accredited nonpublic schools
+2 located throughout Indiana.
+3 SECTION 4. IC 10-21-1-10, AS AMENDED BY P.L.135-2024,
+4 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2025]: Sec. 10. (a) A school corporation shall develop a
+6 school safety plan in accordance with subsection (c) for review as
+7 described in section 11 of this chapter.
+8 (b) Each charter school shall develop a school safety plan in
+9 accordance with subsection (c) for review as described in section 11 of
+10 this chapter. A charter school in operation on July 1, 2023, shall
+11 comply with this subsection on or before July 1, 2024.
+12 (c) The school safety plan:
+13 (1) must be developed by a school safety specialist and the
+14 school's safe school committee, including a school resource
+15 officer if one (1) is employed by the school corporation or charter
+16 school, in consultation with the:
+17 (A) law enforcement agency; and
+18 (B) fire department;
+19 that have jurisdiction over the particular school building;
+20 (2) must:
+21 (A) protect against outside and internal threats to the physical
+22 safety of students, faculty, staff, and the public, including
+23 unsafe conditions, crime prevention, school violence, bullying
+24 and cyberbullying, criminal organization activity, child abuse
+25 and child sexual abuse, mental health and behavioral health,
+26 suicide awareness and prevention, violence prevention and
+27 training, situational awareness, and other issues that prevent
+28 the maintenance of a safe school;
+29 (B) prevent unauthorized access to school property and
+30 interior areas or rooms, including the management of
+31 authorized visitors on school property, before, during, and
+32 after regular school hours;
+33 (C) secure schools against natural and manmade disasters,
+34 including all emergency preparedness drill requirements set
+35 forth in IC 20-34-3-20;
+36 (D) establish an armed intruder drill protocol that:
+37 (i) provides accommodations for students who have mobility
+38 restrictions, sensory needs, or auditory or visual limitations;
+39 (ii) emphasizes the practical nature of the drill;
+40 (iii) provides access to mental health services on school
+41 grounds following the conclusion of a drill;
+42 (iv) provides advance notice of a drill to parents or legal
+2025 IN 1637—LS 7685/DI 116
+
+6
+1 guardians of students who attend the school; and
+2 (v) provides alternative exercises for students who are
+3 unable to participate in a drill;
+4 (E) include a site vulnerability assessment for each school
+5 building;
+6 (F) not later than July 1, 2025, include the establishment of a
+7 multi-disciplinary threat assessment team;
+8 (G) include measures to expedite notification of first
+9 responders and access to school property for first responders;
+10 and
+11 (H) include any additional requirements required by the
+12 Indiana state board of education; and
+13 (I) include measures to annually inspect each protective
+14 door assembly on school buildings to ensure compliance
+15 with standards established by the fire prevention and
+16 building safety commission;
+17 (3) must be provided to a member of the board if a member
+18 requests the school safety plan;
+19 (4) must be available for inspection by the department of
+20 education's division of school building physical security and
+21 safety (as established by IC 20-19-3-14); department's office of
+22 school safety (as established by IC 10-19-3.5-4);
+23 (5) must be provided to the law enforcement agency and the fire
+24 department that have jurisdiction over the school corporation or
+25 charter school;
+26 (6) must include an attestation that:
+27 (A) a copy of the floor plans for each building located on the
+28 school's property were provided to the law enforcement agency
+29 and the fire department that have jurisdiction over the school
+30 corporation or charter school that clearly indicates each
+31 entrance and exit, the interior rooms and hallways, and the
+32 location of any hazardous materials located in the building; or
+33 (B) the school corporation or charter school has conducted
+34 critical incidence digital mapping for each school building
+35 within the school corporation or the buildings that are operated
+36 by a charter school, including providing the critical incidence
+37 digital mapping information to:
+38 (i) the law enforcement agency and fire department that
+39 have jurisdiction over the mapped school buildings; and
+40 (ii) the statewide 911 system described in IC 36-8-16.7-22
+41 through the public safety answer point, or "PSAP",
+42 described in IC 36-8-16.7-20 that has jurisdiction over the
+2025 IN 1637—LS 7685/DI 116
+
+7
+1 mapped school buildings; and
+2 (7) must be filed with the county school safety commission under
+3 section 12 of this chapter having jurisdiction over the school
+4 corporation or charter school.
+5 (d) For purposes of IC 5-14-3, the entities specified in subsection (c)
+6 that receive information under this section shall keep the information
+7 compiled and retained under this section confidential and shall
+8 withhold the information from public disclosure.
+9 SECTION 5. IC 10-21-1-12, AS AMENDED BY P.L.148-2024,
+10 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]: Sec. 12. (a) Not later than December 31, 2023, a
+12 county shall establish a county school safety commission. Unless
+13 otherwise specified in subsection (b)(1) through (b)(11), (b)(12), the
+14 members described in subsection (b) are appointed by the school
+15 corporation having the largest ADM (as defined in IC 20-18-2-2), as
+16 determined in the fall count of ADM in the school year ending in the
+17 current calendar year.
+18 (b) The members of the commission are as follows:
+19 (1) A school safety specialist for each school corporation located
+20 in whole or in part in the county.
+21 (2) The judge of the court having juvenile jurisdiction in the
+22 county or the judge's designee.
+23 (3) The sheriff of the county or the sheriff's designee.
+24 (4) The chief officer of every other law enforcement agency in the
+25 county, or the chief officer's designee.
+26 (5) A representative of the juvenile probation system, appointed
+27 by the judge described in subdivision (2).
+28 (6) Representatives of community agencies that work with
+29 children within the county.
+30 (7) A representative of the Indiana state police district that serves
+31 the county, appointed by the Indiana state police.
+32 (8) A prosecuting attorney or deputy prosecuting attorney who
+33 specializes in the prosecution of juveniles, appointed by the
+34 prosecuting attorney.
+35 (9) A school safety specialist of a charter school representing the
+36 interests and viewpoints of charter schools within the
+37 commission's jurisdiction if at least one (1) charter school within
+38 the commission's jurisdiction requests to participate.
+39 (10) A school safety specialist of an accredited nonpublic school
+40 representing the interests and viewpoints of accredited nonpublic
+41 schools within the commission's jurisdiction if at least one (1)
+42 accredited nonpublic school requests to participate.
+2025 IN 1637—LS 7685/DI 116
+
+8
+1 (11) The fire chief of a fire department in the county, or the
+2 fire chief's designee.
+3 (11) (12) Other appropriate individuals selected by the
+4 commission.
+5 (c) Once a commission is established, the school safety specialist of
+6 the school corporation having the largest ADM (as defined in
+7 IC 20-18-2-2), as determined in the fall count of ADM in the school
+8 year ending in the current calendar year, in the county shall convene
+9 the initial meeting of the commission.
+10 (d) The members shall annually elect a chairperson.
+11 (e) A commission shall perform the following duties:
+12 (1) Periodically perform a cumulative analysis of school safety
+13 needs within the county.
+14 (2) Coordinate and make recommendations for the following:
+15 (A) Prevention of juvenile offenses and improving the
+16 reporting of juvenile offenses within the schools.
+17 (B) Proposals for identifying and assessing children who are
+18 at high risk of experiencing a mental health or behavioral
+19 health crisis or becoming juvenile offenders.
+20 (C) Methods to meet the educational needs of children who
+21 have been detained as juvenile offenders.
+22 (D) Methods to improve communications among agencies that
+23 work with children.
+24 (E) Methods to improve school security and emergency
+25 preparedness.
+26 (F) Additional equipment or personnel that are necessary to
+27 carry out school safety plans.
+28 (G) Pooling resources, combining purchases, using shared
+29 administrative services, or collaborating among participating
+30 school corporations, school corporation career and technical
+31 education schools described in IC 20-37-1-1, and charter
+32 schools to improve the maintenance of safe schools.
+33 (H) Implementing best practices and procedures to use critical
+34 incidence digital mapping in the event of an emergency within
+35 the county.
+36 (I) Any other topic the commission considers necessary to
+37 improve school safety within the commission's jurisdiction.
+38 (3) Provide assistance to school safety specialists and school
+39 resource officers within the commission's jurisdiction in
+40 developing and:
+41 (A) implementing school safety plans; and
+42 (B) requesting grants from the fund.
+2025 IN 1637—LS 7685/DI 116
+
+9
+1 (4) Assist accredited nonpublic schools within the commission's
+2 jurisdiction that voluntarily submit a school safety plan or a local
+3 school safety and emergency plan (described in IC 20-34-3-23) to
+4 the commission seeking assistance in carrying out the school
+5 safety plan.
+6 (f) The affirmative votes of a majority of the voting members of the
+7 commission are required for the commission to take action on a
+8 measure.
+9 (g) A commission shall receive the school safety plans for the
+10 school corporations and charter schools located in the county.
+11 (h) A commission may receive from an accredited nonpublic school
+12 within the commission's jurisdiction a school safety plan or a local
+13 school safety and emergency plan described in IC 20-34-3-23.
+14 (i) The commission shall keep the school safety plans compiled and
+15 retained under this section confidential and shall withhold the
+16 information from public disclosure.
+17 (j) The commission may share the school safety plans under
+18 subsections (g) and (h) with law enforcement and first responder
+19 agencies that have jurisdiction over the school corporation, charter
+20 school, or accredited nonpublic school. For the purposes of IC 5-14-3,
+21 the entities receiving a school safety plan under this subsection shall
+22 keep information compiled and retained under subsections (g) and (h)
+23 confidential and shall withhold the information from public disclosure.
+24 (k) A commission shall annually submit to the board on a date
+25 established by the board:
+26 (1) meeting minutes;
+27 (2) any meeting agenda materials directly related to taking action
+28 on a measure under this section; and
+29 (3) a brief annual summary of its activities and accomplishments.
+30 SECTION 6. IC 10-21-1-13, AS ADDED BY P.L.150-2023,
+31 SECTION 14, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+32 JULY 1, 2025]: Sec. 13. (a) The school safety specialist training and
+33 certification program is established. The program shall be
+34 administered by the office of school safety (as established by
+35 IC 10-19-3.5-4).
+36 (b) The school safety specialist training and certification program
+37 shall provide:
+38 (1) annual training sessions, which may be conducted through
+39 distance learning or at regional centers; and
+40 (2) information concerning best practices and available resources;
+41 for school safety specialists and county school safety commissions.
+42 (c) The department of education, office of school safety (as
+2025 IN 1637—LS 7685/DI 116
+
+10
+1 established by IC 10-19-3.5-4) in consultation with the board and the
+2 department of education, shall do the following:
+3 (1) Assemble an advisory group of school safety specialists from
+4 around the state to make recommendations concerning the
+5 curriculum and standards for school safety specialist training.
+6 (2) Develop an appropriate curriculum and the standards for the
+7 school safety specialist training and certification program. The
+8 department of education office of school safety may consult with
+9 national school safety experts in developing the curriculum and
+10 standards. The curriculum developed under this subdivision must
+11 include training in:
+12 (A) identifying, preventing, and intervening in bullying and
+13 cyberbullying;
+14 (B) identifying, preventing, and intervening in criminal
+15 organization activity;
+16 (C) identifying, preventing, and intervening in actions by a
+17 person who is present on school property with the intent to
+18 harm another person;
+19 (D) developing and implementing a school safety plan in
+20 accordance with this chapter;
+21 (E) using a county school safety commission to improve
+22 school safety and emergency preparedness; and
+23 (F) using safe school committees to improve safety and
+24 emergency preparedness for each school building.
+25 (3) Administer the school safety specialist training and
+26 certification program, including the following duties:
+27 (A) Establish a school safety specialist certificate for
+28 candidates eligible under section 9 of this chapter who have
+29 successfully completed the training program.
+30 (B) Review the qualifications of each candidate, determine
+31 their eligibility for certification, and present a certificate to
+32 each school safety specialist eligible for certification.
+33 SECTION 7. IC 10-21-1-14, AS AMENDED BY P.L.135-2024,
+34 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+35 JULY 1, 2025]: Sec. 14. (a) Each school operated by a school
+36 corporation shall establish a safe school committee. The committee
+37 may be a subcommittee of the committee that develops the strategic
+38 and continuous school improvement and achievement plan under
+39 IC 20-31-5. Each committee may include at least one (1) member who
+40 is a member of the support staff of the school or school corporation
+41 career and technical education school.
+42 (b) Each school operated by a charter school shall establish a safe
+2025 IN 1637—LS 7685/DI 116
+
+11
+1 school committee. A charter school in operation on July 1, 2023, shall
+2 comply with this subsection not later than July 1, 2024.
+3 (c) The safe school committee shall actively participate in and assist
+4 with the development of the school safety plan.
+5 (d) The department of education, office of school safety (as
+6 established by IC 10-19-3.5-4), the school corporation's or charter
+7 school's school safety specialist or specialists, and a school resource
+8 officer, if one (1) is employed by the school corporation or charter
+9 school, shall provide materials and guidelines to assist a safe school
+10 committee in developing a policy for a particular school that addresses
+11 the following issues:
+12 (1) Implementation of the school safety plan.
+13 (2) Addressing outside and internal threats to the physical safety
+14 of students, faculty, staff, and the public, including unsafe
+15 conditions, crime prevention, school violence, bullying and
+16 cyberbullying, criminal organization activity, child abuse and
+17 child sexual abuse, mental health and behavioral health, suicide
+18 awareness and prevention, violence prevention and training,
+19 situational awareness, and other issues that prevent the
+20 maintenance of a safe school.
+21 (3) Addressing the professional development needs for faculty
+22 and staff to implement methods that decrease problems identified
+23 under subdivision (2).
+24 (4) Identifying and implementing methods to encourage:
+25 (A) involvement by the community, families, and students;
+26 (B) development of relationships between students and school
+27 faculty and staff; and
+28 (C) use of problem solving teams.
+29 (5) Consideration of the effect of armed intruder drills on the
+30 safety and mental health of students, faculty, and staff.
+31 (e) The guidelines developed under subsection (d) must include age
+32 appropriate, trauma informed, evidence based information (as defined
+33 in 34 U.S.C. 10554(4)) that assists school corporations or charter
+34 schools and safe school committees in:
+35 (1) developing and implementing bullying and cyberbullying
+36 prevention programs;
+37 (2) establishing investigation and reporting procedures related to
+38 bullying and cyberbullying; and
+39 (3) adopting discipline rules that comply with IC 20-33-8-13.5.
+40 (f) In addition to developing guidelines under subsection (d), the
+41 office of school safety, in consultation with the department of
+42 education, shall establish categories of types of bullying incidents to
+2025 IN 1637—LS 7685/DI 116
+
+12
+1 allow school corporations to use the categories in making reports under
+2 IC 20-20-8-8 and IC 20-34-6-1.
+3 (g) The materials and guidelines provided under subsection (d) must
+4 include the model educational materials and model response policies
+5 and reporting procedures on child abuse and child sexual abuse
+6 developed or identified under IC 20-19-3-11.
+7 SECTION 8. IC 10-21-1-15, AS ADDED BY P.L.150-2023,
+8 SECTION 16, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+9 JULY 1, 2025]: Sec. 15. An accredited nonpublic school may do one
+10 (1) or more of the following:
+11 (1) Designate one (1) or more individuals to obtain school safety
+12 specialist certification under section 13 of this chapter to perform
+13 school safety specialist duties under this chapter.
+14 (2) Establish a school safety plan in accordance with section 10
+15 of this chapter.
+16 (3) Establish a safe school committee.
+17 (4) Submit a school safety plan to the county school safety
+18 commission having jurisdiction over the accredited nonpublic
+19 school.
+20 (5) Request to join the county school safety commission having
+21 jurisdiction over the accredited nonpublic school or be
+22 represented by another accredited nonpublic school's school
+23 safety specialist on the same commission.
+24 (6) Request general guidance relating to school safety matters
+25 from one (1) or more of the following:
+26 (A) The board.
+27 (B) The department of education.
+28 (C) The department of homeland security. office of school
+29 safety (as established by IC 10-19-3.5-4).
+30 (D) The county school safety commission having jurisdiction
+31 over the accredited nonpublic school.
+32 SECTION 9. IC 10-21-1-16, AS ADDED BY P.L.218-2023,
+33 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+34 JULY 1, 2025]: Sec. 16. (a) A school corporation, charter school, or
+35 accredited nonpublic school may apply to the department board for a
+36 grant from the fund to:
+37 (1) increase school safety by:
+38 (A) helping teachers, school staff, and school employees
+39 acquire specialized firearms instruction as described in
+40 IC 10-21-3; and
+41 (B) defraying tuition related expenses for teachers, school
+42 staff, and school employees who wish to enroll in the course
+2025 IN 1637—LS 7685/DI 116
+
+13
+1 of firearms instruction described in IC 10-21-3; or
+2 (2) provide funding in the event of a school shooting to cover the
+3 costs of counseling for students, teachers, school staff, and school
+4 employees.
+5 (b) A school corporation, charter school, or accredited nonpublic
+6 school:
+7 (1) is not subject to the restriction in section 4 of this chapter that
+8 a school corporation, charter school, or accredited nonpublic
+9 school may receive only one (1) matching grant each year; and
+10 (2) may receive an additional matching grant under section 4 of
+11 this chapter for the purposes described in subsection (a).
+12 SECTION 10. IC 10-21-1.5-4, AS ADDED BY P.L.27-2016,
+13 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2025]: Sec. 4. Not later than July 1, 2017, The department
+15 office of school safety (as established by IC 10-19-3.5-4) shall
+16 establish and maintain guidelines for emergency response systems. The
+17 department office of school safety shall establish emergency response
+18 system guidelines with input from the division of school building
+19 physical security and safety (established by IC 20-19-3-14).
+20 department of education.
+21 SECTION 11. IC 13-17-9-1 IS AMENDED TO READ AS
+22 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 1. (a) Subject to section
+23 3 of this chapter, a person may open burn the following for
+24 maintenance purposes:
+25 (1) Vegetation from:
+26 (A) a farm;
+27 (B) an orchard;
+28 (C) a nursery;
+29 (D) a tree farm;
+30 (E) a cemetery; or
+31 (F) a drainage ditch.
+32 (2) Vegetation from agricultural land if the open burn occurs in
+33 an unincorporated area.
+34 (3) Wood products derived from pruning or clearing a roadside by
+35 a county highway department.
+36 (4) Wood products derived from the initial clearing of a public
+37 utility right-of-way if the open burn occurs in an unincorporated
+38 area.
+39 (5) Undesirable:
+40 (A) wood structures on real property; or
+41 (B) wood remnants of the demolition of a predominantly
+42 wooden structure originally located on real property;
+2025 IN 1637—LS 7685/DI 116
+
+14
+1 located in an unincorporated area.
+2 (b) Subject to section 3 of this chapter, the department of
+3 homeland security, a municipal fire department, or a volunteer fire
+4 department may open burn the following for fire training
+5 purposes:
+6 (1) Propane, straw, or clean wood pallets.
+7 (2) Wood framing, wood flooring, drywall, and home
+8 furnishing in the department of homeland security's mobile
+9 burn demonstration unit (BDU).
+10 (b) (c) A person who is allowed to open burn under subsection (a)
+11 or (b) is not required to obtain:
+12 (1) a permit; or
+13 (2) any other authorization;
+14 from the department, a unit of local government, or a volunteer fire
+15 department before conducting the open burning.
+16 SECTION 12. IC 13-17-9-3 IS AMENDED TO READ AS
+17 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 3. All open burning that
+18 is allowed under this chapter must comply with the following
+19 conditions:
+20 (1) A person who open burns any material shall extinguish the fire
+21 if the fire creates a nuisance or fire hazard.
+22 (2) Burning may not be conducted during unfavorable
+23 meteorological conditions such as high winds, temperature
+24 inversions, or air stagnation, except open burning conducted in
+25 accordance with section 1(b) of this chapter.
+26 (3) All fires must be attended at all times during burning until
+27 completely extinguished.
+28 (4) All asbestos containing materials must be removed before the
+29 burning of a structure.
+30 (5) Asbestos containing materials may not be burned.
+31 (6) Open burning for the purpose of fire training under
+32 section 1(b) of this chapter:
+33 (A) must be conducted at the department of homeland
+34 security's mobile burn demonstration unit (BDU) or at fire
+35 training facilities located on property owned or controlled
+36 by the department of homeland security, a municipal fire
+37 department, or a volunteer fire department; and
+38 (B) may not be conducted for disposal purposes.
+39 (6) (7) Except as provided under section 1 of this chapter, all
+40 burning must comply with state and federal laws. However, open
+41 burning conducted in accordance with section 1(b) of this
+42 chapter is exempt from any rule or department imposed
+2025 IN 1637—LS 7685/DI 116
+
+15
+1 requirements that are more stringent than the requirements
+2 of this section.
+3 SECTION 13. IC 20-19-3-14 IS REPEALED [EFFECTIVE JULY
+4 1, 2025]. Sec. 14. (a) As used in this section, "division" refers to the
+5 division of school building physical security and safety established by
+6 subsection (c).
+7 (b) As used in this section, "physical security" refers to security
+8 measures that are designed to deny unauthorized access to a building
+9 or facility, including equipment and resources, and to protect
+10 individuals and property from damage or harm.
+11 (c) The division of school building physical security and safety is
+12 established within the department.
+13 (d) The division shall:
+14 (1) establish and maintain guidelines for using professional
+15 architectural and engineering services to integrate physical
+16 security improvements and safety practices in the construction,
+17 renovation, repair, or alteration of a school facility;
+18 (2) carry out the department's responsibilities with regards to the
+19 school safety specialist training and certification program
+20 established in IC 10-21-1-13;
+21 (3) establish and maintain guidelines for establishing emergency
+22 response protocols in cooperation with other state agencies;
+23 (4) carry out the department's responsibilities to safe school
+24 committees under IC 10-21-1-14;
+25 (5) coordinate the department's response and recovery assistance
+26 to a school in the event of a manmade or natural disaster;
+27 (6) provide information and guidance to assist school corporations
+28 or schools to establish mutual aid disaster assistance agreements
+29 with other schools or school corporations;
+30 (7) study and collect information to integrate lessons learned from
+31 previous school disasters throughout the country into the
+32 curriculum of the school safety specialist training and certification
+33 program established in IC 10-21-1-13 and guidelines established
+34 by the division under this subsection;
+35 (8) establish and maintain guidelines, in consultation with the
+36 department of homeland security and institute for criminal justice,
+37 for developing and maintaining school safety plans as described
+38 in IC 10-21-1-10 and IC 10-21-1-11; and
+39 (9) assist the secured school safety board established by
+40 IC 10-21-1-3 in conducting the review and submitting the report
+41 as described in IC 10-21-1-8.
+42 (e) The division may:
+2025 IN 1637—LS 7685/DI 116
+
+16
+1 (1) request a meeting with a school corporation or charter school
+2 to review a school safety plan as described in IC 10-21-1-10;
+3 (2) request to provide an onsite safety review for a school
+4 corporation or charter school;
+5 (3) request to provide guidance or assistance relating to school
+6 safety matters to a school corporation or charter school;
+7 (4) provide assistance or guidance relating to school safety
+8 matters upon request by a nonpublic school that has voluntarily
+9 become accredited under IC 20-31-4.1 or is accredited by a
+10 national or regional accrediting agency that is recognized by the
+11 state board; and
+12 (5) provide assistance or guidance relating to school safety
+13 matters upon request by a county school safety commission under
+14 IC 10-21-1-12.
+15 (f) The division shall maintain a secure Internet web site to provide
+16 school officials and public safety officials access to information that is
+17 considered classified under IC 5-14-3-4(b)(1), IC 5-14-3-4(b)(18), and
+18 IC 5-14-3-4(b)(19) or other sensitive information that may assist school
+19 officials and public safety officials in improving school safety or
+20 responding to a manmade or natural disaster.
+21 (g) The division shall maintain a public website that contains:
+22 (1) the guidelines established by the division under subsection
+23 (d);
+24 (2) best practices pertaining to school safety; and
+25 (3) any other information the division determines may be
+26 necessary to carry out the division's duties or responsibilities
+27 under this section.
+28 SECTION 14. IC 22-12-7-1, AS AMENDED BY P.L.249-2019,
+29 SECTION 21, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+30 JULY 1, 2025]: Sec. 1. This chapter applies to the commission, the
+31 education board, and every officer, employee, and agent of an office or
+32 division within the department whenever the person has authority to
+33 administer or enforce a law under IC 22-11 through IC 22-15,
+34 IC 35-47.5, or IC 36-8-10.5.
+35 SECTION 15. IC 22-12-7-8 IS AMENDED TO READ AS
+36 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 8. (a) If a licensee is
+37 placed on probation under section 7 of this chapter, the person issuing
+38 the order may require that licensee to:
+39 (1) report regularly to the department or another person upon the
+40 matters that are the basis of probation;
+41 (2) limit use of property or other conduct to those areas prescribed
+42 by the person issuing the order; or
+2025 IN 1637—LS 7685/DI 116
+
+17
+1 (3) if the disciplined licensee is an inspector or an inspection
+2 agency, continue or renew professional education under the
+3 department or another person approved by the person issuing the
+4 order until the person issuing the order finds that a satisfactory
+5 degree of skill has been attained in those areas that are the basis
+6 of the probation; or
+7 (4) perform any acts, including community restitution or
+8 service without compensation, or refrain from performing
+9 any acts that the department considers appropriate to the
+10 public interest or to the rehabilitation or treatment of the
+11 practitioner.
+12 (b) The person issuing the order may cancel a probation order if it
+13 finds that the deficiency that required disciplinary action has been
+14 remedied by the licensee.
+15 SECTION 16. IC 22-12-7-12 IS AMENDED TO READ AS
+16 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 12. (a) This section
+17 applies to an order issued by an officer, employee, or agent of an office
+18 or division within the department.
+19 (b) The office or division issuing an order shall give a person who:
+20 (1) is aggrieved by the order; and
+21 (2) requests review of the order in verbal or written form;
+22 an opportunity to informally discuss the order with the office or
+23 division. Review under this subsection does not suspend the running of
+24 the time period in which a person must petition under IC 4-21.5-3-7 to
+25 appeal the order.
+26 (c) The office or division issuing the order may, on its own initiative
+27 or at the request of any person, modify its order or reverse the order.
+28 (d) An order issued by an office or a division may be appealed to the
+29 commission under IC 4-21.5-3-7. A decision to deny a request to
+30 modify or reverse an order under subsection (c) is not appealable.
+31 However, orders issued under IC 22-14-2-7, IC 22-14-2-7.5, or
+32 IC 36-8-10.5 are appealed to the education board.
+33 (e) If an order is appealed, the commission agency who is
+34 responsible for reviewing the order under subsection (d) or its
+35 designee shall conduct all administrative proceedings under IC 4-21.5.
+36 In its proceedings, the commission agency conducting the proceeding
+37 may modify the order to impose any requirement authorized under this
+38 article or reverse the order.
+39 SECTION 17. IC 22-14-2-4, AS AMENDED BY P.L.187-2021,
+40 SECTION 82, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+41 JULY 1, 2025]: Sec. 4. (a) The department may:
+42 (1) enter and inspect any property, at a reasonable hour;
+2025 IN 1637—LS 7685/DI 116
+
+18
+1 (2) issue and enforce administrative orders under IC 22-12-7 and
+2 apply for judicial orders under IC 22-12-7-13;
+3 (3) direct a fire department to assist the department;
+4 (4) cooperate with law enforcement officers; and
+5 (5) provide hazardous materials and counterterrorism:
+6 (A) training;
+7 (B) support; and
+8 (C) response assistance.
+9 (b) To carry out the state fire marshal's responsibility to conduct an
+10 investigation into the causes and circumstances surrounding a fire or
+11 an explosion, the state fire marshal or a department fire investigator
+12 authorized by the state fire marshal may:
+13 (1) exercise the powers of a law enforcement officer to prevent
+14 fires and conduct arson investigations;
+15 (2) direct a fire department to assist the state fire marshal or
+16 department fire investigator; and
+17 (3) cooperate with law enforcement officers.
+18 (b) Notwithstanding any other law, changes made to this section
+19 during the 2025 regular session of the general assembly does not
+20 affect ongoing investigations initiated by the state fire marshal
+21 before July 1, 2025.
+22 SECTION 18. IC 22-14-2-7, AS AMENDED BY P.L.93-2024,
+23 SECTION 165, IS AMENDED TO READ AS FOLLOWS
+24 [EFFECTIVE JULY 1, 2025]: Sec. 7. (a) This section does not limit the
+25 powers, rights, duties, and other responsibilities of municipal or county
+26 governments or impose requirements affecting pension laws or any
+27 other laws.
+28 (b) This section does not require a member of a fire department to
+29 be certified. However, under the authority provided in subsection
+30 (c), the education board may, by rule, establish a program
+31 requiring certification of fire service or nonfire service personnel.
+32 (c) The education board may establish a program to be
+33 administered by the department to:
+34 (1) certify firefighting training and education programs that meet
+35 the standards set by the education board;
+36 (2) certify fire department instructors who meet the qualifications
+37 set by the education board;
+38 (3) direct research in the field of firefighting and fire prevention
+39 and accept gifts and grants to direct this research;
+40 (4) recommend curricula for advanced training courses and
+41 seminars in fire science or fire engineering training to public and
+42 private postsecondary educational institutions;
+2025 IN 1637—LS 7685/DI 116
+
+19
+1 (5) certify fire service personnel and nonfire service personnel
+2 who meet the qualifications set by the education board;
+3 (6) require fire service personnel certified at any level to fulfill
+4 continuing education requirements in order to maintain
+5 certification; or
+6 (7) contract or cooperate with any person and adopt rules under
+7 IC 4-22-2, and as authorized under IC 36-8-10.5-7, to carry out its
+8 responsibilities under this section.
+9 (d) The education board may impose a reasonable fee for the
+10 issuance of a certification described in subsection (c). The board
+11 department shall deposit the fee in the fire and building services fund
+12 established by IC 22-12-6-1.
+13 (e) The education board is the ultimate authority for orders
+14 issued by the department under this section.
+15 SECTION 19. IC 22-14-2-8, AS AMENDED BY P.L.187-2021,
+16 SECTION 85, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+17 JULY 1, 2025]: Sec. 8. (a) Regardless of the extent of the investigation
+18 conducted by a fire department under IC 36-8-17-7, the state fire
+19 marshal or a department fire investigator authorized by the state fire
+20 marshal may conduct an investigation into the causes and
+21 circumstances surrounding any fire or explosion.
+22 (b) To carry out this section, the state fire marshal or a department
+23 fire investigator authorized by the state fire marshal may:
+24 (1) exercise its powers under section 4 of this chapter and
+25 subsection (e);
+26 (2) assist a prosecuting attorney with any criminal investigation;
+27 (3) subpoena witnesses and order the production of books,
+28 documents, and other evidence;
+29 (4) give oaths and affirmations;
+30 (5) take depositions and conduct hearings;
+31 (6) separate witnesses and otherwise regulate the course of
+32 proceedings; and
+33 (7) obtain and secure evidence.
+34 (c) Subpoenas, discovery orders, and protective orders issued under
+35 this section shall be enforced under IC 4-21.5-6-2.
+36 (d) A person who is summoned and testifies under this section is
+37 entitled to receive a minimum salary per diem and a mileage allowance
+38 from the fire and building services fund. The budget agency shall set
+39 the amount of the per diem and mileage allowance.
+40 (e) The state fire marshal and the department fire investigators
+41 authorized by the state fire marshal have are law enforcement officers
+42 authority at all times while discharging their duties under this section
+2025 IN 1637—LS 7685/DI 116
+
+20
+1 as employees of the department.
+2 (f) The executive director of the department has is a law
+3 enforcement authority at all times officer while discharging the duties
+4 of the executive director. under this section.
+5 SECTION 20. IC 22-15-3.2-7, AS AMENDED BY P.L.187-2021,
+6 SECTION 105, IS AMENDED TO READ AS FOLLOWS
+7 [EFFECTIVE UPON PASSAGE]: Sec. 7. (a) A design release shall be
+8 issued to an applicant without a plan review if:
+9 (1) the applicant submits a complete application; and
+10 (2) the department does not select the application for a plan
+11 review under this section.
+12 (b) The department may select any application for design release to
+13 be subject to a plan review. The department has complete discretion in
+14 the criteria used by the department to select a design release
+15 application for a plan review. A criterion used by the department may
+16 be whether the design professional has received disciplinary sanctions
+17 under IC 25-1-11-12 within the preceding five (5) years.
+18 (c) Not later than July 1, 2025, the department shall identify and
+19 publish a list of projects that qualify under subsection (a)(2) for
+20 release without a plan review.
+21 SECTION 21. IC 22-15-5-16, AS AMENDED BY P.L.142-2020,
+22 SECTION 23, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+23 JULY 1, 2025]: Sec. 16. (a) A practitioner shall comply with the
+24 standards established under this licensing program. A practitioner is
+25 subject to the exercise of the disciplinary sanctions under subsection
+26 (b) IC 22-12-7-7 if the department finds that a practitioner has:
+27 (1) engaged in or knowingly cooperated in fraud or material
+28 deception in order to obtain a license to practice, including
+29 cheating on a licensing examination;
+30 (2) engaged in fraud or material deception in the course of
+31 professional services or activities;
+32 (3) advertised services or goods in a false or misleading manner;
+33 (4) falsified or knowingly allowed another person to falsify
+34 attendance records or certificates of completion of continuing
+35 education courses provided under this chapter;
+36 (5) been convicted of a crime that has a direct bearing on the
+37 practitioner's ability to continue to practice competently;
+38 (6) knowingly violated a state statute or rule or federal statute or
+39 regulation regulating the profession for which the practitioner is
+40 licensed;
+41 (7) continued to practice although the practitioner has become
+42 unfit to practice due to:
+2025 IN 1637—LS 7685/DI 116
+
+21
+1 (A) professional incompetence;
+2 (B) failure to keep abreast of current professional theory or
+3 practice;
+4 (C) physical or mental disability; or
+5 (D) addiction to, abuse of, or severe dependency on alcohol or
+6 other drugs that endanger the public by impairing a
+7 practitioner's ability to practice safely;
+8 (8) engaged in a course of lewd or immoral conduct in connection
+9 with the delivery of services to the public;
+10 (9) allowed the practitioner's name or a license issued under this
+11 chapter to be used in connection with an individual or business
+12 who renders services beyond the scope of that individual's or
+13 business's training, experience, or competence;
+14 (10) had disciplinary action taken against the practitioner or the
+15 practitioner's license to practice in another state or jurisdiction on
+16 grounds similar to those under this chapter;
+17 (11) assisted another person in committing an act that would
+18 constitute a ground for disciplinary sanction under this chapter;
+19 or
+20 (12) allowed a license issued by the department to be:
+21 (A) used by another person; or
+22 (B) displayed to the public when the license has expired, is
+23 inactive, is invalid, or has been revoked or suspended.
+24 For purposes of subdivision (10), a certified copy of a record of
+25 disciplinary action constitutes prima facie evidence of a disciplinary
+26 action in another jurisdiction.
+27 (b) The department may impose one (1) or more of the following
+28 sanctions if the department finds that a practitioner is subject to
+29 disciplinary sanctions under subsection (a):
+30 (1) Permanent revocation of a practitioner's license.
+31 (2) Suspension of a practitioner's license.
+32 (3) Censure of a practitioner.
+33 (4) Issuance of a letter of reprimand.
+34 (5) Assessment of a civil penalty against the practitioner in
+35 accordance with the following:
+36 (A) The civil penalty may not be more than one thousand
+37 dollars ($1,000) for each violation listed in subsection (a),
+38 except for a finding of incompetency due to a physical or
+39 mental disability.
+40 (B) When imposing a civil penalty, the department shall
+41 consider a practitioner's ability to pay the amount assessed. If
+42 the practitioner fails to pay the civil penalty within the time
+2025 IN 1637—LS 7685/DI 116
+
+22
+1 specified by the department, the department may suspend the
+2 practitioner's license without additional proceedings. However,
+3 a suspension may not be imposed if the sole basis for the
+4 suspension is the practitioner's inability to pay a civil penalty.
+5 (6) Placement of a practitioner on probation status and
+6 requirement of the practitioner to:
+7 (A) report regularly to the department upon the matters that
+8 are the basis of probation;
+9 (B) limit practice to those areas prescribed by the department;
+10 (C) continue or renew professional education approved by the
+11 department until a satisfactory degree of skill has been attained
+12 in those areas that are the basis of the probation; or
+13 (D) perform or refrain from performing any acts, including
+14 community restitution or service without compensation, that
+15 the department considers appropriate to the public interest or
+16 to the rehabilitation or treatment of the practitioner.
+17 The department may withdraw or modify this probation if the
+18 department finds after a hearing that the deficiency that required
+19 disciplinary action has been remedied or that changed
+20 circumstances warrant a modification of the order.
+21 (c) (b) If an applicant or a practitioner has engaged in or knowingly
+22 cooperated in fraud or material deception to obtain a license to
+23 practice, including cheating on the licensing examination, the
+24 department may rescind the license if it has been granted, void the
+25 examination or other fraudulent or deceptive material, and prohibit the
+26 applicant from reapplying for the license for a length of time
+27 established by the department.
+28 (d) (c) The department may deny licensure to an applicant who has
+29 had disciplinary action taken against the applicant or the applicant's
+30 license to practice in another state or jurisdiction or who has practiced
+31 without a license in violation of the law. A certified copy of the record
+32 of disciplinary action is conclusive evidence of the other jurisdiction's
+33 disciplinary action.
+34 (e) (d) The department may order a practitioner to submit to a
+35 reasonable physical or mental examination if the practitioner's physical
+36 or mental capacity to practice safely and competently is at issue in a
+37 disciplinary proceeding. Failure to comply with a department order to
+38 submit to a physical or mental examination makes a practitioner liable
+39 to temporary suspension under subsection (j). (h).
+40 (f) (e) Except as provided under subsection (f) or (g), or (h), a
+41 license may not be denied, revoked, or suspended because the applicant
+42 or holder has been convicted of an offense. The acts from which the
+2025 IN 1637—LS 7685/DI 116
+
+23
+1 applicant's or holder's conviction resulted may, however, be considered
+2 as to whether the applicant or holder should be entrusted to serve the
+3 public in a specific capacity.
+4 (g) (f) The department may deny, suspend, or revoke a license
+5 issued under this chapter if the individual who holds the license is
+6 convicted of any of the following:
+7 (1) Possession of cocaine or a narcotic drug under IC 35-48-4-6.
+8 (2) Possession of methamphetamine under IC 35-48-4-6.1.
+9 (3) Possession of a controlled substance under IC 35-48-4-7(a).
+10 (4) Fraudulently obtaining a controlled substance under
+11 IC 35-48-4-7(b) (for a crime committed before July 1, 2014) or
+12 IC 35-48-4-7(c) (for a crime committed after June 30, 2014).
+13 (5) Manufacture of paraphernalia as a Class D felony (for a crime
+14 committed before July 1, 2014) or a Level 6 felony (for a crime
+15 committed after June 30, 2014) under IC 35-48-4-8.1(b).
+16 (6) Dealing in paraphernalia as a Class D felony (for a crime
+17 committed before July 1, 2014) or a Level 6 felony (for a crime
+18 committed after June 30, 2014) under IC 35-48-4-8.5(b).
+19 (7) Possession of paraphernalia as a Class D felony (for a crime
+20 committed before July 1, 2014) or a Level 6 felony (for a crime
+21 committed after June 30, 2014) under IC 35-48-4-8.3(b) (before
+22 its amendment on July 1, 2015).
+23 (8) Possession of marijuana, hash oil, hashish, or salvia as a Class
+24 D felony (for a crime committed before July 1, 2014) or a Level
+25 6 felony (for a crime committed after June 30, 2014) under
+26 IC 35-48-4-11.
+27 (9) A felony offense under IC 35-48-4 involving possession of a
+28 synthetic drug (as defined in IC 35-31.5-2-321), possession of a
+29 controlled substance analog (as defined in IC 35-48-1-9.3), or
+30 possession of a synthetic drug lookalike substance (as defined in
+31 IC 35-31.5-2-321.5 (before its repeal on July 1, 2019)) as a:
+32 (A) Class D felony for a crime committed before July 1, 2014;
+33 or
+34 (B) Level 6 felony for a crime committed after June 30, 2014;
+35 under IC 35-48-4-11.5 (before its repeal on July 1, 2019).
+36 (10) Maintaining a common nuisance under IC 35-48-4-13
+37 (repealed) or IC 35-45-1-5, if the common nuisance involves a
+38 controlled substance.
+39 (11) An offense relating to registration, labeling, and prescription
+40 forms under IC 35-48-4-14.
+41 (h) (g) The department shall deny, revoke, or suspend a license
+42 issued under this chapter if the individual who holds the license is
+2025 IN 1637—LS 7685/DI 116
+
+24
+1 convicted of any of the following:
+2 (1) Dealing in a controlled substance resulting in death under
+3 IC 35-42-1-1.5.
+4 (2) Dealing in cocaine or a narcotic drug under IC 35-48-4-1.
+5 (3) Dealing in methamphetamine under IC 35-48-4-1.1.
+6 (4) Manufacturing methamphetamine under IC 35-48-4-1.2.
+7 (5) Dealing in a schedule I, II, or III controlled substance under
+8 IC 35-48-4-2.
+9 (6) Dealing in a schedule IV controlled substance under
+10 IC 35-48-4-3.
+11 (7) Dealing in a schedule V controlled substance under
+12 IC 35-48-4-4.
+13 (8) Dealing in a substance represented to be a controlled
+14 substance under IC 35-48-4-4.5 (repealed).
+15 (9) Knowingly or intentionally manufacturing, advertising,
+16 distributing, or possessing with intent to manufacture, advertise,
+17 or distribute a substance represented to be a controlled substance
+18 under IC 35-48-4-4.6.
+19 (10) Dealing in a counterfeit substance under IC 35-48-4-5.
+20 (11) Dealing in marijuana, hash oil, hashish, or salvia as a felony
+21 under IC 35-48-4-10.
+22 (12) An offense under IC 35-48-4 involving the manufacture or
+23 sale of a synthetic drug (as defined in IC 35-31.5-2-321), a
+24 synthetic drug lookalike substance (as defined in
+25 IC 35-31.5-2-321.5 (before its repeal on July 1, 2019)) under
+26 IC 35-48-4-10.5 (before its repeal on July 1, 2019), a controlled
+27 substance analog (as defined in IC 35-48-1-9.3), or a substance
+28 represented to be a controlled substance (as described in
+29 IC 35-48-4-4.6).
+30 (13) A violation of any federal or state drug law or rule related to
+31 wholesale legend drug distributors licensed under IC 25-26-14.
+32 (i) A decision of the department under subsections (b) through (h)
+33 may be appealed to the commission under IC 4-21.5-3-7.
+34 (j) (h) The department may temporarily suspend a practitioner's
+35 license under IC 4-21.5-4 before a final adjudication or during the
+36 appeals process if the department finds that a practitioner represents a
+37 clear and immediate danger to the public's health, safety, or property if
+38 the practitioner is allowed to continue to practice.
+39 (k) (i) On receipt of a complaint or an information alleging that a
+40 person licensed under this chapter has engaged in or is engaging in a
+41 practice that jeopardizes the public health, safety, or welfare, the
+42 department shall initiate an investigation against the person.
+2025 IN 1637—LS 7685/DI 116
+
+25
+1 (l) (j) Any complaint filed with the office of the attorney general
+2 alleging a violation of this licensing program shall be referred to the
+3 department for summary review and for its general information and any
+4 authorized action at the time of the filing.
+5 (m) (k) The department shall conduct a fact finding investigation as
+6 the department considers proper in relation to the complaint.
+7 (n) The department may reinstate a license that has been suspended
+8 under this section if, after a hearing, the department is satisfied that the
+9 applicant is able to practice with reasonable skill, safety, and
+10 competency to the public. As a condition of reinstatement, the
+11 department may impose disciplinary or corrective measures authorized
+12 under this chapter.
+13 (o) The department may not reinstate a license that has been
+14 revoked under this chapter. An individual whose license has been
+15 revoked under this chapter may not apply for a new license until seven
+16 (7) years after the date of revocation.
+17 (p) The department shall seek to achieve consistency in the
+18 application of sanctions authorized in this chapter. Significant
+19 departures from prior decisions involving similar conduct must be
+20 explained in the department's findings or orders.
+21 (q) (l) A practitioner may petition the department to accept the
+22 surrender of the practitioner's license. instead of having a hearing
+23 before the commission. The practitioner may not surrender the
+24 practitioner's license without the written approval of the department,
+25 and the department may impose any conditions appropriate to the
+26 surrender or reinstatement of a surrendered license.
+27 (r) (m) A practitioner who has been subjected to disciplinary
+28 sanctions may be required by the commission to pay the costs of the
+29 proceeding. The practitioner's ability to pay shall be considered when
+30 costs are assessed. If the practitioner fails to pay the costs, a suspension
+31 may not be imposed solely upon the practitioner's inability to pay the
+32 amount assessed. The costs are limited to costs for the following:
+33 (1) Court reporters.
+34 (2) Transcripts.
+35 (3) Certification of documents.
+36 (4) Photo duplication.
+37 (5) Witness attendance and mileage fees.
+38 (6) Postage.
+39 (7) Expert witnesses.
+40 (8) Depositions.
+41 (9) Notarizations.
+42 SECTION 22. IC 35-31.5-2-185, AS AMENDED BY P.L.122-2023,
+2025 IN 1637—LS 7685/DI 116
+
+26
+1 SECTION 17, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2025]: Sec. 185. (a) "Law enforcement officer" means:
+3 (1) a police officer (including a tribal police officer, a correctional
+4 police officer, and a hospital police officer employed by a hospital
+5 police department established under IC 16-18-4), sheriff,
+6 constable, marshal, prosecuting attorney, special prosecuting
+7 attorney, special deputy prosecuting attorney, the securities
+8 commissioner, the state fire marshal, the executive director of
+9 the department of homeland security, or the inspector general;
+10 (2) a deputy of any of those persons;
+11 (3) an investigator for a prosecuting attorney or for the inspector
+12 general;
+13 (4) a conservation officer;
+14 (5) an enforcement officer of the alcohol and tobacco
+15 commission;
+16 (6) an enforcement officer of the securities division of the office
+17 of the secretary of state; or
+18 (7) a gaming agent employed under IC 4-33-4.5 or a gaming
+19 control officer employed by the gaming control division under
+20 IC 4-33-20; or
+21 (8) a fire investigator of the department of homeland security.
+22 (b) "Law enforcement officer", for purposes of IC 35-42-2-1,
+23 includes an alcoholic beverage enforcement officer, as set forth in
+24 IC 35-42-2-1.
+25 (c) "Law enforcement officer", for purposes of IC 35-45-15,
+26 includes a federal enforcement officer, as set forth in IC 35-45-15-3.
+27 (d) "Law enforcement officer", for purposes of IC 35-44.1-3-1 and
+28 IC 35-44.1-3-2, includes a school resource officer (as defined in
+29 IC 20-26-18.2-1) and a school corporation police officer appointed
+30 under IC 20-26-16.
+31 (e) "Law enforcement officer", for purposes of IC 35-40.5, has the
+32 meaning set forth in IC 35-40.5-1-1.
+33 SECTION 23. IC 36-7-2-9.1, AS ADDED BY P.L.157-2024,
+34 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+35 JULY 1, 2025]: Sec. 9.1. (a) This section applies only to a Class 2
+36 structure for which a building permit is issued by a city, town, or
+37 county after June 30, 2024.
+38 (b) This section does not apply to:
+39 (1) a manufactured housing community; or
+40 (2) a mobile home community;
+41 that is licensed, permitted, and inspected by the Indiana department of
+42 health or a local board of health.
+2025 IN 1637—LS 7685/DI 116
+
+27
+1 (c) As used in this section, "Class 2 structure" has the meaning set
+2 forth in IC 22-12-1-5.
+3 (d) A city, town, or county that requires a building permit for the
+4 construction of a Class 2 structure may provide for shall allow the
+5 inspection to be conducted by:
+6 (1) an individual who is employed by the city, town, or county as
+7 a building inspector;
+8 (2) an individual who is employed by another city, town, or
+9 county as a building inspector; or
+10 (3) a qualified individual who is:
+11 (A) an architect registered under IC 25-4-1;
+12 (B) a professional engineer registered under IC 25-31-1;
+13 (C) a certified building official; or
+14 (D) a home inspector licensed under IC 25-20.2.
+15 SECTION 24. IC 36-8-10.5-1.5 IS ADDED TO THE INDIANA
+16 CODE AS A NEW SECTION TO READ AS FOLLOWS
+17 [EFFECTIVE JULY 1, 2025]: Sec. 1.5. As used in this chapter,
+18 "department" refers to the department of homeland security
+19 established by IC 10-19-2-1.
+20 SECTION 25. IC 36-8-10.5-7.5, AS AMENDED BY P.L.187-2021,
+21 SECTION 142, IS AMENDED TO READ AS FOLLOWS
+22 [EFFECTIVE JULY 1, 2025]: Sec. 7.5. (a) Except as provided in
+23 subsection (b), an individual whose employment by a fire department
+24 as a full-time firefighter begins after December 31, 2009, must
+25 complete the training for Firefighter I and Firefighter II during the
+26 firefighter's first year of employment. The fire department that employs
+27 a firefighter shall report to the education board department when the
+28 firefighter has completed the training requirements established by this
+29 subsection.
+30 (b) The education board department may grant a firefighter any
+31 number of extensions of six (6) months to complete the training
+32 required under subsection (a). An extension must be requested by the
+33 fire department that employs the firefighter. An extension may be
+34 requested for any reason, including the following:
+35 (1) The firefighter has been attending training in accordance with
+36 section 8 of this chapter in any of the following:
+37 (A) Hazardous materials.
+38 (B) Paramedic training.
+39 (C) Emergency medical technician training.
+40 (D) Technical training.
+41 (2) The firefighter was unable to complete the training due to
+42 economic reasons.
+2025 IN 1637—LS 7685/DI 116
+
+28
+1 (c) The education board department shall determine whether a
+2 firefighter receives an extension under this section.
+3 SECTION 26. IC 36-8-10.5-8 IS AMENDED TO READ AS
+4 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 8. (a) The training may
+5 be conducted at:
+6 (1) a location within the political subdivision employing a
+7 full-time firefighter;
+8 (2) the headquarters of the volunteer fire department where a
+9 volunteer firefighter is seeking membership; or
+10 (3) any other facility where the training is offered.
+11 (b) The training must be conducted by personnel certified as
+12 instructors by the education board. department.
+13 SECTION 27. IC 36-8-10.5-9 IS AMENDED TO READ AS
+14 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 9. The education board
+15 department shall certify fire personnel who successfully complete the
+16 minimum basic training requirements.
+17 SECTION 28. IC 36-8-10.5-12, AS ADDED BY P.L.72-2020,
+18 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+19 JULY 1, 2025]: Sec. 12. (a) The best practices fund is established for
+20 the purpose of providing matching grants to political subdivisions and
+21 volunteer fire departments to purchase equipment and other gear to
+22 implement best practices established under section 11 of this chapter.
+23 (b) The fund shall be administered by the education board.
+24 department.
+25 (c) The fund consists of:
+26 (1) appropriations from the general assembly; and
+27 (2) amounts deposited from any other public or private source.
+28 (d) The expenses of administering the fund shall be paid from
+29 money in the fund.
+30 (e) The treasurer of state shall invest the money in the fund not
+31 currently needed to meet obligations of the fund in the same manner as
+32 other public money may be invested. Interest that accrues from these
+33 investments shall be deposited in the fund.
+34 (f) Money in the fund at the end of the state fiscal year does not
+35 revert to the state general fund.
+36 (g) The education board shall adopt rules under IC 4-22-2 to
+37 implement this section.
+38 SECTION 29. [EFFECTIVE UPON PASSAGE] (a) As used in this
+39 SECTION, "division" means the department of education's
+40 division of school building physical security and safety established
+41 by IC 20-19-3-14, before its repeal by this act.
+42 (b) As used in this SECTION, "office" means the department of
+2025 IN 1637—LS 7685/DI 116
+
+29
+1 homeland security's office of school safety established by
+2 IC 10-19-3.5-4, as added by this act.
+3 (c) On July 1, 2025, all agreements and liabilities of the division
+4 are transferred to the office, as the successor agency.
+5 (d) On July 1, 2025, all records and property of the division,
+6 including appropriations and other funds under the control or
+7 supervision of the division, are transferred to the office, as the
+8 successor agency.
+9 (e) After July 1, 2025, any amounts owed to the division before
+10 July 1, 2025, are considered to be owed to the office, as the
+11 successor agency.
+12 (f) After July 1, 2025, a reference to the division in a statute,
+13 rule, or other document is considered a reference to the office, as
+14 the successor agency.
+15 (g) This SECTION expires July 1, 2026.
+16 SECTION 30. An emergency is declared for this act.
+2025 IN 1637—LS 7685/DI 116

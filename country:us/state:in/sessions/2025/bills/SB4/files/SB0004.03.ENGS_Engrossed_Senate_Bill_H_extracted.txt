@@ -1,0 +1,828 @@
+Title: 
+Official Title: 
+Source: versions - Engrossed Senate Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+*SB0004.2*
+Reprinted
+February 4, 2025
+SENATE BILL No. 4
+_____
+DIGEST OF SB 4 (Updated February 3, 2025 3:14 pm - DI 153)
+Citations Affected: IC 8-1; IC 14-8; IC 14-25.
+Synopsis: Water matters. Prohibits a water utility from constructing,
+purchasing, selling, or leasing a long haul water pipeline unless the
+water utility first obtains a certificate of public convenience and
+necessity (CPCN) from the Indiana utility regulatory commission
+(IURC). Sets forth specified information that an application for a
+CPCN must include. Sets forth specified findings that the IURC must
+make before granting a CPCN. Sets forth conditions under which a
+water utility may recover through rates the actual costs the water utility
+incurs in reliance on a CPCN issued by the IURC. Prohibits a person
+that transfers or proposes to transfer: (1) more than an annual average
+of 30,000,000 gallons of water per day out of a basin; or (2) water from
+a restricted use area; from transferring water out of a basin, or
+supplying water to a another person that the person knows will transfer
+(Continued next page)
+Effective: July 1, 2025.
+Koch, Garten, Glick, Ford J.D.,
+Hunley, Alting, Charbonneau, Goode,
+Doriot, Becker, Bohacek, Dernulc,
+Donato, Gaskill, Rogers, Holdman,
+Tomes, Carrasco, Bassler, Schmitt
+January 14, 2025, read first time and referred to Committee on Utilities.
+January 30, 2025, amended, reported favorably — Do Pass.
+February 3, 2025, read second time, amended, ordered engrossed.
+SB 4—LS 7494/DI 153
+
+Digest Continued
+more than 100,000 gallons of water out of a basin, without first
+obtaining a transfer permit from the department of natural resources
+(department). Sets forth specified information that must be included in
+an application for a transfer permit. Provides that a transfer permit is
+required for an existing or ongoing interbasin transfer (as of July 1,
+2025) if the existing or ongoing transfer exceeds the capacity of any
+system engaged in the interbasin transfer in any 90 day period.
+Provides that the department shall approve an application for a permit
+if the department determines that the transfer: (1) will not result in a
+perennial overdraft of a ground water resource or in a perennial stream
+flow depletion; and (2) is in the public interest, as described in the
+Indiana Code section concerning beneficial uses of Indiana's surface
+water resources. Provides that a transfer permit: (1) does not expire;
+and (2) may be renewed, revoked, suspended, or modified in certain
+circumstances. Provides that the department may assess a civil penalty
+for violations of these provisions.
+SSBB 44——LLSS 77449944//DDII 115533
+
+Reprinted
+February 4, 2025
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 4
+A BILL FOR AN ACT to amend the Indiana Code concerning
+natural and cultural resources.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 8-1-30.9 IS ADDED TO THE INDIANA CODE
+2 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]:
+4 Chapter 30.9. Long Haul Water Pipelines
+5 Sec. 1. As used in this chapter, "commission" refers to the
+6 Indiana utility regulatory commission created by IC 8-1-1-2.
+7 Sec. 2. (a) As used in this chapter, "long haul water pipeline"
+8 means a newly constructed, continuous pipeline that has the ability
+9 to transport water:
+10 (1) at a capacity of at least ten million (10,000,000) gallons per
+11 day; and
+12 (2) to a destination located at least thirty (30) miles from the
+13 withdrawal source.
+14 (b) The term does not include:
+15 (1) a project that will return the transported water after
+16 utilization back to the withdrawal source;
+SB 4—LS 7494/DI 153
+
+2
+1 (2) a main extension by a water utility made in compliance
+2 with the commission's rules; or
+3 (3) a pipeline project located, in whole or in part, inside the
+4 Great Lakes-St. Lawrence River basin (as defined in
+5 IC 14-25-15-1).
+6 Sec. 3. As used in this chapter, "water utility" means:
+7 (1) a public utility (as defined in IC 8-1-2-1(a));
+8 (2) a municipally owned utility (as defined in IC 8-1-2-1(h));
+9 (3) a not-for-profit utility (as defined in IC 8-1-2-125(a));
+10 (4) a cooperatively owned corporation;
+11 (5) a conservancy district established under IC 14-33; or
+12 (6) a regional water district established under IC 13-26;
+13 that provides water service to the public in Indiana for
+14 compensation.
+15 Sec. 4. As used in this chapter, "withdrawal source" means:
+16 (1) a river, lake, reservoir, spring, or ground water aquifer;
+17 or
+18 (2) the connection point with a water utility.
+19 Sec. 5. (a) Except as provided in this chapter, the construction,
+20 purchase, sale, or lease of a long haul water pipeline after June 30,
+21 2025, is prohibited.
+22 (b) After June 30, 2025, a water utility may construct, purchase,
+23 sell, or lease a long haul water pipeline if the water utility first
+24 obtains from the commission a certificate that the public
+25 convenience and necessity requires, or will require, the
+26 construction, purchase, sale, or lease.
+27 Sec. 6. A water utility may submit an application to the
+28 commission for a certificate of public convenience and necessity.
+29 The application must include the following:
+30 (1) The purpose and necessity of the long haul water pipeline,
+31 including a description of how the water being transported
+32 will be used and discharged.
+33 (2) The volume of water to be transported via the long haul
+34 water pipeline.
+35 (3) The location of the source water, transfer points, and
+36 destination of the water being transported via the long haul
+37 water pipeline.
+38 (4) An assessment of the hydraulic carrying capacity of, and
+39 the environmental impact on, the receiving waters in the
+40 specific areas that will receive and eventually discharge the
+41 water resources.
+42 (5) An assessment of the hydraulic and environmental impacts
+SB 4—LS 7494/DI 153
+
+3
+1 of the proposed water withdrawals on the source area.
+2 (6) A feasibility assessment that includes a consideration of
+3 whether alternate water sources could be used instead of the
+4 proposed transfer, including engineering, geological,
+5 environmental, and economic analyses.
+6 (7) A list of conservation programs or practices conducted or
+7 proposed by the water utility with respect to the area to which
+8 water is proposed to be transferred.
+9 (8) The date the water utility intends to begin transferring
+10 water.
+11 (9) An estimate of costs associated with the construction of the
+12 long haul water pipeline.
+13 (10) The impact of the long haul water pipeline on customer
+14 rates.
+15 (11) Any other information required by the commission.
+16 Sec. 7. (a) The commission shall hold a public hearing on each
+17 application.
+18 (b) The commission may consider all relevant information
+19 related to construction, purchase, sale, or lease costs.
+20 (c) The commission shall issue an order granting or denying a
+21 certificate of public convenience and necessity not later than two
+22 hundred forty (240) days after the date the application for the
+23 certificate and the applicant's case in chief are filed with the
+24 commission.
+25 (d) The commission may issue a general administrative order
+26 establishing guidelines regarding the information to be included in
+27 the applicant's case in chief.
+28 (e) The commission shall grant a certificate of public
+29 convenience and necessity only if the commission makes a finding:
+30 (1) as to the best estimate of the construction, purchase, sale,
+31 or lease costs based on the evidence of record;
+32 (2) that the estimated costs described in subdivision (1) are
+33 reasonable;
+34 (3) that the public convenience and necessity requires or will
+35 require the construction, purchase, sale, or lease of the long
+36 haul water pipeline; and
+37 (4) that the construction, purchase, sale, or lease of the long
+38 haul water pipeline is in the public interest.
+39 (f) The commission may approve or disapprove an application
+40 in whole or part, including any amendments to the application. A
+41 certificate issued by the commission under this chapter may
+42 include any terms considered reasonably necessary by the
+SB 4—LS 7494/DI 153
+
+4
+1 commission.
+2 (g) The commission may revoke, suspend, or modify a certificate
+3 if any of the following apply:
+4 (1) A water utility violates the terms of the certificate.
+5 (2) A water utility obtained the certificate by fraud,
+6 misrepresentation, or other malfeasance.
+7 Sec. 8. (a) Except as provided in subsection (b), the commission
+8 shall maintain an ongoing review of the construction of a long haul
+9 water pipeline as it proceeds. The applicant shall submit each year
+10 during construction, or at other times agreed to by commission and
+11 the water utility, a progress report and any revisions in the cost
+12 estimates for the construction.
+13 (b) A water utility may elect to forego ongoing review under
+14 subsection (a) and defer the review of the construction and cost
+15 until completion or cancellation of the long haul water pipeline.
+16 (c) If the commission approves the construction and the cost of
+17 the portion of the long haul water pipeline under review under this
+18 section, the certificate remains in full force and effect.
+19 (d) If the commission disapproves of all or part of the
+20 construction or cost of the portion of the long haul water pipeline
+21 under review under this section, the commission may modify or
+22 revoke the certificate, subject to section 9 of this chapter.
+23 Sec. 9. Absent fraud, concealment, or gross mismanagement, a
+24 water utility shall recover through rates the actual costs the water
+25 utility has incurred in reliance on a certificate issued under this
+26 chapter as follows:
+27 (1) If construction of a long haul water pipeline has been
+28 subject to ongoing review under section 8(a) of this chapter
+29 and the commission finds the construction of the long haul
+30 water pipeline has been completed, the costs of construction
+31 approved by the commission during the ongoing review shall
+32 be included, without further commission review, in:
+33 (A) the water utility's rate base, in the case of a public
+34 utility; or
+35 (B) the water utility's revenue requirement for extensions
+36 and replacements expense, depreciation expense, or debt
+37 service expense, as applicable, in the case of a:
+38 (i) municipally owned utility;
+39 (ii) not-for-profit utility;
+40 (iii) conservancy district; or
+41 (iv) regional water district.
+42 (2) If construction of a long haul water pipeline is subject to
+SB 4—LS 7494/DI 153
+
+5
+1 subsequent review under section 8(b) of this chapter and the
+2 commission finds the construction of the long haul water
+3 pipeline to be completed, the costs of construction that do not
+4 exceed the estimate under section 7(e)(1) of this chapter, and
+5 that are not shown to result from inadequate quality controls,
+6 shall be included in:
+7 (A) the water utility's rate base, in the case of a public
+8 utility; or
+9 (B) the water utility's revenue requirement for extensions
+10 and replacements expense, depreciation expense, or debt
+11 service expense, as applicable, in the case of a:
+12 (i) municipally owned utility;
+13 (ii) not-for-profit utility;
+14 (iii) conservancy district; or
+15 (iv) regional water district.
+16 However, inclusion of costs in excess of the estimate under
+17 section 7(e)(1) of this chapter in the water utility's rate base
+18 or revenue requirement is not permitted unless shown by the
+19 water utility to be necessary and prudent in the construction
+20 of the long haul water pipeline.
+21 (3) If a long haul water pipeline has been canceled as a result
+22 of:
+23 (A) the modification or revocation of the certificate under
+24 this chapter; or
+25 (B) local permitting or other issues beyond the water
+26 utility's control;
+27 and the long haul water pipeline's construction has been
+28 subject to ongoing review under section 8(a) of this chapter
+29 (including reviews after cancellation), the costs of
+30 construction approved by the commission during the review
+31 shall be recovered by the water utility by inclusion in rates
+32 and amortization over a reasonable time to be determined by
+33 the commission. A water utility that is a public utility shall be
+34 permitted to earn a return, computed using the water utility's
+35 authorized rate of return, on the unamortized balance.
+36 (4) If a long haul water pipeline has been canceled as a result
+37 of:
+38 (A) the modification or revocation of the certificate under
+39 this chapter; or
+40 (B) local permitting or other issues beyond the water
+41 utility's control;
+42 and the long haul water pipeline's construction is subject to
+SB 4—LS 7494/DI 153
+
+6
+1 subsequent review under section 8(b) of this chapter, the costs
+2 of construction incurred before cancellation that were
+3 included in the estimate under section 7(e)(1) of this chapter
+4 and that have not been shown to result from inadequate
+5 quality controls shall be recovered by the water utility by
+6 inclusion in rates and amortization over a reasonable time to
+7 be determined by the commission. A water utility that is a
+8 public utility shall be permitted to earn a return, computed
+9 using the water utility's authorized rate of return, on the
+10 unamortized balance. However, costs that were not included
+11 in the estimate under section 7(e)(1) of this chapter may not
+12 be included in rates unless shown by the water utility to be
+13 necessary and prudent in the construction of the long haul
+14 water pipeline.
+15 SECTION 2. IC 14-8-2-20, AS AMENDED BY P.L.282-2019,
+16 SECTION 4, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+17 JULY 1, 2025]: Sec. 20. "Basin" has the following meaning:
+18 (1) For purposes of IC 14-13-9, the meaning set forth in
+19 IC 14-13-9-1.
+20 (2) For purposes of IC 14-25-1, the meaning set forth in section
+21 1.2 of IC 14-25-15-1.
+22 (3) For purposes of IC 14-25-17, the meaning set forth in
+23 IC 14-25-17-3.
+24 (3) (4) For purposes of IC 14-30-2, the meaning set forth in
+25 IC 14-30-2-1.
+26 (4) (5) For purposes of IC 14-30-3, the meaning set forth in
+27 IC 14-30-3-1.
+28 (5) (6) For purposes of IC 14-30-4, the meaning set forth in
+29 IC 14-30-4-1.
+30 SECTION 3. IC 14-8-2-181.5 IS ADDED TO THE INDIANA
+31 CODE AS A NEW SECTION TO READ AS FOLLOWS
+32 [EFFECTIVE JULY 1, 2025]: Sec. 181.5. "Notable user", for
+33 purposes of IC 14-25-17, has the meaning set forth in
+34 IC 14-25-17-4.
+35 SECTION 4. IC 14-25-17 IS ADDED TO THE INDIANA CODE
+36 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+37 JULY 1, 2025]:
+38 Chapter 17. Interbasin Water Transfers
+39 Sec. 1. This chapter does not apply to an interbasin water
+40 transfer that is:
+41 (1) made by a water utility:
+42 (A) from or downstream from a reservoir:
+SB 4—LS 7494/DI 153
+
+7
+1 (i) owned, operated, or managed by the water utility; or
+2 (ii) with respect to which the water utility has
+3 withdrawal rights;
+4 (B) within the water utility's own service area in which
+5 more than one (1) basin is present;
+6 (C) under an agreement made before July 1, 2025,
+7 concerning the limitless exploration advanced pace district
+8 and any related development;
+9 (D) to an existing wholesale customer of the water utility as
+10 of July 1, 2025; or
+11 (E) to an affiliate of the water utility or, in the case of a
+12 water utility that is:
+13 (i) owned, operated, or held in trust by a consolidated
+14 city; or
+15 (ii) controlled by the board of directors for utilities of a
+16 consolidated city;
+17 to another water utility held in trust by the consolidated
+18 city or controlled by the board of directors for utilities of
+19 the consolidated city; or
+20 (2) subject to the Great Lakes-St. Lawrence River Basin
+21 Water Resources Compact (IC 14-25-15).
+22 Sec. 2. The general assembly finds that it is prudent to engage
+23 in planning for the future and to have an explicit mechanism in
+24 place to regulate proposals for the diversion of water from one
+25 basin to another, consistent with IC 14-25-3-3.
+26 Sec. 3. As used in this chapter, "basin" means the following:
+27 (1) The Lake Michigan basin, which shall consist of all waters
+28 that are classified by the following eight (8) digit United States
+29 Geological Survey hydrologic unit codes:
+30 (A) 04040001 (the Little Calumet-Galien subbasin).
+31 (B) 07120003 (the Chicago subbasin).
+32 (2) The Kankakee basin, which shall consist of all waters that
+33 are classified by the following eight (8) digit United States
+34 Geological Survey hydrologic unit codes:
+35 (A) 07120001 (the Kankakee subbasin).
+36 (B) 07120002 (the Iroquois subbasin).
+37 (3) The Northeast basin, which shall consist of all waters that
+38 are classified by the following eight (8) digit United States
+39 Geological Survey hydrologic unit codes:
+40 (A) 04050001 (the St. Joseph subbasin).
+41 (B) 04100003 (the St. Joseph subbasin).
+42 (C) 04100004 (the St. Marys subbasin).
+SB 4—LS 7494/DI 153
+
+8
+1 (D) 04100005 (the Upper Maumee subbasin).
+2 (E) 04100007 (the Auglaize subbasin).
+3 (4) The Wabash Headwaters basin, which shall consist of all
+4 waters that are classified by the following eight (8) digit
+5 United States Geological Survey hydrologic unit codes:
+6 (A) 05120101 (the Upper Wabash subbasin).
+7 (B) 05120102 (the Salamonie subbasin).
+8 (C) 05120103 (the Mississinewa subbasin).
+9 (D) 05120104 (the Eel subbasin).
+10 (E) 05120105 (the Middle Wabash-Deer subbasin).
+11 (5) The North Central basin, which shall consist of all waters
+12 that are classified by the following eight (8) digit United States
+13 Geological Survey hydrologic unit codes:
+14 (A) 05120106 (the Tippecanoe subbasin).
+15 (B) 05120107 (the Wildcat subbasin).
+16 (C) 05120108 (the Middle Wabash-Little Vermilion
+17 subbasin).
+18 (D) 05120109 (the Vermilion subbasin).
+19 (E) 05120110 (the Sugar subbasin).
+20 (6) The Central basin, which shall consist of all waters that
+21 are classified by the following eight (8) digit United States
+22 Geological Survey hydrologic unit code:
+23 (A) 05120201 (the Upper White subbasin).
+24 (7) The Southeast Central basin, which shall consist of all
+25 waters that are classified by the following eight (8) digit
+26 United States Geological Survey hydrologic unit codes:
+27 (A) 05120204 (the Driftwood subbasin).
+28 (B) 05120205 (the Flatrock-Haw subbasin).
+29 (C) 05120206 (the Upper East Fork White subbasin).
+30 (8) The Southeast basin, which shall consist of all waters that
+31 are classified by the following eight (8) digit United States
+32 Geological Survey hydrologic unit codes:
+33 (A) 05080002 (the Lower Great Miami subbasin).
+34 (B) 05080003 (the Whitewater subbasin).
+35 (C) 05090203 (the Middle Ohio-Laughery subbasin).
+36 (D) 05120207 (the Muscatatuck subbasin).
+37 (E) 05140101 (the Silver-Little Kentucky subbasin).
+38 (F) 05140104 (the Blue-Sinking subbasin).
+39 (9) The Southwest basin, which shall consist of all waters that
+40 are classified by the following eight (8) digit United States
+41 Geological Survey hydrologic unit codes:
+42 (A) 05120111 (the Middle Wabash-Busseron subbasin).
+SB 4—LS 7494/DI 153
+
+9
+1 (B) 05120202 (the Lower White subbasin).
+2 (C) 05120203 (the Eel subbasin).
+3 (D) 05120208 (the Lower East Fork White subbasin).
+4 (E) 05120209 (the Patoka subbasin).
+5 (10) The Ohio River basin, which shall consist of all waters
+6 that are classified by the following eight (8) digit United States
+7 Geological Survey hydrologic unit codes:
+8 (A) 05120113 (the Lower Wabash subbasin).
+9 (B) 05140201 (the Lower Ohio-Little Pigeon subbasin).
+10 (C) 05140202 (the Highland Pigeon subbasin).
+11 Sec. 4. As used in this chapter, "notable user" means a person
+12 that transfers or proposes to transfer:
+13 (1) more than an annual average of thirty million (30,000,000)
+14 gallons of water per day; or
+15 (2) water from an area determined by the department under
+16 IC 14-25-3 to be a restricted use area.
+17 Sec. 5. (a) Except as provided in subsection (b), a notable user
+18 may not:
+19 (1) transfer water out of a basin; or
+20 (2) supply water to another person that the notable user
+21 knows will transfer more than one hundred thousand
+22 (100,000) gallons of water per day out of a basin;
+23 without a transfer permit from the department.
+24 (b) A transfer permit is not required for:
+25 (1) the transfer of groundwater, unless the transfer is
+26 determined by the department to result in perennial stream
+27 flow depletion;
+28 (2) subject to subsection (c), an existing or ongoing interbasin
+29 transfer as of July 1, 2025;
+30 (3) an interbasin transfer to an area of need during a
+31 temporary water emergency as described in section 11 of this
+32 chapter; or
+33 (4) an interbasin transfer if the destination of the transfer is
+34 situated upstream or downstream of the withdrawal point
+35 such that the natural flow of water is not disturbed.
+36 (c) A notable user must receive a transfer permit if an existing
+37 or ongoing interbasin transfer described in subsection (b)(2)
+38 exceeds the capacity of any system engaged in the interbasin
+39 transfer in any ninety (90) day period. For purposes of this
+40 subsection, the capacity of an existing system refers to:
+41 (1) withdrawal capacity;
+42 (2) treatment capacity;
+SB 4—LS 7494/DI 153
+
+10
+1 (3) distribution capacity; or
+2 (4) any other capacity limiting factor;
+3 as appropriate in the circumstances.
+4 Sec. 6. A notable user may submit an application for a transfer
+5 permit to the department. An application must contain the
+6 following:
+7 (1) The beneficial use (as defined in IC 14-25-7-2), purpose,
+8 and necessity of the proposed transfer.
+9 (2) The volume of the proposed transfer.
+10 (3) The location of all withdrawal, return, and transfer points
+11 related to the proposed transfer.
+12 (4) The volume of water that will be returned to the basin in
+13 connection with the proposed transfer.
+14 (5) The peak capacity of each transfer facility that would be
+15 involved in the proposed transfer, including evidence
+16 supporting the peak capacity.
+17 (6) An assessment of the hydraulic and environmental impact
+18 of the proposed transfer on the basin.
+19 (7) A feasibility assessment that considers whether alternate
+20 water sources not subject to this chapter could be used in
+21 place of the proposed transfer, including engineering,
+22 geological, environmental, and economic analyses.
+23 (8) A list of conservation programs or practices conducted or
+24 proposed by the notable user in the area where water is
+25 proposed to be transferred to.
+26 (9) The date the notable user intends to begin transferring
+27 water outside the basin.
+28 (10) A filing fee set by the department.
+29 (11) Any other information required by the department.
+30 Sec. 7. (a) The department shall review an application submitted
+31 under section 6 of this chapter. If the department determines that
+32 the application submitted under section 6 of this chapter is
+33 complete, the department shall notify the applicant.
+34 (b) The department shall return an application to the applicant
+35 if the department determines that the application is incomplete,
+36 inaccurate, or both.
+37 (c) If the department returns an application to an applicant
+38 under subsection (b), the department shall include with the
+39 returned application a written notice that:
+40 (1) identifies the deficiency in the application; and
+41 (2) informs the applicant that the applicant may file a
+42 corrected application not later than sixty (60) days after the
+SB 4—LS 7494/DI 153
+
+11
+1 applicant's receipt of the returned application.
+2 (d) Upon receiving a corrected application under this section,
+3 the department shall review the application.
+4 (e) Not later than ninety (90) days after receiving a complete
+5 application, the department shall notify the applicant in writing as
+6 to whether the department has approved or denied the application.
+7 The department shall approve an application if the department
+8 determines that the transfer:
+9 (1) will not result in a perennial overdraft of a ground water
+10 resource or in a perennial stream flow depletion; and
+11 (2) is in the public interest, as described in IC 14-25-1-1 and
+12 IC 14-25-1-2.
+13 Sec. 8. (a) If the department approves an application under
+14 section 7 of this chapter, the department shall issue to the applicant
+15 a transfer permit.
+16 (b) A transfer permit may include any terms deemed reasonably
+17 necessary by the department.
+18 (c) A permittee shall file with the department at least once every
+19 five (5) years a certification of compliance with the terms of a
+20 transfer permit.
+21 Sec. 9. Except as provided in section 10 of this chapter, a
+22 transfer permit does not expire.
+23 Sec. 10. The department may revoke, suspend, or modify a
+24 transfer permit if any of the following apply:
+25 (1) A permittee violates the terms of the transfer permit.
+26 (2) A permittee obtained the transfer permit by fraud,
+27 misrepresentation, or other malfeasance.
+28 (3) A permittee fails to file a certification of compliance as
+29 described in section 8 of this chapter.
+30 (4) The public interest requires revocation, suspension, or
+31 modification.
+32 Sec. 11. The department may declare a temporary water
+33 emergency during periods of extended drought, natural disasters,
+34 significant utility outages, or other similar events.
+35 Sec. 12. (a) The department may assess a civil penalty against a
+36 notable user that knowingly violates this chapter of not more than
+37 ten thousand dollars ($10,000) per day per violation.
+38 (b) All civil penalties collected under this chapter shall be
+39 deposited in the state general fund.
+40 Sec. 13. The department may adopt rules under IC 4-22-2 to
+41 implement this chapter.
+SB 4—LS 7494/DI 153
+
+12
+COMMITTEE REPORT
+Mr. President: The Senate Committee on Utilities, to which was
+referred Senate Bill No. 4, has had the same under consideration and
+begs leave to report the same back to the Senate with the
+recommendation that said bill be AMENDED as follows:
+Page 1, line 7, after "2." insert "(a)".
+Page 1, line 8, delete "pipeline that has the capacity" and insert
+"newly constructed, continuous pipeline that has the ability".
+Page 1, line 9, after "(1)" insert "at a capacity".
+Page 1, delete lines 12 through 14, begin a new paragraph and
+insert:
+"(b) The term does not include:
+(1) a project that will return the transported water after
+utilization back to the withdrawal source;
+(2) a main extension by a water utility made in compliance
+with the commission's rules; or
+(3) a pipeline project located, in whole or in part, inside the
+Great Lakes-St. Lawrence River basin (as defined in
+IC 14-25-15-1).".
+Page 2, line 5, delete "a fee." and insert "compensation.".
+Page 2, between lines 5 and 6, begin a new paragraph and insert:
+"Sec. 4. As used in this chapter, "withdrawal source" means:
+(1) a river, lake, reservoir, spring, or ground water aquifer;
+or
+(2) the connection point with a water utility.".
+Page 2, line 6, delete "4." and insert "5.".
+Page 2, line 7, delete "operation, purchase, sale, and lease of a long
+haul water pipeline" and insert "purchase, sale, or lease of a long haul
+water pipeline after June 30, 2025,".
+Page 2, line 9, delete "A water utility may construct, operate," and
+insert "After June 30, 2025, a water utility may construct,".
+Page 2, line 10, after "utility" insert "first".
+Page 2, line 11, after "that" insert "the".
+Page 2, line 12, delete "act." and insert "construction, purchase,
+sale, or lease.".
+Page 2, line 13, delete "5." and insert "6.".
+Page 2, line 16, delete "pipeline." and insert "pipeline, including a
+description of how the water being transported will be used and
+discharged.".
+Page 2, delete lines 22 through 35, begin a new line block indented
+and insert:
+SB 4—LS 7494/DI 153
+
+13
+"(4) An assessment of the hydraulic carrying capacity of, and
+the environmental impact on, the receiving waters in the
+specific areas that will receive and eventually discharge the
+water resources.
+(5) An assessment of the hydraulic and environmental impacts
+of the proposed water withdrawals on the source area.
+(6) A feasibility assessment that includes a consideration of
+whether alternate water sources could be used instead of the
+proposed transfer, including engineering, environmental, and
+economic analyses.
+(7) A list of conservation programs or practices conducted or
+proposed by the water utility with respect to the area to which
+water is proposed to be transferred.
+(8) The date the water utility intends to begin transferring
+water.
+(9) An estimate of costs associated with the construction of the
+long haul water pipeline.
+(10) The impact of the long haul water pipeline on customer
+rates.
+(11) Any other information required by the commission.".
+Page 2, line 36, delete "6." and insert "7.".
+Page 2, line 39, delete "operation,".
+Page 2, line 41, delete "one".
+Page 2, line 42, delete "hundred eighty (180)" and insert "two
+hundred forty (240)".
+Page 3, delete lines 6 through 13, begin a new paragraph and insert:
+"(e) The commission shall grant a certificate of public
+convenience and necessity only if the commission makes a finding:
+(1) as to the best estimate of the construction, purchase, sale,
+or lease costs based on the evidence of record;
+(2) that the estimated costs described in subdivision (1) are
+reasonable;
+(3) that the public convenience and necessity requires or will
+require the construction, purchase, sale, or lease of the long
+haul water pipeline; and
+(4) that the construction, purchase, sale, or lease of the long
+haul water pipeline is in the public interest.".
+Page 3, line 15, after "application." insert "A certificate issued by
+the commission under this chapter may include any terms
+considered reasonably necessary by the commission.
+(g) The commission may revoke, suspend, or modify a certificate
+if any of the following apply:
+SB 4—LS 7494/DI 153
+
+14
+(1) A water utility violates the terms of the certificate.
+(2) A water utility obtained the certificate by fraud,
+misrepresentation, or other malfeasance.".
+Page 3, line 16, delete "7." and insert "8.".
+Page 3, line 17, delete "shall, at the request of a water utility," and
+insert "shall".
+Page 3, line 18, delete "of construction" and insert "of the
+construction".
+Page 3, line 22, delete "public" and insert "water".
+Page 3, line 27, delete "shall remain" and insert "remains".
+Page 3, line 31, delete "certificate." and insert "certificate, subject
+to section 9 of this chapter.".
+Page 3, between lines 31 and 32, begin a new paragraph and insert:
+"Sec. 9. (a) Absent fraud, concealment, or gross
+mismanagement, a water utility shall recover through rates the
+actual costs the water utility has incurred in reliance on a
+certificate issued under this chapter as follows:
+(1) If construction of a long haul water pipeline has been
+subject to ongoing review under section 8(a) of this chapter
+and the commission finds the construction of the long haul
+water pipeline has been completed, the costs of construction
+approved by the commission during the ongoing review shall
+be included, without further commission review, in:
+(A) the water utility's rate base, in the case of a public
+utility; or
+(B) the water utility's revenue requirement for extensions
+and replacements expense, depreciation expense, or debt
+service expense, as applicable, in the case of a:
+(i) municipally owned utility;
+(ii) not-for-profit utility;
+(iii) conservancy district; or
+(iv) regional water district.
+(2) If construction of a long haul water pipeline is subject to
+subsequent review under section 8(b) of this chapter and the
+commission finds the construction of the long haul water
+pipeline to be completed, the costs of construction that do not
+exceed the estimate under section 7(e)(1) of this chapter, and
+that are not shown to result from inadequate quality controls,
+shall be included in:
+(A) the water utility's rate base, in the case of a public
+utility; or
+(B) the water utility's revenue requirement for extensions
+SB 4—LS 7494/DI 153
+
+15
+and replacements expense, depreciation expense, or debt
+service expense, as applicable, in the case of a:
+(i) municipally owned utility;
+(ii) not-for-profit utility;
+(iii) conservancy district; or
+(iv) regional water district.
+However, inclusion of costs in excess of the estimate under
+section 7(e)(1) of this chapter in the water utility's rate base
+or revenue requirement is not permitted unless shown by the
+water utility to be necessary and prudent in the construction
+of the long haul water pipeline.
+(3) If a long haul water pipeline has been canceled as a result
+of:
+(A) the modification or revocation of the certificate under
+this chapter; or
+(B) local permitting or other issues beyond the water
+utility's control;
+and the long haul water pipeline's construction has been
+subject to ongoing review under section 8(a) of this chapter
+(including reviews after cancellation), the costs of
+construction approved by the commission during the review
+shall be recovered by the water utility by inclusion in rates
+and amortization over a reasonable time to be determined by
+the commission. A water utility that is a public utility shall be
+permitted to earn a return, computed using the water utility's
+authorized rate of return, on the unamortized balance.
+(4) If a long haul water pipeline has been canceled as a result
+of:
+(A) the modification or revocation of the certificate under
+this chapter; or
+(B) local permitting or other issues beyond the water
+utility's control;
+and the long haul water pipeline's construction is subject to
+subsequent review under section 8(b) of this chapter, the costs
+of construction incurred before cancellation that were
+included in the estimate under section 7(e)(1) of this chapter
+and that have not been shown to result from inadequate
+quality controls shall be recovered by the water utility by
+inclusion in rates and amortization over a reasonable time to
+be determined by the commission. A water utility that is a
+public utility shall be permitted to earn a return, computed
+using the water utility's authorized rate of return, on the
+SB 4—LS 7494/DI 153
+
+16
+unamortized balance. However, costs that were not included
+in the estimate under section 7(e)(1) of this chapter may not
+be included in rates unless shown by the water utility to be
+necessary and prudent in the construction of the long haul
+water pipeline.".
+Page 4, line 15, delete "transfer:" and insert "transfer that is:".
+Page 4, delete lines 16 through 21, begin a new line block indented
+and insert:
+"(1) made by a water utility:
+(A) from or downstream from a reservoir:
+(i) owned, operated, or managed by the water utility; or
+(ii) with respect to which the water utility has
+withdrawal rights;
+(B) within the water utility's own service area in which
+more than one (1) basin is present;
+(C) under an agreement made before July 1, 2025,
+concerning the limitless exploration advanced pace district
+and any related development;
+(D) to an existing wholesale customer of the water utility as
+of July 1, 2025; or
+(E) to an affiliate of the water utility or, in the case of a
+water utility that is:
+(i) owned, operated, or held in trust by a consolidated
+city; or
+(ii) controlled by the board of directors for utilities of a
+consolidated city;
+to another water utility held in trust by the consolidated
+city or controlled by the board of directors for utilities of
+the consolidated city; or".
+Page 4, line 24, delete "As the population and demand for water
+resources grow" and insert "The general assembly finds that".
+Page 4, line 25, delete "in Indiana,".
+Page 4, line 27, delete "another. Without regulation," and insert
+"another, consistent with IC 14-25-3-3.".
+Page 4, delete lines 28 through 31.
+Page 6, line 17, delete "the" and insert "a person that transfers or
+proposes to transfer:
+(1) more than an annual average of thirty million (30,000,000)
+gallons of water per day; or
+(2) water from an area determined by the department under
+IC 14-25-3 to be a restricted use area.".
+Page 6, delete lines 18 through 24.
+SB 4—LS 7494/DI 153
+
+17
+Page 6, line 28, delete "who" and insert "person that".
+Page 6, line 29, delete "water out of the basin;" and insert "more
+than one hundred thousand (100,000) gallons of water per day out
+of a basin;".
+Page 6, line 32, delete "has" and insert "is determined by the
+department to result in perennial stream flow depletion;".
+Page 6, delete line 33.
+Page 6, line 34, after "(2)" insert "subject to subsection (c),".
+Page 6, delete line 42.
+Page 7, delete lines 1 through 3.
+Page 7, line 4, delete "(d)" and insert "(c)".
+Page 7, line 5, delete "(b) exceeds" and insert "(b)(2) exceeds the
+capacity of any system engaged in the interbasin transfer in any
+ninety (90) day period. For purposes of this subsection, the
+capacity of an existing system refers to:
+(1) withdrawal capacity;
+(2) treatment capacity;
+(3) distribution capacity; or
+(4) any other capacity limiting factor;
+as appropriate in the circumstances.".
+Page 7, delete lines 6 through 7.
+Page 7, line 11, delete "purpose" and insert "beneficial use (as
+defined in IC 14-25-7-2), purpose,".
+Page 7, line 41, delete "inform the applicant in" and insert "include
+with the returned application a written notice that:
+(1) identifies the deficiency in the application; and
+(2) informs the applicant that the applicant may file a
+corrected application not later than sixty (60) days after the
+applicant's receipt of the returned application.".
+Page 7, delete line 42.
+Page 8, delete lines 1 through 2.
+Page 8, line 7, delete "that:" and insert "as to whether the
+department has approved or denied the application. The
+department shall approve an application if the department
+determines that the transfer:
+(1) will not result in a perennial overdraft of a ground water
+resource or in a perennial stream flow depletion; and
+(2) is in the public interest, as described in IC 14-25-1-1 and
+IC 14-25-1-2.".
+Page 8, delete lines 8 through 9.
+Renumber all SECTIONS consecutively.
+SB 4—LS 7494/DI 153
+
+18
+and when so amended that said bill do pass.
+(Reference is to SB 4 as introduced.)
+KOCH, Chairperson
+Committee Vote: Yeas 7, Nays 1.
+_____
+SENATE MOTION
+Mr. President: I move that Senate Bill 4 be amended to read as
+follows:
+Page 1, line 10, delete "thirty million (30,000,000)" and insert "ten
+million (10,000,000)".
+Page 3, line 3, after "engineering," insert "geological,".
+Page 4, line 22, delete "(a)".
+Page 10, line 20, delete "an".
+Page 10, line 20, after "engineering," insert "geological,".
+Page 10, line 21, delete "analysis." and insert "analyses.".
+(Reference is to SB 4 as printed January 31, 2025.)
+DEERY
+SB 4—LS 7494/DI 153

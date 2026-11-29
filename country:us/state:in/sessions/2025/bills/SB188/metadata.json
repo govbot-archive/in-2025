@@ -110,6 +110,10 @@
     "division_id": "ocd-division/country:us/state:in"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T10:24:34Z"
+    "logs_latest_update": "2026-11-29T10:24:34Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-11-29T12:04:47.544277Z"
+    }
   }
 }

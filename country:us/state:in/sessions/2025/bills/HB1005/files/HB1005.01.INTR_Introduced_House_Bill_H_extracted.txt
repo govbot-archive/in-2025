@@ -1,0 +1,558 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1005
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 5-1.2-15.5-13.5; IC 36-7.
+Synopsis: Housing and building matters. Requires (rather than allows)
+a city, town, or county (unit) that requires a building permit for
+construction of a Class 2 structure to allow the inspection to be
+provided by qualified individuals in addition to the unit's inspectors.
+Creates deadlines and a process for a unit to approve any of the
+following if required by the unit: (1) A building permit. (2) A plan
+review. (3) An inspection. Requires the state to give political
+subdivisions that enact certain land use policies first priority in
+receiving loans from the residential housing infrastructure assistance
+revolving fund (fund). Appropriates $25,000,000 from the state general
+fund to the fund for the biennium beginning July 1, 2025, and ending
+June 30, 2027, to provide loans for housing infrastructure benefiting
+political subdivisions.
+Effective: July 1, 2025.
+Miller D, Hall, O'Brien
+January 21, 2025, read first time and referred to Committee on Government and Regulatory
+Reform.
+2025 IN 1005—LS 7727/DI 87
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1005
+A BILL FOR AN ACT to amend the Indiana Code concerning state
+and local administration and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 5-1.2-15.5-13.5 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 13.5. Notwithstanding section 14
+4 of this chapter, any participant that has enacted or plans to enact,
+5 not later than twelve (12) months from the date of the application,
+6 at least eight (8) of the following land use policies, shall be given
+7 first priority to receive loans from the fund:
+8 (1) Enacting high-density single family and multifamily
+9 zoning.
+10 (2) Allowing duplexes, triplexes, or fourplexes in areas zoned
+11 primarily for single family residential homes.
+12 (3) Allowing manufactured homes in areas zoned primarily
+13 for single family residential homes.
+14 (4) Allowing multifamily development in retail, office, and
+15 light manufacturing zones.
+16 (5) Allowing single room occupancy development wherever
+17 multifamily housing is allowed.
+2025 IN 1005—LS 7727/DI 87
+
+2
+1 (6) Reducing minimum lot size.
+2 (7) Increasing the allowable floor area ratio in multifamily
+3 housing areas.
+4 (8) Streamlining or shortening permitting processes and
+5 timelines, including through one stop and parallel process
+6 permitting.
+7 (9) Eliminating or reducing off-street parking requirements.
+8 (10) Ensuring impact and utility investment fees accurately
+9 reflect required infrastructure needs and related impacts on
+10 housing affordability are otherwise mitigated.
+11 (11) Reducing or eliminating minimum unit square footage
+12 requirements.
+13 (12) Establishing density bonuses.
+14 (13) Eliminating or relaxing residential property height
+15 limitations.
+16 (14) Using property tax abatements to enable higher density
+17 and mixed income communities.
+18 (15) Donating vacant land for affordable housing
+19 development.
+20 SECTION 2. IC 36-7-2-9.1, AS ADDED BY P.L.157-2024,
+21 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+22 JULY 1, 2025]: Sec. 9.1. (a) This section applies only to a Class 2
+23 structure for which a building permit is issued by a city, town, or
+24 county after June 30, 2024.
+25 (b) This section does not apply to:
+26 (1) a manufactured housing community; or
+27 (2) a mobile home community;
+28 that is licensed, permitted, and inspected by the Indiana department of
+29 health or a local board of health.
+30 (c) As used in this section, "Class 2 structure" has the meaning set
+31 forth in IC 22-12-1-5.
+32 (d) A city, town, or county that requires a building permit for the
+33 construction of a Class 2 structure may shall provide for the inspection
+34 to be conducted by:
+35 (1) an individual who is employed by the city, town, or county as
+36 a building inspector;
+37 (2) an individual who is employed by another city, town, or
+38 county as a building inspector; or
+39 (3) a qualified individual who is:
+40 (A) an architect registered under IC 25-4-1;
+41 (B) a professional engineer registered under IC 25-31-1;
+42 (C) a certified building official; qualified inspector under
+2025 IN 1005—LS 7727/DI 87
+
+3
+1 IC 36-7-2.5; or
+2 (D) a home inspector licensed under IC 25-20.2.
+3 SECTION 3. IC 36-7-2.5 IS ADDED TO THE INDIANA CODE
+4 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+5 JULY 1, 2025]:
+6 Chapter 2.5. Third Party Plan Review and Inspections
+7 Sec. 1. This chapter applies to a city, town, or county that
+8 requires a building permit plan review or an inspection for a Class
+9 2 structure.
+10 Sec. 2. As used in this chapter, "application" means an
+11 application for a permit to conduct construction related activities
+12 involving a Class 2 structure. The term includes:
+13 (1) a building permit;
+14 (2) a permit for which approval is ministerial under
+15 IC 36-7-4-402; and
+16 (3) an improvement location permit issued under IC 36-7-4
+17 800 series.
+18 Sec. 3. As used in this chapter, "local requirements" means any
+19 local regulatory requirements imposed by a unit for approval of an
+20 application, including any requirements of:
+21 (1) state building codes;
+22 (2) local ordinances, zoning ordinances, and design standards;
+23 and
+24 (3) other applicable state and local laws, regulations, and
+25 ordinances.
+26 Sec. 4. As used in this chapter, "private provider" means a
+27 person who:
+28 (1) is:
+29 (A) a registered engineer under IC 25-31-1;
+30 (B) a registered architect under IC 25-4-1; or
+31 (C) a qualified inspector; and
+32 (2) is not:
+33 (A) an employee of;
+34 (B) affiliated with; or
+35 (C) financially interested in;
+36 the person, firm, or corporation engaged in the project to be
+37 reviewed or inspected.
+38 Sec. 5. As used in this chapter, "qualified inspector" means any
+39 of the following:
+40 (1) A person who:
+41 (A) inspects a building for compliance with the:
+42 (i) International Building Code; or
+2025 IN 1005—LS 7727/DI 87
+
+4
+1 (ii) building portion of the International Residential
+2 Code for One- and Two-Family Dwellings; and
+3 (B) holds a certification from the International Code
+4 Council as a building inspector.
+5 (2) A person who:
+6 (A) inspects a residential building for compliance with the:
+7 (i) National Electrical Code; or
+8 (ii) electrical portion of the International Residential
+9 Code for One- and Two-Family Dwellings; and
+10 (B) holds a certification from the International Code
+11 Council as a residential electrical inspector.
+12 (3) A person who:
+13 (A) inspects a nonresidential building for compliance with
+14 the National Electrical Code; and
+15 (B) holds a certification from the International Code
+16 Council as a commercial electrical inspector.
+17 (4) A person who:
+18 (A) inspects a building for compliance with the
+19 International Fuel Gas Code; and
+20 (B) holds a certification from the International Code
+21 Council as a mechanical inspector or plumbing inspector.
+22 (5) A person who:
+23 (A) inspects a building for compliance with the:
+24 (i) International Mechanical Code; or
+25 (ii) mechanical portion of the International Residential
+26 Code for One- and Two-Family Dwellings; and
+27 (B) holds a certification from the International Code
+28 Council as a mechanical inspector.
+29 (6) A person who:
+30 (A) inspects for compliance with the:
+31 (i) International Plumbing Code; or
+32 (ii) plumbing portion of the International Residential
+33 Code for One- and Two-Family Dwellings; and
+34 (B) holds a certification from the International Code
+35 Council as a plumbing inspector.
+36 (7) A person who:
+37 (A) inspects for compliance with any portion of the
+38 International Residential Code for One- and Two-Family
+39 Dwellings; and
+40 (B) holds a certification from the International Code
+41 Council as a One- and Two-family dwelling inspector.
+42 (8) A person who:
+2025 IN 1005—LS 7727/DI 87
+
+5
+1 (A) inspects for compliance with the International Energy
+2 Conservation Code for Buildings; and
+3 (B) has completed at least eight (8) hours of training
+4 conducted by or approved by the commission.
+5 (9) A person who:
+6 (A) inspects for compliance with any of the Codes listed in
+7 subdivisions (1) through (8); and
+8 (B) is a registered engineer under IC 25-31-1 practicing
+9 within the scope of the person's branch of engineering
+10 expertise while conducting the inspection.
+11 Sec. 6. As used in this chapter, "regulatory fee" means a
+12 payment:
+13 (1) designated as a permit fee, application fee, or by another
+14 name; and
+15 (2) that a unit requires in regulating construction related
+16 activities of Class 2 structures.
+17 The term does not include any administrative or registration fees,
+18 impact fees, or any other costs or fees related to zoning or land
+19 development.
+20 Sec. 7. A unit shall establish a schedule of the following:
+21 (1) Any:
+22 (A) local requirements imposed by the unit; and
+23 (B) documentation the unit requires for an applicant to:
+24 (i) comply with the local requirements; or
+25 (ii) submit a complete application.
+26 (2) Any regulatory fees which must approximate the
+27 reasonable cost of the actual regulatory activity performed by
+28 the unit.
+29 Sec. 8. A complete application includes all information and
+30 supporting documentation required by the unit to determine
+31 whether the application meets the local requirements for approval
+32 of the application.
+33 Sec. 9. (a) The unit has not more than five (5) business days after
+34 receiving an application to notify the applicant in writing whether
+35 the application is complete or incomplete.
+36 (b) If the applicant is notified that the application is incomplete:
+37 (1) the applicant may submit application revisions; and
+38 (2) the unit has five (5) business days after receiving the
+39 revisions to notify the applicant in writing whether the
+40 application is complete or incomplete.
+41 (c) If the applicant:
+42 (1) submits revisions to the application; and
+2025 IN 1005—LS 7727/DI 87
+
+6
+1 (2) is notified by the unit in writing that the application is still
+2 incomplete;
+3 the process of the applicant submitting revisions and the unit
+4 providing notification as to the completeness of the application
+5 within the time set forth in subsection (b) applies until the unit
+6 notifies the applicant in writing that the application is complete.
+7 Sec. 10. If:
+8 (1) the unit notifies an applicant in writing that the
+9 application is complete; and
+10 (2) a plan review is required by the unit;
+11 the unit has thirty (30) days after notification to conduct the plan
+12 review.
+13 Sec. 11. A unit must include in the notification of complete
+14 application under section 10 of this chapter a statement as to
+15 whether the unit is able to conduct:
+16 (1) a plan review (if required by the unit) not later than thirty
+17 (30) days after the date of the notice; and
+18 (2) inspection services not later than two (2) business days
+19 after receiving a written request for inspection.
+20 Sec. 12. An applicant may use a private provider to perform a
+21 plan review or inspection:
+22 (1) at the applicant's own expense; and
+23 (2) regardless of whether the unit is able to conduct a plan
+24 review or inspection within the time set forth in section 11 of
+25 this chapter.
+26 Sec. 13. The following apply if the applicant uses a private
+27 provider to conduct a plan review or inspection:
+28 (1) If the applicant uses a private provider after being notified
+29 that the unit is able to perform a plan review or inspection
+30 within the time set forth in section 11 of this chapter, the unit
+31 may charge the applicant a convenience fee that may not
+32 exceed the full amount of the regulatory fees associated with
+33 the regulatory action.
+34 (2) In all cases, the unit must reduce any regulatory fees
+35 associated with the plan review or inspection by fifty percent
+36 (50%).
+37 Sec. 14. If a unit:
+38 (1) states the plan review can be performed within:
+39 (A) the time set forth in section 11 of this chapter; or
+40 (B) any extension period mutually agreed to by the
+41 applicant and the unit; and
+42 (2) fails to complete the plan review within the time stated in
+2025 IN 1005—LS 7727/DI 87
+
+7
+1 subdivision (1);
+2 the unit shall issue the permit to the applicant not later than the
+3 next business day.
+4 Sec. 15. The unit may limit:
+5 (1) the scope of a permit issued under section 14 of this
+6 chapter; and
+7 (2) the areas of the site to which a permit may apply.
+8 However, the unit shall allow the applicant to begin work on the
+9 project if that portion of the initial phase of work is compliant with
+10 applicable codes, laws, and rules.
+11 Sec. 16. This section does not apply if the applicant uses a
+12 private provider to perform the plan review. Any delay in the
+13 processing of an application:
+14 (1) attributable to a cause outside the control of the unit; or
+15 (2) through the fault of the applicant;
+16 does not count toward the deadlines set forth in section 11 of this
+17 chapter.
+18 Sec. 17. A private provider must conduct a plan review or an
+19 inspection that is at least as extensive as a plan review or inspection
+20 conducted by the unit.
+21 Sec. 18. Upon completing a plan review, a private provider shall
+22 prepare an affidavit on a form developed by the fire prevention
+23 and building safety commission under IC 22-13-2-2 certifying
+24 under oath that all of the following are true and correct to the best
+25 of the private provider's knowledge and belief and in accordance
+26 with the applicable professional standard of care:
+27 (1) The plans were reviewed by the affiant who:
+28 (A) is duly authorized to perform plan review under this
+29 chapter; and
+30 (B) holds the:
+31 (i) appropriate registration or certification; and
+32 (ii) insurance coverage stipulated in this chapter.
+33 (2) The plans comply with all applicable local requirements.
+34 (3) The plans submitted for plan review:
+35 (A) are in conformity with plans previously submitted to
+36 obtain governmental approvals required in the plan
+37 submittal process; and
+38 (B) do not make a change to the project reviewed for the
+39 approvals.
+40 Sec. 19. (a) A private provider providing plan review or
+41 inspection services must maintain insurance coverage for
+42 professional liability insurance as follows:
+2025 IN 1005—LS 7727/DI 87
+
+8
+1 (1) If a project has a construction cost of not more than five
+2 million dollars ($5,000,000) at least one million dollars
+3 ($1,000,000):
+4 (A) per claim; and
+5 (B) of aggregate coverage.
+6 (2) If a project has a construction cost of more than five
+7 million dollars ($5,000,000) at least two million dollars
+8 ($2,000,000):
+9 (A) per claim; and
+10 (B) of aggregate coverage.
+11 (b) The permit applicant shall verify that the private provider
+12 is in compliance with the insurance requirements.
+13 Sec. 20. A private provider's insurance must be:
+14 (1) a practice policy containing prior acts coverage for the
+15 private provider; or
+16 (2) a project specific policy that continues in effect for at least
+17 two (2) years after the certificate of final completion for the
+18 project is issued.
+19 Sec. 21. A unit may establish a system of registration listing
+20 private providers in their stated areas of competency.
+21 Sec. 22. (a) Subject to subsection (b), a private provider may
+22 perform any plan review or inspection required by the unit,
+23 including:
+24 (1) inspections for footings, foundations, concrete slabs,
+25 framing, electrical, plumbing, heating, ventilation, and air
+26 conditioning; or
+27 (2) any other inspection necessary or required:
+28 (A) to determine compliance with regulatory
+29 requirements; and
+30 (B) for the issuance of a:
+31 (i) building permit; or
+32 (ii) certificate of occupancy;
+33 by the unit.
+34 (b) A private provider may perform a plan review or inspection
+35 that is only:
+36 (1) within the scope of the private provider's area of
+37 competency; and
+38 (2) if the private provider is a qualified inspector, within an
+39 area for which the qualified inspector has been issued a
+40 certification, license, or completion of training.
+41 Sec. 23. Nothing in this chapter authorizes a private provider to
+42 issue a certificate of occupancy.
+2025 IN 1005—LS 7727/DI 87
+
+9
+1 Sec. 24. (a) An applicant shall submit a copy of the private
+2 provider's plan review report to the unit not later than five (5) days
+3 after the plan review report is completed.
+4 (b) A plan review report must include at least the following:
+5 (1) The private provider's affidavit required under section 18
+6 of this chapter.
+7 (2) Any applicable fees.
+8 (3) Any documents:
+9 (A) required by the unit; and
+10 (B) necessary to determine that the permit applicant has
+11 secured all other governmental approvals required by law.
+12 Sec. 25. (a) Not later than thirty (30) days after receiving the
+13 plan review report, the unit shall:
+14 (1) issue the permit; or
+15 (2) notify the applicant in writing of the specific:
+16 (A) plan deficiencies that do not comply with the applicable
+17 local requirements; and
+18 (B) code chapters and sections of the applicable local
+19 requirements.
+20 (b) If the unit does not provide a written notice of the plan
+21 deficiencies within the time required under subsection (a), the
+22 permit application is approved and must be issued by the unit not
+23 later than the next business day.
+24 Sec. 26. (a) If the unit provides written notice of plan
+25 deficiencies to the applicant within the time required under section
+26 25 of this chapter, the thirty (30) day period for issuing the
+27 building permit is tolled pending resolution of the matter.
+28 (b) The permit applicant may:
+29 (1) dispute the deficiencies; or
+30 (2) submit revisions to correct the identified plan deficiencies.
+31 Sec. 27. (a) If the permit applicant submits revisions, the unit
+32 has not more than five (5) business days to do one (1) of the
+33 following:
+34 (1) If the plan is in compliance with local requirements, the
+35 unit must issue the building permit.
+36 (2) If the plan is not in compliance, provide a second written
+37 notice to the applicant stating:
+38 (A) which of the previously identified plan deficiencies
+39 remain in noncompliance with the applicable local
+40 requirements; and
+41 (B) the specific reference to the relevant code chapters and
+42 sections of the local requirements.
+2025 IN 1005—LS 7727/DI 87
+
+10
+1 (b) If the unit does not provide the second written notice within
+2 the time required under subsection (a), the permit shall be issued
+3 by the unit on the next business day.
+4 (c) If:
+5 (1) the revisions required to address the plan deficiencies; or
+6 (2) any additional revisions submitted by the applicant,
+7 require that new governmental approvals be obtained the
+8 applicant must obtain the approvals before a new plan review
+9 report may be submitted.
+10 Sec. 28. (a) Except as provided in subsection (b), when a private
+11 provider's inspection report is submitted to the unit, the unit must
+12 accept the private provider's inspection without further inspection
+13 or approval by:
+14 (1) the inspectors; or
+15 (2) other personnel employed by the unit.
+16 (b) If the unit notifies the private provider not later than two (2)
+17 business days after receipt of the inspection report that the unit:
+18 (1) finds the report incomplete or the inspection inadequate;
+19 and
+20 (2) has given the private provider a written description of:
+21 (A) the deficiencies; and
+22 (B) specific regulatory requirements that have not been
+23 adequately addressed;
+24 the unit is not required to accept the private provider's inspection
+25 without further inspection and approval by the inspectors or other
+26 personnel employed by the unit.
+27 Sec. 29. (a) A local governing authority may provide for
+28 prequalification of private providers who may perform plan
+29 reviews or inspections.
+30 (b) A local governing authority must publish notice in
+31 accordance with IC 5-3-1 of:
+32 (1) the authority's intent to require prequalification of private
+33 providers; and
+34 (2) the specific requirements for prequalification.
+35 (c) An ordinance requiring prequalification shall provide for
+36 evaluation of the qualifications of a private provider only on the
+37 basis of the private provider's expertise as demonstrated by the
+38 private provider's experience, education, and training.
+39 (d) An ordinance may require a private provider to hold
+40 additional certifications, if the certifications are required by
+41 ordinance for plan review personnel currently directly employed
+42 by the local governing authority.
+2025 IN 1005—LS 7727/DI 87
+
+11
+1 Sec. 30. Nothing in this chapter shall be construed to limit any
+2 public or private right of action designed to provide protection,
+3 rights, or remedies for consumers.
+4 Sec. 31. (a) If the unit determines that the building construction
+5 or plans do not comply with the applicable local requirements, the
+6 unit:
+7 (1) may:
+8 (A) deny:
+9 (i) the permit;
+10 (ii) a request for a certificate of occupancy; or
+11 (iii) a certificate of completion;
+12 as appropriate; or
+13 (B) issue a stop work order for the project or any portion
+14 of the project as provided by law, after giving notice to:
+15 (i) the owner;
+16 (ii) the architect of record; and
+17 (iii) the engineer of record or the contractor of record;
+18 by posting a copy of the order on the site of the project;
+19 and
+20 (2) shall provide an opportunity to remedy the violation
+21 within the time limits set forth in the notice, if the local
+22 building official for the unit is available to meet with the
+23 private provider to resolve any dispute not later than two (2)
+24 business days after:
+25 (A) issuing a stop work order; or
+26 (B) providing notice to the applicant denying a permit,
+27 request for a certificate of occupancy, or certificate of
+28 completion, as appropriate.
+29 (b) If the local building official and the private provider are
+30 unable to resolve the dispute or meet within the time required
+31 under subsection (a), the matter shall be referred to the legislative
+32 body of the unit, which shall consider the matter not later than the
+33 next scheduled meeting.
+34 Sec. 32. The unit and agents of the unit shall be immune from
+35 liability:
+36 (1) to any person or party; and
+37 (2) for any action or inaction by:
+38 (A) an owner of a building; or
+39 (B) a private provider or a private provider's duly
+40 authorized representative;
+41 in connection with plan review and inspection services by private
+42 providers.
+2025 IN 1005—LS 7727/DI 87
+
+12
+1 Sec. 33. A unit may not adopt or enforce any rules, procedures,
+2 policies, qualifications, or standards more stringent than those
+3 prescribed in this chapter. This chapter does not affect any local
+4 laws, rules, or procedures relating to a unit's plan submittal
+5 process.
+6 Sec. 34. Nothing in this chapter limits a unit from issuing a stop
+7 work order for a building project or any portion of a building
+8 project:
+9 (1) that may be effective immediately as provided by law,
+10 after giving notice and opportunity to remedy the violation;
+11 and
+12 (2) if the unit determines that a condition on the building site
+13 constitutes an immediate threat to public safety and welfare.
+14 A stop work order issued for reasons of immediate threat to public
+15 safety and welfare may be appealed as provided by law.
+16 Sec. 35. (a) When performing plan reviews or inspection
+17 services, a private provider is subject to the disciplinary guidelines
+18 of the private provider's professional licensing board. Any
+19 complaint processing, investigation, and discipline arising out of a
+20 private provider's performance of plan reviews or inspection
+21 services shall be conducted by the private provider's professional
+22 licensing board.
+23 (b) Notwithstanding any disciplinary rules of the applicable
+24 professional licensing board with jurisdiction over a private
+25 provider's registration, a unit may decline to accept plan reviews
+26 or inspection services submitted by any private provider who has
+27 submitted multiple reports that required revisions due to the
+28 private provider's negligence, noncompliance, or deficiencies.
+29 Sec. 36. Nothing in this chapter shall apply to inspections for
+30 compliance with a state or local fire safety standard or erosion
+31 control standard.
+32 Sec. 37. To the extent that a provision of this chapter conflicts
+33 with requirements of federal laws or regulations, or impairs a
+34 unit's receipt of federal funds, the provision shall not apply.
+35 SECTION 4. [EFFECTIVE JULY 1, 2025] (a) There is
+36 appropriated twenty-five million dollars ($25,000,000) from the
+37 state general fund for deposit in the residential housing
+38 infrastructure assistance revolving fund established by
+39 IC 5-1.2-15.5-9, for the biennium beginning July 1, 2025, and
+40 ending June 30, 2027.
+41 (b) This SECTION expires July 1, 2027.
+2025 IN 1005—LS 7727/DI 87

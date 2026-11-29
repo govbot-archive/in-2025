@@ -1,0 +1,691 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 457
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 14-39.
+Synopsis: Carbon dioxide sequestration. Exempts a carbon dioxide
+transmission pipeline company (company) from obtaining a certificate
+of authority if the company's carbon dioxide transmission pipeline
+project meets certain criteria. Moves fee revenue collected for a carbon
+dioxide transmission pipeline certificate of authority from the oil and
+gas environmental fund to the carbon sequestration project program
+administrative fund. Provides that an involuntary integration order
+issued by the department of natural resources (department) is effective
+15 days after the petitioner is issued a UIC Class VI permit. Amends
+the definition of "UIC Class VI permit". Adjusts the filing fee for a
+carbon sequestration project permit. Requires a storage operator to pay
+the department a fee of $0.08 per metric ton of carbon dioxide injected
+into a storage facility for the previous calendar year. Provides that a
+storage operator shall pay to the department a fee for the carbon
+dioxide injected into the storage facility. Makes various changes to the
+carbon dioxide storage facility trust fund. Establishes the carbon
+sequestration project program administrative fund. Directs the
+department to establish and issue a permit that allows a person to: (1)
+drill or operate a carbon dioxide investigatory well; or (2) convert an
+oil and gas well for use in carbon dioxide investigations. Describes
+circumstances in which the department may enter property to inspect
+and maintain a well or storage facility. Establishes civil penalties for
+violations of the statutes regulating carbon sequestration. Requires the
+department to present various reports to the budget committee. Makes
+an appropriation.
+Effective: July 1, 2025.
+Glick
+January 13, 2025, read first time and referred to Committee on Natural Resources.
+2025 IN 457—LS 7454/DI 150
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 457
+A BILL FOR AN ACT to amend the Indiana Code concerning
+natural and cultural resources and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 14-39-1-4.5 IS ADDED TO THE INDIANA CODE
+2 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]: Sec. 4.5. (a) A carbon dioxide transmission pipeline
+4 company is not required to obtain a carbon dioxide transmission
+5 pipeline certificate of authority under section 4 of this chapter if
+6 the carbon dioxide transmission pipeline:
+7 (1) begins and ends on the surface property above the storage
+8 facility; and
+9 (2) does not cross:
+10 (A) public property;
+11 (B) a public right-of-way; or
+12 (C) a parcel for which there is an existing easement or for
+13 which an easement is required.
+14 (b) A carbon dioxide transmission pipeline company is not
+15 required to obtain a carbon dioxide transmission pipeline
+16 certificate of authority under section 4 of this chapter if the surface
+17 property above the storage facility crosses a:
+2025 IN 457—LS 7454/DI 150
+
+2
+1 (1) parcel that has an existing private easement;
+2 (2) parcel for which a private easement is required; or
+3 (3) private right-of-way.
+4 SECTION 2. IC 14-39-1-12, AS ADDED BY P.L.150-2011,
+5 SECTION 18, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 12. The department shall deposit fee revenue
+7 received under section 4(a)(1) of this chapter in the oil and gas
+8 environmental carbon sequestration project program
+9 administrative fund established by IC 14-37-10-2. IC 14-39-2-10.5.
+10 SECTION 3. IC 14-39-2-2, AS ADDED BY P.L.163-2022,
+11 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+12 JULY 1, 2025]: Sec. 2. (a) The following definitions apply throughout
+13 this chapter.
+14 (b) "Carbon dioxide" has the meaning set forth in IC 14-39-1-1.
+15 (c) "Carbon dioxide injection well" refers to a well that is used to
+16 inject carbon dioxide into a reservoir for carbon sequestration pursuant
+17 to a UIC Class VI permit.
+18 (d) "Carbon dioxide plume" means the extent of an underground
+19 three-dimensional injected carbon dioxide stream.
+20 (e) "Carbon sequestration" means the underground storage of carbon
+21 dioxide in a reservoir.
+22 (f) "Carbon sequestration project" means any project that involves
+23 the underground storage of carbon dioxide in a reservoir pursuant to at
+24 least one (1) UIC Class VI permit.
+25 (g) "Mineral lessee" means a lessee identified by the records of the
+26 recorder of deeds for each county containing a portion of the proposed
+27 reservoir who holds an interest in minerals on real property that are
+28 located above, below, or within the proposed reservoir that has been
+29 severed from the surface estate by:
+30 (1) grant;
+31 (2) exception;
+32 (3) reservation;
+33 (4) lease; or
+34 (5) any other means.
+35 (h) "Mineral owner" means an owner identified by the records of the
+36 recorder of deeds for each county containing a portion of the proposed
+37 reservoir who holds an interest in minerals on real property that are
+38 located above, below, or within the proposed reservoir that has been
+39 severed from the surface estate by:
+40 (1) grant;
+41 (2) exception;
+42 (3) reservation;
+2025 IN 457—LS 7454/DI 150
+
+3
+1 (4) lease; or
+2 (5) any other means.
+3 (i) "Pore space" means subsurface cavities or voids that can be used
+4 as a storage space for carbon dioxide.
+5 (j) "Pore space owner" means:
+6 (1) a person;
+7 (2) a trust;
+8 (3) a corporation; or
+9 (4) another entity;
+10 that has title to, a right to, or an interest in pore space.
+11 (k) "Reservoir" means a subsurface:
+12 (1) sedimentary stratum;
+13 (2) formation;
+14 (3) aquifer;
+15 (4) cavity; or
+16 (5) void;
+17 that is naturally or artificially created for the use of, or is capable of
+18 being made suitable for, injecting and storing carbon dioxide.
+19 (l) "Storage facility" means the subsurface area consisting of the
+20 extent of a carbon dioxide plume which is required to be delineated on
+21 an approved UIC Class VI permit or an amendment to a UIC Class VI
+22 permit of a storage operator.
+23 (m) "Storage operator" means:
+24 (1) a person;
+25 (2) a trust;
+26 (3) a corporation; or
+27 (4) another entity;
+28 that operates a carbon sequestration project.
+29 (n) "Surface or subsurface property interest owner" means a
+30 property interest owner identified by the records of the recorder of
+31 deeds for each county containing a portion of the proposed storage
+32 facility who holds a fee simple interest or other freehold interest in the
+33 surface or subsurface of the property, which may include mineral
+34 rights. The term does not include the owner of a right-of-way, an
+35 easement, or a leasehold.
+36 (o) "UIC Class VI permit" means a permit issued under the federal
+37 Safe Drinking Water Act's Underground Injection Control program that
+38 allows:
+39 (1) a person;
+40 (2) a trust;
+41 (3) a corporation; or
+42 (4) another entity;
+2025 IN 457—LS 7454/DI 150
+
+4
+1 to construct or operate a carbon dioxide injection well.
+2 (p) "Underground storage of carbon dioxide" means the injection
+3 and storage of carbon dioxide into underground strata and formations
+4 pursuant to at least one (1) UIC Class VI permit.
+5 SECTION 4. IC 14-39-2-4, AS ADDED BY P.L.163-2022,
+6 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+7 JULY 1, 2025]: Sec. 4. (a) If at least two (2) pore space owners own
+8 pore space located within a proposed carbon dioxide storage area of a
+9 storage facility, the owners may agree to integrate their interests to
+10 develop the pore space as a proposed storage facility for the
+11 underground storage of carbon dioxide.
+12 (b) If all of the owners of the pore space under subsection (a) do not
+13 agree to integrate their interests, the department may issue an order
+14 requiring the owners to integrate their interests and to develop the pore
+15 space as a proposed storage facility for the underground storage of
+16 carbon dioxide to serve the public interest, prevent waste, protect
+17 correlative rights, and facilitate the efficient and effective use of
+18 natural resources subject to the findings under subsection (c).
+19 (c) Before issuing an order under subsection (b), the department
+20 must make the following findings:
+21 (1) That a storage operator: has been issued:
+22 (A) filed a complete UIC Class VI permit or an amended
+23 complete UIC Class VI permit; and
+24 (B) submitted all the necessary information to the United
+25 States Environmental Protection Agency for the agency to
+26 process the storage operator's permit application.
+27 (2) That the storage operator has made a good faith effort to
+28 obtain the consent of all pore space owners located within the
+29 proposed storage facility.
+30 (3) That the storage operator has obtained the consent of the
+31 owners of the pore space underlying at least seventy percent
+32 (70%) of the surface area above the proposed storage facility or
+33 amended proposed storage facility.
+34 (4) That all pore space owners who do not agree to integrate their
+35 interests to develop the pore space as a proposed storage facility
+36 for the underground storage of carbon dioxide are equitably
+37 compensated.
+38 (d) A right to pore space granted by this section does not confer a
+39 right to enter upon, or otherwise use, the surface of the land which is
+40 integrated under this section unless provided in an order requiring the
+41 owners to integrate their interests and to develop the pore space as a
+42 proposed storage facility for the underground storage of carbon
+2025 IN 457—LS 7454/DI 150
+
+5
+1 dioxide.
+2 (e) An involuntary integration order issued by the department
+3 is effective fifteen (15) days after the applicant is issued a UIC
+4 Class VI permit.
+5 SECTION 5. IC 14-39-2-5, AS ADDED BY P.L.163-2022,
+6 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+7 JULY 1, 2025]: Sec. 5. (a) Carbon sequestration projects are authorized
+8 in Indiana for the purposes of:
+9 (1) injecting carbon dioxide into the pore space of an underground
+10 storage facility through at least one (1) carbon dioxide injection
+11 well pursuant to a UIC Class VI permit; and
+12 (2) employing the underground storage of carbon dioxide.
+13 (b) A storage operator may not operate a carbon sequestration
+14 project in Indiana without:
+15 (1) a UIC Class VI permit; and
+16 (2) a valid permit issued by the department.
+17 (c) If a carbon sequestration project is owned by an entity other than
+18 the storage operator, the storage operator shall be responsible for
+19 obtaining a permit for a carbon sequestration project under subsection
+20 (b). A permit for a carbon sequestration project may be transferred or
+21 assigned from one (1) storage operator to another storage operator.
+22 (d) An individual may apply to the department for a permit for a
+23 carbon sequestration project in a form and manner prescribed by the
+24 department.
+25 (e) An application under subsection (d) must include the following:
+26 (1) A filing fee of one thousand dollars ($1,000). equal to the
+27 product of:
+28 (A) the given amount of metric tons of carbon dioxide
+29 proposed to be injected into the storage facility during the
+30 first ten (10) years of the carbon sequestration project;
+31 multiplied by
+32 (B) one cent ($0.01).
+33 (2) The signature of the applicant.
+34 (3) A statement verifying that the information submitted is true,
+35 accurate, and complete to the best of applicant's knowledge.
+36 (4) Information illustrating that the applicant has the financial,
+37 managerial, and technical ability to construct, operate, and
+38 maintain a carbon sequestration project.
+39 (5) Information illustrating that the applicant or the contractors or
+40 subcontractors of the applicant have the requisite expertise in
+41 constructing, operating, and maintaining a carbon sequestration
+42 project.
+2025 IN 457—LS 7454/DI 150
+
+6
+1 (6) Documentation to the department describing the scope of the
+2 proposed carbon sequestration project.
+3 (7) A statement describing how the applicant will construct,
+4 operate, and maintain the proposed carbon sequestration project
+5 in accordance with applicable local, state, and federal law,
+6 including federal and state safety regulations and rules governing
+7 the construction, operation, and maintenance of the carbon
+8 sequestration project, and related facilities and equipment, to
+9 ensure the safety of the carbon sequestration project employees
+10 and the public.
+11 (8) A statement that the interests of a mineral lessee or mineral
+12 owner will not be adversely affected. If a mineral owner or
+13 mineral lessee is adversely affected, the adversely affected
+14 mineral owner or mineral lessee and the applicant may enter into
+15 an agreement under section 4 of this chapter.
+16 (f) After the first ten (10) years of a carbon sequestration
+17 project, if the carbon sequestration project injects more metric
+18 tons of carbon dioxide into the storage facility than was proposed
+19 under the original application under subsection (e), the storage
+20 operator shall pay the filing fee under subsection (e) for the
+21 additional metric tons of carbon dioxide injected into the storage
+22 facility during the first ten (10) years of the carbon sequestration
+23 project.
+24 (g) A fee paid under this section is not refundable by the
+25 department.
+26 SECTION 6. IC 14-39-2-6, AS ADDED BY P.L.163-2022,
+27 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2025]: Sec. 6. (a) The department shall review an application
+29 submitted under section 5(d) of this chapter. If the department
+30 determines that the application submitted under section 5(d) of this
+31 chapter is complete, the department shall notify the applicant.
+32 (b) The department shall return an application to the applicant if the
+33 department determines that the application is incomplete, inaccurate,
+34 or both.
+35 (c) If the department returns an application to an applicant under
+36 subsection (b), the department shall inform the applicant in writing that
+37 the applicant may file a corrected application not more than sixty (60)
+38 days after the receipt of the returned application.
+39 (d) Upon receiving a corrected application under this section, the
+40 department shall review the application.
+41 (e) Upon receiving notification that the corrected an application is
+42 complete, the applicant shall:
+2025 IN 457—LS 7454/DI 150
+
+7
+1 (1) not more than sixty (60) days after receiving the notice under
+2 this subsection:
+3 (A) place a copy of the corrected application in a public library
+4 located in each county in which the carbon sequestration
+5 project is proposed to be located for public inspection;
+6 (B) publish notice under IC 5-3-1 in each county in which the
+7 carbon sequestration project is proposed to be located of the
+8 name and address of each library in which a copy of the
+9 corrected application is placed as required by clause (A); and
+10 (C) provide notice to potentially affected parties pursuant to
+11 312 IAC 29-5-2; under rules adopted by the commission for
+12 carbon sequestration projects; and
+13 (2) provide to the department proof of publication of notice under
+14 this subsection not more than thirty (30) days after the publication
+15 or delivery of the notice.
+16 (f) Not later than ninety (90) days after receiving the proof of
+17 publication of notice under subsection (e), the department shall notify
+18 the applicant in writing that:
+19 (1) the department has approved the application; or
+20 (2) the department has denied the application.
+21 SECTION 7. IC 14-39-2-9, AS ADDED BY P.L.163-2022,
+22 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+23 JULY 1, 2025]: Sec. 9. (a) A storage operator shall pay the department
+24 a fee under subsections (b) and (c) for every metric ton of carbon
+25 dioxide injected for storage.
+26 (b) The storage operator shall provide the department with an
+27 estimate of the amount of carbon dioxide to be injected into a storage
+28 facility for the period of the permit at the time of application for a
+29 carbon sequestration project permit.
+30 (c) (b) Not later than sixty (60) days after the end of a calendar
+31 year, a storage operator shall pay annually to the department a fee of
+32 eight cents ($0.08) per metric ton of carbon dioxide estimated to be
+33 injected into a the storage facility for the previous calendar year.
+34 The department shall deposit the fee into the carbon dioxide
+35 storage facility trust fund established by section 10 of this chapter.
+36 (d) A storage operator shall reconcile the previous calendar year's
+37 payment with the volume of carbon dioxide actually injected into the
+38 storage facility the previous calendar year. The storage operator shall
+39 submit payment for the amount of carbon dioxide injected into a
+40 storage facility less the amount paid the previous calendar year.
+41 (e) The department shall refund a storage operator any overpayment
+42 in the current year from the previous calendar year.
+2025 IN 457—LS 7454/DI 150
+
+8
+1 (c) Not later than sixty (60) days after the end of the calendar
+2 year in which a storage operator begins injecting carbon dioxide
+3 into a storage facility, the storage operator shall pay to the
+4 department a one (1) time fee for the carbon dioxide injected into
+5 the storage facility equal to the product of:
+6 (1) the given amount of metric tons of carbon dioxide
+7 proposed to be injected into the storage facility during the
+8 first ten (10) years of the carbon sequestration project;
+9 multiplied by
+10 (2) five cents ($0.05).
+11 The department shall deposit the fee into the carbon sequestration
+12 project program administrative fund established by section 10.5 of
+13 this chapter.
+14 SECTION 8. IC 14-39-2-10, AS ADDED BY P.L.163-2022,
+15 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+16 JULY 1, 2025]: Sec. 10. (a) The carbon dioxide storage facility trust
+17 fund is established for the purpose of defraying the costs incurred
+18 by the department for the long term monitoring, management, and
+19 safety of carbon sequestration projects.
+20 (b) The fee of eight cents ($0.08) per metric ton of carbon
+21 dioxide collected under section 9 9(b) of this chapter must be
+22 deposited in the carbon dioxide storage facility trust fund established
+23 by subsection (a).
+24 (c) The carbon dioxide storage facility trust fund must be
+25 maintained as a special fund and all money in the fund is appropriated
+26 and may be used only to defray the costs incurred by the department for
+27 the long term monitoring and management of a carbon sequestration
+28 project. The treasurer of state shall invest money in the fund not
+29 currently needed to meet the obligations of the fund in the same
+30 manner as other public funds may be invested.
+31 (d) Money in the fund at the end of a state fiscal year does not
+32 revert to the state general fund.
+33 (e) Money in the fund is continuously appropriated to the
+34 department to carry out the purposes of this article, subject to the
+35 approval of the budget committee.
+36 (f) Money in the fund consists of the following:
+37 (1) Money deposited in or distributed to the fund under this
+38 article.
+39 (2) Appropriations from the general assembly.
+40 (3) Donations, gifts, grants, and money received from any
+41 other source, including transfers from other funds or
+42 accounts.
+2025 IN 457—LS 7454/DI 150
+
+9
+1 SECTION 9. IC 14-39-2-10.5 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 10.5. (a) The carbon
+4 sequestration project program administrative fund is established
+5 for the purpose of defraying the cost of administrative expenses to
+6 the department to manage and operate the carbon sequestration
+7 project program.
+8 (b) The treasurer of state shall invest the money in the fund not
+9 currently needed to meet the obligations of the fund in the same
+10 manner as other public funds may be invested.
+11 (c) Money in the fund at the end of a state fiscal year does not
+12 revert to the state general fund.
+13 (d) Money in the fund is annually appropriated to carry out
+14 purposes of this article, subject to the approval of the budget
+15 committee.
+16 (e) Money in the fund consists of the following:
+17 (1) Money deposited in or distributed to the fund under this
+18 article.
+19 (2) Appropriations from the general assembly.
+20 (3) Donations, gifts, grants, and money received from any
+21 other source, including transfers from other funds or
+22 accounts.
+23 SECTION 10. IC 14-39-2-11, AS ADDED BY P.L.163-2022,
+24 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+25 JULY 1, 2025]: Sec. 11. (a) A mineral owner or mineral lessee shall
+26 provide written notice to a storage operator at least thirty-one (31) days
+27 prior to drilling a well if the mineral owner or mineral lessee wishes to
+28 drill a well not more than:
+29 (1) three hundred thirty (330) feet from the surface location of a
+30 well pursuant to a UIC Class VI permit; or
+31 (2) five hundred (500) feet from the uppermost confining zone of
+32 a carbon sequestration facility within the boundary of the
+33 storage facility pursuant to a UIC Class VI permit.
+34 Drilling permitted by this subsection must be conducted in cooperation
+35 with a storage operator.
+36 (b) A well drilled under subsection (a) must be drilled in
+37 compliance with the requirements of:
+38 (1) the department to preserve the integrity of the storage facility;
+39 (2) a UIC Class VI permit; and
+40 (3) any other applicable regulations.
+41 SECTION 11. IC 14-39-2-11.5 IS ADDED TO THE INDIANA
+42 CODE AS A NEW SECTION TO READ AS FOLLOWS
+2025 IN 457—LS 7454/DI 150
+
+10
+1 [EFFECTIVE JULY 1, 2025]: Sec. 11.5. (a) The department shall
+2 issue a permit for a person to:
+3 (1) drill, deepen, or operate a nonproduction well drilled to
+4 investigate and obtain data on geological, structural, or
+5 hydrogeological stratigraphic intervals for the suitability of
+6 underground formations for carbon sequestration; or
+7 (2) convert a well for oil and gas purposes (as defined by
+8 IC 14-8-2-317) for carbon dioxide investigations.
+9 (b) A person issued a permit under subsection (a) shall:
+10 (1) comply with the conditions of a permit as determined by
+11 the department;
+12 (2) correct adverse environmental impact that results from
+13 noncompliance with a permit; and
+14 (3) provide proper operation and maintenance for facilities,
+15 systems of treatment, and control and related appurtenances
+16 that are installed or used by the person to comply with the
+17 permit conditions.
+18 (c) A permit issued under this section does not convey to the
+19 holder a property right or an exclusive privilege.
+20 (d) An application for a permit under subsection (a) must
+21 include the following:
+22 (1) The name, address, telephone number, and electronic mail
+23 address of the applicant.
+24 (2) The signature of the applicant, or the applicant's designee,
+25 that is the operator named in the permit application.
+26 (3) The plat of land or lease where the well is to be located
+27 with the property boundaries, lease lines, storage area tract
+28 boundary, and acreage within the tract.
+29 (4) The location of the proposed well as certified by a
+30 professional surveyor registered under IC 25-21.5.
+31 (5) The surface elevation of the proposed well and the method
+32 used for determining that elevation.
+33 (6) The depth of the proposed well.
+34 (7) Proof the applicant executed a surface use agreement with
+35 the surface owner and an agreement demonstrating the
+36 applicant is not trespassing on the subsurface estate, if
+37 different from the surface estate.
+38 (8) Any other information required by the department that is
+39 necessary to administer this section.
+40 (e) An applicant shall submit the following with an application
+41 for a permit under this section:
+42 (1) A cash bond for each well of ten dollars ($10) for each foot
+2025 IN 457—LS 7454/DI 150
+
+11
+1 of well depth.
+2 (2) A permit fee of two hundred fifty dollars ($250) payable to
+3 the department.
+4 An amount collected under this subsection must be deposited in the
+5 carbon sequestration project program administrative fund
+6 established by section 10.5 of this chapter.
+7 (f) The department shall incorporate in the permit the terms,
+8 conditions, and covenants the department considers necessary to
+9 protect the public interest.
+10 (g) Except as provided in subsection (h), the department shall
+11 issue a permit under this section not later than fifteen (15) days
+12 after the applicant:
+13 (1) complies with this article and rules adopted under this
+14 article; and
+15 (2) submits a complete permit application to the department;
+16 unless the fifteen (15) day deadline is otherwise waived by the
+17 applicant.
+18 (h) The department may deny a permit under this section if the
+19 applicant, or an officer, a partner, or a director of the applicant:
+20 (1) is in violation of this article or would be in violation if the
+21 permit were issued; or
+22 (2) has demonstrated a pattern of willful violations of this
+23 article;
+24 indicating an intention not to comply with this article.
+25 (i) A permit issued by the department under this section is
+26 effective until:
+27 (1) the well is plugged and abandoned;
+28 (2) the well is converted to another type of well; or
+29 (3) the permit is revoked.
+30 (j) A permit issued by the department under this section expires
+31 one (1) year after the date of issuance if drilling the well has not
+32 commenced.
+33 (k) The department may revoke a permit issued under this
+34 section.
+35 (l) A person holding a permit under this section shall plug and
+36 abandon a well that is no longer in operation under a permit,
+37 unless the well is converted to a carbon dioxide injection well or
+38 monitoring well under a UIC Class Vl permit.
+39 (m) A person may defer plugging and abandoning a well under
+40 this section while an application is pending to convert the well into
+41 a UIC Class VI permit carbon dioxide injection well or monitoring
+42 well under this section, provided that the well is temporarily
+2025 IN 457—LS 7454/DI 150
+
+12
+1 capped and maintained in the manner prescribed by the
+2 department under the permit.
+3 (n) After a well is plugged and abandoned or transferred, the
+4 applicant who paid the cash bond under subsection (e) may apply
+5 for a request a total or partial bond release from the department.
+6 The director of the division of reclamation shall:
+7 (1) release the bond as requested; or
+8 (2) deny the bond release.
+9 (o) A determination under this section is subject to review and
+10 appeal under IC 4-21.5.
+11 (p) The commission may adopt rules under IC 4-22-2 to
+12 implement this section.
+13 SECTION 12. IC 14-39-2-13, AS ADDED BY P.L.163-2022,
+14 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+15 JULY 1, 2025]: Sec. 13. (a) A certificate of project completion shall be
+16 issued upon the application from the storage operator if the department
+17 finds that the storage operator does the following:
+18 (1) The storage operator is in compliance with all applicable laws
+19 governing the storage facility.
+20 (2) The storage operator shows that the storage facility is
+21 reasonably expected to retain the carbon dioxide stored therein.
+22 (3) The storage operator shows that the carbon dioxide in the
+23 storage facility is stable by showing that either:
+24 (A) the stored carbon dioxide is essentially stationary; or
+25 (B) if the stored carbon migrates, migration will be unlikely to
+26 cross the boundaries of the storage facility.
+27 (4) The storage operator shows that all wells, equipment, and
+28 facilities used after the closure period are in good condition and
+29 retain mechanical integrity.
+30 (5) The storage operator shows that injection wells have been
+31 plugged.
+32 (6) The storage operator shows that equipment and facilities, not
+33 including fixed structures and long term monitoring equipment
+34 and wells, have been removed.
+35 (7) The storage operator proves that the reclamation work
+36 required by the department where the project ceases to inject
+37 carbon dioxide is completed.
+38 (8) The following with respect to site closure:
+39 (A) The storage operator has provided a notice of intent for
+40 site closure to the United States Environmental Protection
+41 Agency.
+42 (B) The United States Environmental Protection Agency has
+2025 IN 457—LS 7454/DI 150
+
+13
+1 authorized site closure.
+2 (C) The storage operator has provided to the United States
+3 Environmental Protection Agency:
+4 (i) the site closure report required under 40 CFR 146.93(f)
+5 (as in effect January 1, 2022); or
+6 (ii) a comparable report to the state regulatory body if the
+7 state assumes primacy for UIC Class VI permitting.
+8 (b) The department shall issue a certificate of project completion not
+9 later than one hundred eighty (180) days after receiving an application
+10 from the storage operator. If the department determines that the
+11 application for a certificate of project completion is incomplete,
+12 inaccurate, or both, the department shall return the application to the
+13 storage operator.
+14 (c) If the department returns the application to the storage operator
+15 under subsection (b), the department shall inform the storage operator,
+16 in writing, of the deficiencies of the submitted application and inform
+17 the storage operator of the right to file a corrected application with the
+18 department.
+19 (d) Once a certificate of completion is issued, the following occurs:
+20 (1) Except as provided in subsection (e), the state will assume
+21 ownership of and responsibility for the storage facility.
+22 (2) The state will assume responsibility for all regulatory
+23 requirements associated with the storage facility, and the storage
+24 operator and the owner of the storage facility are released from
+25 responsibility for all regulatory requirements associated with the
+26 storage facility.
+27 (3) The state will assume any potential liability associated with
+28 the storage facility.
+29 (4) The department may, at a reasonable time, enter property
+30 where a carbon dioxide injection well or monitoring well for
+31 the storage facility is located to inspect and maintain the
+32 carbon dioxide injection well or storage facility. Except in the
+33 event of an emergency, the department shall provide notice to
+34 the surface owner of the date the department intends to enter
+35 the property at least five (5) business days before the
+36 department intends to enter the property. The notice must be
+37 issued by:
+38 (A) United States mail;
+39 (B) private courier;
+40 (C) personal delivery; or
+41 (D) any other manner agreed to in writing between the
+42 department and the surface owner.
+2025 IN 457—LS 7454/DI 150
+
+14
+1 (e) The state may only:
+2 (1) assume ownership of and responsibility for; or
+3 (2) accept transfer of;
+4 a storage facility for which interest in or rights to property are
+5 conveyed by lease agreement if the lessor and lessee agree to
+6 transfer the storage facility in the lease agreement to the state. The
+7 state only assumes ownership of and responsibility for the storage
+8 facility and does not assume ownership of or responsibility for any
+9 other provisions of the agreement.
+10 (e) (f) Unless there is documentation to the contrary, the storage
+11 operator has title to the carbon dioxide injected into and stored in a
+12 storage facility, and the storage operator holds title until the department
+13 issues a certificate of completion.
+14 SECTION 13. IC 14-39-2-15 IS ADDED TO THE INDIANA
+15 CODE AS A NEW SECTION TO READ AS FOLLOWS
+16 [EFFECTIVE JULY 1, 2025]: Sec. 15. (a) A violation of a
+17 requirement under this article is subject to a civil penalty under
+18 this section.
+19 (b) Except as provided in subsection (d), a civil penalty for a
+20 violation under this article is as follows:
+21 (1) One thousand dollars ($1,000) for a first violation.
+22 (2) Five thousand dollars ($5,000) for a second violation.
+23 (3) Ten thousand dollars ($10,000) for a third and each
+24 subsequent violation.
+25 (c) If a person issued a civil penalty under subsection (b) for a
+26 violation of a requirement under this article does not remediate the
+27 violation in the time prescribed by the department, the person is
+28 subject to a cessation order issued by the department. The civil
+29 penalty for a cessation order is seven hundred fifty dollars ($750)
+30 each day for not more than thirty (30) days.
+31 (d) A person who does not obtain the proper certificates or
+32 permits from the department under this article:
+33 (1) is subject to a civil penalty of ten thousand dollars
+34 ($10,000); and
+35 (2) shall be issued a cessation order by the department in the
+36 amount of seven hundred fifty dollars ($750) each day for not
+37 more than thirty (30) days.
+38 (e) A civil penalty assessed under this section is subject to review
+39 and appeal under IC 4-21.5.
+40 SECTION 14. IC 14-39-2-16 IS ADDED TO THE INDIANA
+41 CODE AS A NEW SECTION TO READ AS FOLLOWS
+42 [EFFECTIVE JULY 1, 2025]: Sec. 16. (a) Not later than July 1,
+2025 IN 457—LS 7454/DI 150
+
+15
+1 2030, the department shall present the following information in a
+2 report to the budget committee:
+3 (1) The amount of carbon dioxide collected and stored under
+4 this article beginning January 1, 2025.
+5 (2) The costs to the department of administering the carbon
+6 sequestration program beginning January 1, 2023, and ending
+7 June 30, 2030.
+8 (3) The projections for the amount of carbon dioxide the
+9 department anticipates collecting.
+10 (4) The estimated cost to the department to administer the
+11 underground storage of carbon dioxide beginning July 1,
+12 2030, and ending June 30, 2034.
+13 (b) Not later than July 1, 2034, the department shall report to
+14 the budget committee the following information:
+15 (1) The amount of money collected by the department under
+16 this article beginning July 1, 2030, and ending June 30, 2034.
+17 (2) The cost to the department to administer the underground
+18 storage of carbon dioxide beginning July 1, 2030, and ending
+19 June 30, 2034.
+20 (3) Projections for the amount of money the department
+21 anticipates collecting beginning July 1, 2034, and ending June
+22 30, 2040.
+23 (4) The cost to the department to administer the underground
+24 storage of carbon dioxide beginning July 1, 2034, and ending
+25 June 30, 2040.
+26 (5) Recommendations on how to adjust the fees collected
+27 under this article to ensure financial viability of the
+28 underground storage of carbon dioxide.
+2025 IN 457—LS 7454/DI 150
