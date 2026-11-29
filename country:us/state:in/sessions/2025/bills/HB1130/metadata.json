@@ -1,0 +1,135 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1130",
+  "title": "Property tax deduction information.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Local Government Finance (DLGF)",
+    "ARMED FORCES; Generally",
+    "SENIOR CITIZENS",
+    "TAXES; Deductions",
+    "TAXES; Property Taxes"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires the department of local government finance (department), in a manner determined by the department, to include on every real property tax statement educational information regarding the eligibility and procedures for the over 65 property tax deduction and for various property tax deductions available to veterans."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1130"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    },
+    {
+      "description": "Coauthored by Representative Pressel",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Lawson",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ethan Lawson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ethan Lawson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Pressel",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Pressel\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1130/HB1130.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1130.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1130.01.INTR/HB1130.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1130",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1130",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:35Z"
+  }
+}

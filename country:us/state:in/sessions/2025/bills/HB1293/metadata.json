@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1293",
+  "title": "Investor ownership of single family residences.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Revenue (DOR)",
+    "AGENCIES; Housing and Community Development Authority (IHCDA)",
+    "TAXES; Property Taxes"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Establishes the housing down payment assistance fund. Establishes a transfer tax equal to 50% of the fair market value of a single family residence for each single family residence acquired by an applicable taxpayer after the applicable date. Establishes a maximum number of single family residences that may be owned by an applicable taxpayer after the applicable date for purposes of calculating an annual excise tax on any excess single family residences."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1293"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Harris",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Earl Harris",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Earl Harris\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1293/HB1293.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1293.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1293.01.INTR/HB1293.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1293",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1293",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 182",
+  "title": "Adult protective services.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "AGENCIES; Prosecuting Attorneys Council (IPAC)",
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "HEALTH; Behavioral Health; Generally",
+    "HEALTH; Emergency Medical Services (EMS)",
+    "LAW ENFORCEMENT; Generally",
+    "LOCAL ELECTED OFFICIALS; Prosecutors",
+    "LOCAL GOVERNMENT; Generally",
+    "SENIOR CITIZENS",
+    "TECHNOLOGY; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Specifies that the adult protective services reporting applies to reports received through a statewide toll free telephone call or through online reporting. Requires an adult protective services unit (unit) to investigate and determine whether a report is to be referred to law enforcement or another agency for investigation. Removes language specifying entities to be informed of an endangered adult report. Removes language requiring the prosecuting attorneys council of Indiana to concur on standards of practice concerning services provided by the unit. Removes language that required the division of aging to maintain nonidentifying statistical records concerning unsubstantiated reports about endangered adults. Authorizes the division to determine when endangered adult reports may be made available and only requires the alleged victim to give consent of the release. (Current law requires all parties to give consent.) Requires the unit to share appropriate information to coordinate and implement services. Removes language that allowed a prosecuting attorney or head of a governmental entity to give written permission for a unit or staff member to be designated as a representative."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb182"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Family and Children Services",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Family and Children Services",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Family and Children Services\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Crider",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: do pass, adopted",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Johnson T added as second author",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Second reading: ordered engrossed",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Randolph added as coauthor",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "House sponsor: Representative DeVon",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Third reading: passed; Roll Call 53: yeas 49, nays 0",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Referred to the House",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-03-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: do pass, adopted",
+      "date": "2025-03-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Second reading: ordered engrossed",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representatives Jeter, Davis, Garcia Wilburn added as cosponsors",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Third reading: passed; Roll Call 298: yeas 94, nays 0",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Signed by the President Pro Tempore",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Returned to the Senate without amendments",
+      "date": "2025-03-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Signed by the Speaker",
+      "date": "2025-03-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Signed by the President of the Senate",
+      "date": "2025-04-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Signed by the Governor",
+      "date": "2025-04-10",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Public Law 47",
+      "date": "2025-04-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michael Crider",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael Crider\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tyler Johnson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tyler Johnson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lonnie Randolph",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lonnie Randolph\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dale DeVon",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Dale DeVon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Jeter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Jeter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michelle Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michelle Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Victoria Garcia Wilburn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Victoria Garcia Wilburn\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Enrolled Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0182/SB0182.04.ENRH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0182/SB0182.03.COMH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0182/SB0182.02.COMS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0182/SB0182.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0182.04.ENRH.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0182.04.ENRH/SB0182.04.ENRH.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/182",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0182",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

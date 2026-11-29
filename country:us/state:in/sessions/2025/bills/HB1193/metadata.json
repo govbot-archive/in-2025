@@ -1,0 +1,153 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1193",
+  "title": "Township assessors.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COUNTY GOVERNMENT",
+    "COURTS; Attorneys",
+    "ELECTIONS; Generally",
+    "LOCAL ELECTED OFFICIALS; Assessors",
+    "REAL ESTATE APPRAISERS, BROKERS, AND SALESPERSONS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Abolishes the office of township assessor, effective January 1, 2028. Transfers the duties of the township assessor to the county assessor of the county in which the township is located. Provides that if the office of township assessor becomes vacant before January 1, 2028, the office is abolished and the duties of the township assessor are transferred to the county assessor."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1193"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Lauer",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Local Government",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Pressel added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Miller D added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ryan Lauer",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ryan Lauer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Pressel",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Pressel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Doug Miller",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Doug Miller\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1193/HB1193.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1193.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1193.01.INTR/HB1193.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1193",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1193",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

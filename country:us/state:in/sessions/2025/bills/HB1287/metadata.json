@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1287",
+  "title": "Display of political signs on certain properties.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CITIES AND TOWNS; Generally",
+    "COURTS; Generally",
+    "COURTS; Trial Courts",
+    "ELECTIONS; Campaign Activities (Including Advertisements, Contributions, Expenditures, and Reporting)",
+    "PROPERTY; Homeowners Associations (HOAs)"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Amends as follows the statute governing the display of political signs on property subject to restrictive covenants or homeowners association rules: (1) Expands the scope of the statute to include additional communities. (2) Replaces the term \"homeowners association\" with the term \"community association\" and makes similar conforming changes to the statute's terminology. (3) Extends the beginning of the period within which a community association may not prohibit a community member from displaying a political sign on the community member's property from 30 days to 60 days before the date of the election to which the sign relates. (4) Removes the provision that authorizes a community association to adopt and enforce rules restricting the number of political signs that may be displayed on a community member's property. (5) Prohibits a community association from restricting the number of political signs that a community member may display on the community member's property, subject to specified exceptions. (6) Removes an exemption for gated communities from the statute's prohibition against community association rules or covenants that prohibit candidates or elected officials (or their spouses or volunteers) from entering onto community association property to conduct political activity. (7) Provides that a member of a homeowners association who is aggrieved by an alleged violation of the statute by a homeowners association may assert a claim against the homeowners association or its board under the grievance resolution procedures set forth in the statute governing homeowners associations. (8) Provides that: (A) a community member; or (B) a candidate or an elected official; who is aggrieved by an alleged violation of the statute may seek any remedy available to the person under applicable law, including an action for damages or injunctive relief in a court with jurisdiction."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1287"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Cash",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Becky Cash",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Becky Cash\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1287/HB1287.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1287.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1287.01.INTR/HB1287.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1287",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1287",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

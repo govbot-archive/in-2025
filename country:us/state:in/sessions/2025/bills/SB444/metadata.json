@@ -1,0 +1,129 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 444",
+  "title": "Incarcerated women's maternal health fund.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Corrections (DOC)",
+    "CHILDREN AND MINORS; Child Care Programs",
+    "CHILDREN AND MINORS; Generally",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "GENERAL ASSEMBLY; Legislative Council",
+    "HEALTH; Pregnancy"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Establishes the Officer Breann Leath Memorial Prison Nursery (nursery) within a correctional facility determined by the commissioner of the department of correction (DOC). Specifies the criteria for operation, design, and implementation of the nursery and minimum standards that govern the nursery. Requires the DOC to provide an annual report to the legislative council concerning the nursery. Amends the statute requiring the DOC to adopt rules governing minimum standards for county jails to include the provision of menstrual discharge collection devices to inmates. Establishes the incarcerated women's maternal health fund to provide funds to support the nursery. Makes a continuing appropriation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb444"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Ford J.D.",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.D. Ford",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0444/SB0444.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0444.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0444.01.INTR/SB0444.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: SB0444.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0444.01.INTR/SB0444.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/444",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0444",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

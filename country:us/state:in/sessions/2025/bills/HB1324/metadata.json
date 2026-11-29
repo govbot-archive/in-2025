@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1324",
+  "title": "Elections in small cities and towns.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CITIES AND TOWNS; Generally",
+    "ELECTIONS; Conducting Elections (Excluding Recounts)",
+    "ELECTIONS; Local Election Boards"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Repeals provisions concerning municipal elections in small towns located outside Marion County, including provisions that allow for the creation of a town election board. Provides that a municipal election in a certain town or city with a population of less than 3,500 may be held only in an even-numbered year and only at the same time as a primary or general election. Requires the county election board to conduct the elections. Specifies that an officeholder in a municipality whose term was scheduled to expire on November 2, 2027, is entitled to remain in office until a successor is elected on November 7, 2028, qualified, and begins the successor's term on January 1, 2029. Makes conforming amendments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1324"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Elections and Apportionment",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Elections and Apportionment",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Elections and Apportionment\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Criswell",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cory Criswell",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cory Criswell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1324/HB1324.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1324.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1324.01.INTR/HB1324.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1324",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1324",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

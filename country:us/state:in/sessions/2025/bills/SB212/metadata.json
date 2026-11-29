@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 212",
+  "title": "Natural gas and electric utility infrastructure.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Utility Regulatory Commission (IURC)",
+    "CONSTRUCTION",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that an applicant that seeks: (1) the installation or extension of electric or natural gas utility infrastructure; (2) electric or natural gas utility service; or (3) both; in connection with certain development projects is entitled to request and convene, before commencing construction on the project, at least one technical advisory meeting with each utility whose service area includes the project site. Defines a \"technical advisory meeting\" as a meeting that: (1) includes as participants the applicant and one or more utilities: (A) whose service area includes the project site; and (B) from whom utility infrastructure, utility service, or both, will be required for the project; and (2) is held: (A) in preparation for, or in connection with, certain advance planning activities related to the project; and (B) for the purpose of: (i) sharing planning documents and drawings; (ii) determining the utility infrastructure, utility service, or both, required to serve the project; and (iii) discussing the terms of a potential extension agreement between the utility and the applicant. Sets forth the procedures and time frame for requesting and holding a technical advisory meeting. Requires an applicant and a utility to enter into an extension agreement before construction commences on a project, regardless of whether a technical advisory meeting is requested or held. Defines an \"extension agreement\" as an agreement that: (1) is entered into between an applicant and a utility whose service area includes the project site of the applicant's project; and (2) sets forth the obligations and commitments of: (A) the utility and the applicant with respect to the extension of utility infrastructure to the project site; and (B) the utility and the customers to be initially served by the extension upon its installation. Sets forth the required elements of an extension agreement. Provides that before agreeing to extend utility infrastructure to a project site in connection with the project, a natural gas utility must provide the applicant with a written summary that explains the obligations and commitments that apply to: (1) the utility; (2) the applicant; and (3) the customers to be initially served by the extension of the utility infrastructure upon its installation; under the Indiana utility regulatory commission's (IURC) rule on the extension of gas distribution mains. Sets forth the information required to be included in the summary. Provides that an applicant or a utility may submit an informal complaint to the IURC's consumer affairs division in connection with the bill's provisions concerning technical advisory meetings and extension agreements. Provides that if the IURC determines that it requires additional staff to handle the volume of informal complaints submitted, the IURC may impose a fee on a party against whom a decision is rendered. Provides that the fee may not exceed the lesser of: (1) the IURC's actual costs in handling the informal complaint; or (2) $750. Authorizes the IURC to adopt rules to implement the bill's provisions."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb212"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Glick",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Susan Glick",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Susan Glick\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0212/SB0212.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0212.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0212.01.INTR/SB0212.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/212",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0212",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

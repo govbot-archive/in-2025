@@ -1,0 +1,114 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 372",
+  "title": "E-liquids and tobacco.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ALCOHOL AND TOBACCO; Tobacco and Nicotine Products",
+    "CRIMINAL LAW AND PROCEDURE; Illicit Drugs, Substances, and Alcohol Offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Increases the penalty for a person who: (1) makes a delivery sale of an e-liquid to an individual less than 21 years of age; (2) sells or distributes tobacco, an e-liquid, or an electronic cigarette to a person less than 21 years of age; and (3) purchases tobacco, an e-liquid, or an electronic cigarette for a person less than 21 years of age; from a Class C infraction to a Class B infraction. Makes it a Class B infraction for a person to make a delivery sale of a vapor product to an individual less than 21 years of age. Makes it a Class B infraction for a person to: (1) sell or distribute a vapor product to a person less than 21 years of age; and (2) purchase a vapor product for a person less than 21 years of age. Makes it a Class C infraction for a person less than 21 years of age to possess an e-liquid or vapor product."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb372"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Alexander",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott Alexander",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott Alexander\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0372/SB0372.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0372.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0372.01.INTR/SB0372.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/372",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0372",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

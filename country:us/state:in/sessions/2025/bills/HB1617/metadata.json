@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1617",
+  "title": "Parent's bill of rights.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CHILDREN AND MINORS; Generally",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "EDUCATION; Generally",
+    "HEALTH; Generally",
+    "LOCAL GOVERNMENT; Generally",
+    "MARRIAGE AND FAMILY LAW; Generally",
+    "STATE GOVERNMENT; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that a governmental entity may not substantially burden certain parental rights unless the burden is in furtherance of a compelling governmental interest and is the least restrictive means of furthering the governmental interest. Prohibits a governmental entity from: (1) advising, directing, or coercing a child to withhold certain information from the child's parent; or (2) denying a child's parent access to certain information. Allows a parent to bring an action against a person for certain violations and provides for certain relief. Specifies that the parent of a child does not have a right to access certain medical care on behalf of the child if the child does not have an affirmative right of access to the medical care. Provides that a person must obtain parental consent and comply with all other medical consent requirements before providing health care to a child. Requires a licensing authority to conduct an immediate investigation and take appropriate disciplinary action if the licensing authority receives information that a person did not obtain appropriate consent. Requires a court to notify the appropriate regulatory authority and the attorney general if the court finds that a person has knowingly provided health care to a minor without first obtaining the appropriate consent."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1617"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Lindauer",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Family, Children and Human Affairs",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Family, Children and Human Affairs",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Family, Children and Human Affairs\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Shane Lindauer",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Shane Lindauer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1617/HB1617.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1617.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1617.01.INTR/HB1617.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1617",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1617",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

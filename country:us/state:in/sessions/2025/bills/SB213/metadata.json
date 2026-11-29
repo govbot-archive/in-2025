@@ -1,0 +1,140 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 213",
+  "title": "K-12 education funding.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Education (DOE) and Secretary of Education",
+    "EDUCATION; Generally",
+    "EDUCATION; State Board of Education (SBOE)",
+    "GENERAL ASSEMBLY; Budget and Appropriations",
+    "SCHOOLS; Academic Achievements and Outcomes (Including Diplomas)",
+    "SCHOOLS; Financial Assistance (Including Vouchers, Choice Scholarships, and Education Savings Accounts)",
+    "SCHOOLS; Funds and Budgets",
+    "SCHOOLS; Pre-Kindergarten and Kindergarten",
+    "SCHOOLS; Special Education and Special Programs",
+    "SCHOOLS; Teachers"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires each school corporation to establish a minimum salary of $65,000 for each full-time teacher not later than July 1, 2027. Increases the income cap of a family that may participate in the On My Way prekindergarten program from 150% to 185% of the federal poverty level. Provides that a child who is otherwise eligible for participation in the federal CCDF voucher program may continue to participate unless the child's family income exceeds 300% of the federal income poverty level. Increases school funding by 6% in 2026 and 6% in 2027 for the following categories: (1) Foundation amount. (2) Complexity. (3) Academic performance grants. (4) Special education. (5) Career and technical training. Appropriates approximately $50,000,000 in both 2026 and 2027 for non-English speaking program grants. Appropriates (and increases from the previous budget) funding for the following programs each year of the biennium beginning July 1, 2025: (1) $35,000,000 each year for Indiana secured school safety grants. (2) $30,000,000 each year for summer school programs. (3) $200,000,000 each year to the curricular materials fund for purposes of the fund. Establishes the student support services and teacher retention grant program (program) and fund (fund) to be administered by the department of education. Provides that the purpose of the program is to address the ongoing challenges with teacher attraction and retention and shortages in critical student support service areas. Appropriates $50,000,000 to the fund for purposes of the program and for recruitment, hiring, and retention strategies for educators and support staff. Requires the program to be administered in conjunction with the: (1) school intervention and career counseling development program; (2) elementary school counselors, social workers, and school psychologists program; and (3) grants for mental health counselor licenses for school counselors; in a manner that streamlines these under the overall purposes of the program. Provides that a school employer may discuss certain items with the exclusive representative of certificated employees with regard to expenditures for education service centers of a public school corporation and expenditures from the Indiana secured school fund for school safety purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb213"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Appropriations",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Appropriations\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Qaddoura",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Ford J.D. added as third author",
+      "date": "2025-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fady Qaddoura",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fady Qaddoura\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. Ford",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0213/SB0213.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0213.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0213.01.INTR/SB0213.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/213",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0213",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

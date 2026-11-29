@@ -1,0 +1,141 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 429",
+  "title": "Public safety and noncitizen crimes.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Charitable Organizations and Nonprofits",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "COURTS; Trial Courts",
+    "CRIMINAL LAW AND PROCEDURE; Creation of New Offenses",
+    "CRIMINAL LAW AND PROCEDURE; Motor Vehicle Offenses (Excluding Traffic Violations)",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Public Health, Order, and Decency",
+    "CRIMINAL LAW AND PROCEDURE; Prosecuting Attorneys (Non-Elected)",
+    "CRIMINAL LAW AND PROCEDURE; Sentencing",
+    "FEDERAL GOVERNMENT; Citizenship and Immigration",
+    "STATE ELECTED OFFICIALS; Attorney General",
+    "TRANSPORTATION; Licenses, Plates, Registration, and Titles"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Increases the penalty for operating a motor vehicle without having ever received a driver's license to: (1) a Level 6 felony if the crime results in serious bodily injury to another person; and (2) a Level 5 felony if the crime results in catastrophic injury or death to another person. Makes it a Class A misdemeanor to permit an individual who has never received a driver's license to operate a motor vehicle if the person who owns the vehicle knows that the individual has never received a license. Makes it a Class A misdemeanor to apply for a driver's license or permit with the intent to transfer the license or permit to an individual not entitled to the license or permit, and increases the penalty to: (1) a Level 6 felony if the offense involves at least two but less than 10 individuals, or if the person uses a business or nonprofit organization to commit the offense; and (2) a Level 5 felony if the offense involves at least 10 individuals. Requires the prosecuting attorney of each judicial circuit to collect certain information relating to crimes committed by noncitizens and to transmit this information to the attorney general. Requires a court, when sentencing a noncitizen convicted of a crime, to order custody of the noncitizen to be transferred to United States Immigration and Customs Enforcement (ICE) upon completion of the sentence, unless another jurisdiction has a hold on the individual due to criminal charges or a conviction."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb429"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Koch",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Schmitt added as coauthor",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eric Koch",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric Koch\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Daryl Schmitt",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daryl Schmitt\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0429/SB0429.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0429.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0429.01.INTR/SB0429.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/429",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0429",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

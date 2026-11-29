@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1571",
+  "title": "Pharmacists.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Health (IDOH)",
+    "CIVIL LAW AND PROCEDURE; Immunity and Exemption from Liability",
+    "HEALTH CARE FACILITIES; Pharmacies",
+    "HEALTH CARE PROFESSIONALS; Pharmacists",
+    "HEALTH; Abortion",
+    "HEALTH; Billing and Costs",
+    "HEALTH; Prescription Drugs and Medications"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Removes the authority of the state health commissioner's designated public health authority to issue a standing order, prescription, or protocol (standing order) to allow certain health practitioners to administer or dispense an immunization or a pharmacist a smoking cessation product. Requires the state health commissioner to issue a standing order that allows a pharmacist to treat or screen, test, administer, or dispense for certain health conditions. Requires the Indiana board of pharmacy to establish standards and requirements for courses of education concerning Indiana and federal statutes and rules governing the practice of pharmacy. Requires an individual to pass the North American Pharmacist Licensure Examination to be eligible for licensure as a pharmacist. Allows a pharmacist to administer or dispense an immunization that is recommended by the federal Centers for Disease Control and Prevention Advisory Committee on Immunization Practices under a drug order, under a prescription, or according to a protocol approved by a physician. Removes provisions restricting a pharmacist from administering an immunization to an individual who is less than 11 years of age. Provides civil and criminal immunity for a pharmacist related to filling a prescription for a drug, medicine, or other prescribed substance. Allows a pharmacist to take certain actions relating to medication assisted treatment. Sets forth requirements for pharmacy benefit managers. Establishes requirements for a health carrier regarding the reimbursement of services and procedures that are performed by a pharmacist."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1571"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Goss-Reaves",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Public Health",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Health",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Public Health\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lori Goss-Reaves",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lori Goss-Reaves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1571/HB1571.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1571.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1571.01.INTR/HB1571.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1571",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1571",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

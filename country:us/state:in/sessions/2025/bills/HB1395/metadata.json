@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1395",
+  "title": "Drug testing requirement for TANF eligibility.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "AGENCIES; Housing and Community Development Authority (IHCDA)",
+    "CRIMINAL LAW AND PROCEDURE; Illicit Drugs, Substances, and Alcohol Offenses",
+    "HEALTH; Behavioral Health; Mental Illness and Treatment"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that as a condition of receiving temporary assistance for needy families (TANF), an individual who is at least 18 years of age must submit to and pass: (1) a drug test at the time the individual applies to receive TANF; and (2) routine, randomly scheduled drug tests while the individual is receiving TANF (required drug tests). Provides that the testing requirement does not apply to an individual who receives TANF benefits on behalf of a child and does not receive TANF benefits on the individual's own behalf. Requires county offices of the office of the secretary of family and social services (FSSA) to inform TANF applicants of the drug testing requirement. Provides that an individual who fails a required drug test is ineligible to receive TANF benefits until the individual: (1) provides to FSSA evidence that the individual is participating in, or on a waiting list to participate in, a drug abuse treatment program; and (2) passes two consecutive drug tests. Provides for appointment of a representative payee to receive TANF on behalf of a child if the individual who would otherwise receive TANF on behalf of the child is ineligible for TANF as a result of failing a required drug test. Provides that if an individual fails a required drug test, FSSA shall withhold the amount of the cost of: (1) the drug test; and (2) any subsequent required drug test; from future TANF benefits the individual receives. Requires a county office of FSSA to provide a list of drug abuse treatment programs to an individual who fails a required drug test. Specifies requirements for a facility that administers a required drug test. Requires FSSA to provide to: (1) the Indiana housing and community development authority; and (2) any division of FSSA that implements the Supplemental Nutrition Assistance Program; the name of an individual who fails a required drug test. Provides that FSSA's records concerning the results of an individual's required drug test may not be admitted against the individual in a criminal proceeding. Provides for administrative remedies and an appeals process with regard to the drug testing requirement. Requires FSSA to collect data to assess and prevent discrimination based on race, ethnicity, or sex with regard to the administration of the drug testing requirement. Consolidates overlapping definitions of \"TANF\" and \"TANF program\"."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1395"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representative Prescott",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Davis",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Family, Children and Human Affairs",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Family, Children and Human Affairs",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Family, Children and Human Affairs\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Jordan added as coauthor",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michelle Davis",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michelle Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. Prescott",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. Prescott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jack Jordan",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jack Jordan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1395/HB1395.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1395.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1395.01.INTR/HB1395.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1395",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1395",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

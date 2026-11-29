@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 302",
+  "title": "Absentee ballots.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ELECTIONS; Absentee Voters",
+    "ELECTIONS; Conducting Elections (Excluding Recounts)",
+    "LOCAL ELECTED OFFICIALS; County Clerk"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that absentee ballots may be processed, counted, and tabulated before 6 p.m. on election day, but vote totals for a precinct, a county, or an election district may not be released before 6 p.m. on election day. Describes the process of processing, counting, and tabulating early voting absentee ballots. Requires a county election board to use the procedures relating to voting and processing of ballots by voters who vote in person at a precinct or vote center on election day, to the extent that such procedures are applicable in the context of early voting. Provides that an absentee ballot card voted during early voting may be scanned using an optical scan ballot scanner beginning 28 calendar days before election day. (Under current law, scanning may begin not earlier than seven days before election day.) Requires that a feature of a voting system that enables the retraction of a ballot must be approved before being used in an election. Provides that a voting system retraction process must be designed to minimize the possibility that the retracted votes on a voter's ballot can be linked to the identity of the voter. Relocates statutes applicable to early voting absentee ballots and mail absentee ballots. Repeals superseded statutes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb302"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Walker G",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Elections",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Elections",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Elections\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Greg Walker",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Walker\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0302/SB0302.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0302.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0302.01.INTR/SB0302.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/302",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0302",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

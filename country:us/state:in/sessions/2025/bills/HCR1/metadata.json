@@ -1,0 +1,77 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HCR 1",
+  "title": "To allow the House of Representatives and the Senate of the 124th Indiana General Assembly to adjourn and recess separately throughout the First Regular Session.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "concurrent resolution"
+  ],
+  "subject": [
+    "RESOLUTIONS; General Assembly; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "A CONCURRENT RESOLUTION to allow the House of Representatives and the Senate of the 124th Indiana General Assembly to adjourn and recess separately throughout the First Regular Session for periods in excess of three (3) consecutive days as the need, in the judgment of the Speaker of the House of Representatives and the President Pro Tempore of the Senate, respectively, may arise."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hcr1"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Todd Huston",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Todd Huston\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Philip GiaQuinta",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Philip GiaQuinta\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Resolution (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HC0001/HC0001.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/resolutions/house/concurrent/1",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hc0001",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {}
+}

@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 117",
+  "title": "Compassionate release.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Corrections (DOC)",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "CORRECTIONS; Juvenile Inmates and Facilities",
+    "COURTS; Judges",
+    "CRIMINAL LAW AND PROCEDURE; Criminal History and Expungements",
+    "CRIMINAL LAW AND PROCEDURE; Sentencing",
+    "HEALTH; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Allows certain convicted persons who have a chronic medical condition or are terminally ill or gravely disabled to file a petition for sentence modification, without the consent of the prosecuting attorney. Defines \"chronic medical condition\" and \"terminally ill or gravely disabled\" for purposes of filing a petition for sentence modification. Specifies that a court may not, without the consent of the prosecuting attorney, reduce or suspend a convicted person's sentence: (1) that was not authorized by a plea agreement; or (2) that is below the sentence that the court was authorized to impose at the time of sentencing. Provides certain criteria that the court must consider when ruling on a petition for sentence modification. Allows the court to grant or deny a petitioner's request for sentence modification, summarily dismiss the petition, or hold a hearing."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb117"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Pol",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rodney Pol",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodney Pol\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0117/SB0117.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0117.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0117.01.INTR/SB0117.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/117",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0117",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

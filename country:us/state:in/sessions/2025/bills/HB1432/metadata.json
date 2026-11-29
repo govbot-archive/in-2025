@@ -1,0 +1,208 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1432",
+  "title": "Various gaming matters.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Child Services (DCS)",
+    "AGENCIES; Department of Revenue (DOR)",
+    "AGENCIES; Gaming Commission (IGC)",
+    "AGENCIES; Indiana State Police (ISP)",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "COURTS; Trial Courts",
+    "CRIMINAL LAW AND PROCEDURE; Creation of New Offenses",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "GAMBLING, GAMING, AND WAGERING; Casinos and Riverboats",
+    "GAMBLING, GAMING, AND WAGERING; Horse Racing",
+    "GAMBLING, GAMING, AND WAGERING; Lottery",
+    "HEALTH; Behavioral Health; Generally",
+    "TECHNOLOGY; Computers, Cell Phones, and Devices"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Authorizes the lottery commission to operate the sale of draw games and eInstant games over the Internet. Requires the lottery commission to adopt rules concerning the bulk purchase of lottery products. Provides that certain lottery records are confidential. Provides that the lottery commission may authorize and regulate courier services, including for the delivery of draw games and eInstant games over the Internet. Sets forth certain conditions for the transfer of surplus revenue to the pension stabilization fund, supplemental allowance reserve accounts, and the pension relief fund. Requires the surplus revenue after the required transfers have been made to be set aside by the board of trustees of the Indiana public retirement system to be distributed to the county treasurer of each county that does not have a riverboat in the same proportions that excess wagering taxes set aside for revenue sharing for riverboats are distributed. Requires a political subdivision that is served by a volunteer fire department to contribute at least $300 annually to the public employees' defined contribution plans of eligible members of the volunteer fire department. Lists other permissible uses for shared revenue derived from surplus lottery taxes. Creates the digital lottery retail incentive program fund (digital lottery fund). Requires the lottery commission to deposit 2% of the net digital lottery sales each calendar quarter into the digital lottery fund. Requires the commission to develop a payment program that directly compensates retailers that participate in the promotion and success of digital lottery games. Establishes the Indiana responsible gaming and problem gambling services program (program). Requires the Indiana gaming commission (commission) to develop and administer the program. Establishes the Indiana responsible gaming and problem gambling services program fund (fund). Provides for uses of money in the fund. Requires a licensed owner,  an operating agent, and a permit holder to pay fees to be deposited in the fund and used for purposes of the program. Provides that an individual applying for an occupational license to perform duties that do not relate to gaming on the premises of a riverboat or racetrack is not disqualified due to a conviction for a felony if the position or occupation will not have access to the gaming floor and gaming systems. Provides that the commission: (1) has the sole authority to license entities to conduct activities authorized under certain gaming provisions; and (2) may not limit the number of qualified entities licensed under those provisions. Allows the commission and the alcohol and tobacco commission to deny a license or endorsement in specified instances.  Prohibits a certificate holder or vendor from accepting wagers on the outcome of an election. Increases, from 9.5% to 20%, the sports wagering tax rate for each wager placed using a mobile device. Specifies that the sports wagering tax rate remains 9.5% for each wager placed within a licensed facility. Modifies a sports wagering provision concerning child support to apply to a vendor. Authorizes the following persons to conduct interactive gaming: (1) A licensed owner of a riverboat. (2) An operating agent operating a riverboat in a historic hotel district. (3) A permit holder conducting gambling games at the permit holder's racetrack. (4) An Indian tribe that meets certain requirements. Provides for the licensure of persons providing services and equipment for managing and conducting interactive gaming. Specifies requirements for the conduct of interactive gaming. Imposes an adjusted gross receipts tax ranging from 22% to 30% on interactive gaming. Provides for distributions to support the horse racing industry and revenue sharing to cities and counties in which casinos are operated. Requires the alcohol and tobacco commission to provide a training module for alcoholic beverage servers who work at establishments that offer type II gaming. Enhances the voluntary exclusion programs. Voids a provision in a horse racing commission's order. Prohibits a sports wagering certificate holder or vendor from allowing, conducting or participating in any false or misleading advertising concerning its sports wagering operations. Provides that it is a Class A misdemeanor if a person operates a lottery courier service without the written permission of the commission. Repeals the program gaming fees chapter. Requires the commission to make rules concerning state universities and sports gaming data. Includes gambling services under the responsible gaming and problem gambling services program in a provision concerning mental health and addiction treatment services provided to individuals who have entered the criminal justice system as a felon or with a prior felony conviction. Makes an appropriation. Makes conforming and technical changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1432"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Public Policy",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Public Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Manning",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representatives Criswell and Moed added as coauthors",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Bartels added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: amend do pass, adopted",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Recommitted to Committee on Ways and Means pursuant to House Rule 126.3",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ethan Manning",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ethan Manning\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cory Criswell",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cory Criswell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Justin Moed",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Justin Moed\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Bartels",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Bartels\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1432/HB1432.02.COMH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1432/HB1432.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1432.02.COMH.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1432.02.COMH/HB1432.02.COMH.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1432",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1432",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

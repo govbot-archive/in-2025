@@ -1,0 +1,116 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1075",
+  "title": "Property taxes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "SENIOR CITIZENS",
+    "TAXES; Assessments, Notices, and Penalties",
+    "TAXES; Property Taxes",
+    "VETERANS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that, for assessments beginning in 2026, the assessed value of homestead property shall not be subject to annual adjustments (trending), but instead shall be determined based on the assessed value of the homestead on the January 1, 2025, assessment date, the assessed value of the homestead on the first assessment date that it becomes homestead property, if it was not a homestead on the January 1, 2025, assessment date, or the sales price or fair market value of the homestead, if there is a change of ownership after January 1, 2025. Increases the amount of the assessed value deduction for disabled veterans. Phases in the increase over five years from $24,960 under current law to $50,000 for assessments beginning in 2030. Provides for a five year phase in of a 100% property tax credit for the property tax liability imposed on the homestead of an individual who is or will be at least 65 years of age on or before December 31 of the calendar year immediately preceding the current calendar year in which the individual's property taxes are first due and payable. Specifies, beginning with property taxes first due and payable in 2026, the annual amounts of the phased in property tax credit for such an individual's homestead. Makes conforming changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1075"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Haggard",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Craig Haggard",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig Haggard\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1075/HB1075.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1075.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1075.01.INTR/HB1075.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1075",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1075",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

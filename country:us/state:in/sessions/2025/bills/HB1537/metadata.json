@@ -1,0 +1,116 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1537",
+  "title": "Net metering for electricity generation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Utility Regulatory Commission (IURC)",
+    "TAXES; Sales and Use Taxes",
+    "TRANSPORTATION; Railroads, Trains, and Stations",
+    "UTILITIES; Electric"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Amends the statute concerning distributed electricity generation as follows: (1) Repeals provisions requiring an electricity supplier's net metering tariff to remain available to customers until the earlier of: (A) January 1 of the first calendar year after the calendar year in which the aggregate amount of net metering facility nameplate capacity under the net metering tariff equals at least 1.5% of the electricity supplier's most recent summer peak load; or (B) July 1, 2022. (2) Repeals provisions requiring an electricity supplier to: (A) petition the Indiana utility regulatory commission (IURC) for a rate for the procurement of excess distributed generation produced by customers owning a distributed generation facility; and (B) credit, at the approved rate, customers for excess distributed generation supplied to the electricity supplier. (3) Provides that an electricity supplier's net metering tariff must be offered and remain available to customers at least until January 1 of the first calendar year after the calendar year in which the aggregate amount of net metering facility nameplate capacity under the net metering tariff equals at least 5% (versus 1.5% under current law) of the electricity supplier's most recent summer peak load. (4) Requires an electricity supplier to petition, before July 1, 2025, the IURC for approval of a new or amended net metering tariff that is subject to the following: (A) If the electricity supplier establishes a limit on the aggregate amount of net metering facility nameplate capacity made available for participation by customers under the net metering tariff, that minimum aggregate amount must be at least 5% of the most recent summer peak load of the electricity supplier. (B) Any limit on the aggregate amount of net metering facility nameplate capacity made available for participation by customers is subject to the reservation of: (i) at least 30% (versus 40% under current law) for participation by residential customers; and (ii) not more than 5% (versus 15% under current law) for participation by customers that install a net metering facility that uses organic waste biomass. (5) Provides that before July 1, 2025, the IURC shall make similar amendments to its net metering rules. (6) Provides that a customer that installs a net metering facility on the customer's premises before the net metering tariff of the customer's electricity supplier terminates under the bill's provisions shall continue to be served under the net metering tariff until the customer removes from the customer's premises or replaces the net metering facility. (Current law requires the customer to continue to be served under the net metering tariff until: (A) the customer removes or replaces the net metering facility; or (B) either July 1, 2032, or July 1, 2047, depending on the date of installation; whichever is earlier.) Specifies that any repairs, updates, or upgrades to portions of a net metering facility that do not increase the nameplate capacity of the net metering facility are not considered a replacement of the net metering facility for purposes of these provisions. (7) Makes conforming changes in other provisions of the statute. Adds a noncode provision that: (1) requires an electricity supplier to file, not later than July 1, 2025, a petition with the IURC for approval of a new or amended net metering tariff, as required under the bill; and (2) provides that upon the IURC's approval of the electricity supplier's new or amended net metering tariff: (A) the electricity supplier's excess distributed generation rate and tariff are no longer in effect; and (B) the electricity supplier's new or amended net metering tariff, as approved by the IURC, is in effect and available to the electricity supplier's customers."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1537"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Smith V",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities, Energy and Telecommunications",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities, Energy and Telecommunications",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities, Energy and Telecommunications\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Vernon Smith",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Vernon Smith\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1537/HB1537.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1537.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1537.01.INTR/HB1537.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1537",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1537",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

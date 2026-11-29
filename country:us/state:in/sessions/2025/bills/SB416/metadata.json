@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 416",
+  "title": "Public defender participation in PARF.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Commission on Court Appointed Attorneys",
+    "AGENCIES; Indiana Public Defender Council (IPDC)",
+    "AGENCIES; Prosecuting Attorneys Council (IPAC)",
+    "AGENCIES; Public Retirement System (INPRS)",
+    "AGENCIES; State Public Defender",
+    "PENSIONS AND RETIREMENT BENEFITS; Public Retirement System (INPRS)",
+    "PENSIONS AND RETIREMENT BENEFITS; Public Retirement System (INPRS)",
+    "PUBLIC DEFENDER; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Adds a person who serves in one of the following positions on or after January 1, 2016, to the prosecuting attorneys retirement fund (PARF): (1) The state public defender or chief deputy state public defender employed by the state public defender. (2) The executive director of the public defender council of Indiana or the second highest paid staff person or a full-time staff attorney employed by the public defender council of Indiana. (3) The highest paid or the second highest paid staff person employed by the Indiana commission on court appointed attorneys. (4) A chief public defender or chief deputy public defender. Allows staff attorneys of the prosecuting attorneys council of Indiana employed on or after January 1, 2012, to participate in PARF. Changes the name of the prosecuting attorneys retirement fund to the prosecuting attorneys and public defenders retirement fund. Provides that after a participant has contributed to PARF for 22 years, the state or county shall pay the contributions to the fund for the participant. Provides that the computation of benefits is based in part on the highest salary that was paid to the participant before separation from service. Provides that 1% shall be added to the percentage used to calculate benefits for each year of service after 22 years. Provides that a reduced annual retirement benefit equals the benefit that would be payable if the participant were 65 years of age reduced by 0.10% for each month before the participant's sixty-fifth birthday. Provides for a cost of living adjustment for participants of PARF based on increases to judge salaries. Allows a participant to receive service credit in PARF for more than one year and less than 10 years of service received by the participant in the public employees' retirement fund under certain conditions. Provides for the calculation of an offset of PARF benefits payable to a participant from a participant's public employees' retirement fund benefits based on the concurrent service and wages the participant earned in both the public employees' retirement fund and PARF. Makes corresponding changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb416"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Rogers",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Linda Rogers",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Linda Rogers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0416/SB0416.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0416.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0416.01.INTR/SB0416.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: SB0416.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0416.01.INTR/SB0416.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/416",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0416",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

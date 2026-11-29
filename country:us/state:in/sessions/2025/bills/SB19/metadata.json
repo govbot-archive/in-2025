@@ -1,0 +1,134 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 19",
+  "title": "Driver instructions of law enforcement procedures.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Bureau of Motor Vehicles (BMV)",
+    "AGENCIES; Indiana State Police (ISP)",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "LAW ENFORCEMENT; Generally",
+    "TRANSPORTATION; Licenses, Plates, Registration, and Titles",
+    "TRANSPORTATION; Traffic Rules, Regulations, Penalties, and Violations"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires the driver education advisory board to consult with the commissioner of the bureau of motor vehicles (commissioner) and the state police department, and advise the commissioner in the administration of the policies of the commission and the bureau of motor vehicles (bureau) regarding driver education in: (1) the procedures of a law enforcement officer during a traffic stop; and (2) the actions a person should take during a traffic stop, including appropriate interaction with a law enforcement officer. Requires the bureau to include in any driver education manual published by the bureau the following: (1) A description of the procedures of a law enforcement officer during a traffic stop. (2) An explanation of the actions a person should take during a traffic stop, including appropriate interaction with a law enforcement officer. Provides that driver education curriculum must include instruction about actions to take during a traffic stop and the appropriate interaction with a law enforcement officer during a traffic stop."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb19"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Senators Randolph Lonnie M, Taylor G, Pol",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lonnie Randolph",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lonnie Randolph\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Greg Taylor",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Taylor\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rodney Pol",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodney Pol\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0019/SB0019.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0019.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0019.01.INTR/SB0019.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/19",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0019",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

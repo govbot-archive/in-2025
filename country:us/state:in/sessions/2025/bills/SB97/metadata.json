@@ -1,0 +1,138 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 97",
+  "title": "Utility disconnections and customer data reports.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Utility Regulatory Commission (IURC)",
+    "PROTECTED CLASSES",
+    "SOCIAL SERVICES; Housing",
+    "STATE ELECTED OFFICIALS; Lieutenant Governor",
+    "TECHNOLOGY; Cyber Security, Data Privacy, and Identity Theft",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Water"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Beginning January 1, 2026, provides that from June 21 through September 23 (in addition to the period from December 1 through March 15, under current law) of any year, an electric or gas utility may not terminate residential electric or gas service for an individual who is eligible for and has applied for assistance from a home energy assistance program administered by the lieutenant governor. Amends the same section of the Indiana Code as follows: (1) Prohibits an electric, gas, or water utility from terminating service for any residential customer on any of the following days: (A) A Friday, Saturday, or Sunday. (B) A legal holiday. (C) Any day, or after noon on the day preceding any day, during which customer service representatives of the utility are not available to respond to customer inquiries during regular business hours. (2) Strikes a provision that authorizes the Indiana utility regulatory commission (IURC) to establish a reasonable rate of interest that a utility may charge on the unpaid balance of a delinquent customer bill. (3) Prohibits an electric, gas, or water utility from charging or collecting a deposit or reconnection fee as a condition of, or in connection with, restoring service to a residential customer after a termination of service for nonpayment. Requires the IURC to amend, not later than December 31, 2025, its administrative rules as necessary to conform the rules to these provisions. Requires a utility to: (1) amend its residential tariffs as necessary to conform the tariffs to these provisions; and (2) file with the IURC a petition for approval of each amended tariff; not later than June 15, 2025. Requires a utility that: (1) is under the jurisdiction of the IURC for the approval of rates and charges; and (2) provides residential electric, natural gas, water, or wastewater utility service at retail to customers and low income customers in Indiana; to report to the IURC on a quarterly basis certain data concerning customer accounts and low income customer accounts. Provides that the first reports submitted to the IURC must include the required information with respect to the third calendar quarter of 2025. Provides that: (1) a utility shall report all required information in the aggregate and in a manner that does not identify individual customers and low income customers; and (2) the IURC may not require utilities to disclose confidential and proprietary business information without adequate protection of the information. Requires the IURC to adopt rules to implement these provisions. Provides that, beginning in 2026, the IURC shall annually compile and summarize the information received from utilities for the previous calendar year and include the summary in the IURC's annual report."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb97"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Jackson L",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Randolph added as coauthor",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "La Keisha Jackson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"La Keisha Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lonnie Randolph",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lonnie Randolph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0097/SB0097.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0097.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0097.01.INTR/SB0097.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/97",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0097",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

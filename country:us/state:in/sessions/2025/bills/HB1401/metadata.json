@@ -1,0 +1,116 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1401",
+  "title": "Homeowners association governance.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COURTS; Attorneys",
+    "COURTS; Generally",
+    "PROPERTY; Homeowners Associations (HOAs)",
+    "PUBLIC HEARINGS AND MEETINGS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Amends as follows the statute governing homeowners associations: (1) Provides that for each meeting of the homeowners association (HOA) board, the board must provide at least four days advance written notice of the meeting to members of the HOA and requires the notice must include: (A) a meeting agenda; and (B) in the case of the notice for annual meeting, a statement of the right of HOA members to demand a special meeting of the members, including a statement of the statutorily required number of members needed to demand a special meeting. (2) Provides that a member of an HOA is considered to be in attendance at a meeting of the HOA if the member attends by remote or virtual means in accordance with the procedures for remote meetings set forth in the statute governing nonprofit corporations. (3) Provides that an HOA's governing documents may not require the attendance of more than 25% of the members at a meeting to constitute a quorum. (4) Authorizes an HOA to assess a fine for a member's violation of a covenant if the HOA first: (A) adopts a schedule of fines for specified violations; and (B) in the case of a violation by a member, provides to the member a notice setting forth the violation, the amount of the fine, and the date on which the fine will be assessed. (5) Amends provisions governing the resolution of disputes between HOAs and members to specify that if a claimant under those provisions is an HOA and the claim involves a member's violation of the covenants of the HOA, the board may: (A) assess a fine under the bill's provisions authorizing the assessment of fines or enforce a fine previously assessed under that authority; and (B) seek to recover from the other party any court costs or attorney's fees incurred in connection with the claim."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1401"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Olthoff",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Julie Olthoff",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Julie Olthoff\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1401/HB1401.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1401.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1401.01.INTR/HB1401.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1401",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1401",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

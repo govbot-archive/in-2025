@@ -1,0 +1,162 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1528",
+  "title": "Discrimination in providing financial services.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CITIES AND TOWNS; Generally",
+    "CIVIL LAW AND PROCEDURE; Generally",
+    "COURTS; Attorneys",
+    "COURTS; Probate Court and Proceedings",
+    "COURTS; Small Claims Courts",
+    "STATE ELECTED OFFICIALS; Attorney General"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Prohibits a financial services provider from discriminating in providing financial services to a consumer by using a social credit score as a basis for directly or indirectly: (1) declining to provide to the consumer full and equal access to one or more financial services; or (2) providing the consumer with one or more financial services on less favorable terms and conditions than would otherwise apply to the consumer if a social credit score were not used. Defines \"social credit score\" for purposes of these provisions. Specifies that the term does not include an analysis that involves a financial services provider's evaluation of any quantifiable risks of a consumer's participation in certain business activities or business associations, if the analysis is based on impartial, financial risk based standards that are: (1) established in advance; and (2) publicly disclosed to customers and potential customers; by the financial services provider. Provides that if a financial services provider refuses to provide, terminates, or restricts one or more financial services with respect to a consumer, the consumer may request from the financial services provider a statement of the specific reasons constituting the basis for the refusal, termination, or restriction. Provides that a financial services provider that receives such a request shall transmit to the consumer a written statement setting forth the specific reasons constituting the basis for the refusal, termination, or restriction. Sets forth requirements regarding the: (1) content of; and (2) means and time frame for submitting; a request or statement under these provisions. Provides that a violation of these provisions constitutes a deceptive act that is actionable under the deceptive consumer sales act only by the attorney general. Provides that a consumer aggrieved by a violation of these provisions may bring a civil action (including a class action) for damages, injunctive relief, or both."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1528"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Ireland",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Financial Institutions",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Financial Institutions",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Financial Institutions\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representatives Lauer and Lucas added as coauthors",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Judy added as coauthor",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Andrew Ireland",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Andrew Ireland\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ryan Lauer",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ryan Lauer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Lucas",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Lucas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Judy",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Judy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1528/HB1528.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1528.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1528.01.INTR/HB1528.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1528",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1528",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

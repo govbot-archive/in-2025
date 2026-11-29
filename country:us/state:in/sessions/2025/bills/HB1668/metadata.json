@@ -1,0 +1,118 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1668",
+  "title": "Assessment of wind, solar, and battery devices.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Local Government Finance (DLGF)",
+    "AGENCIES; Utility Regulatory Commission (IURC)",
+    "ENERGY; Alternative (Including Renewable)",
+    "ENERGY; Generally",
+    "TASK FORCES AND COMMITTEES; Generally",
+    "TAXES; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires a new public utility company owner of a wind power device to report, in years after the first year of ownership, the valuation of the wind power device at the same valuation amount entered in the public utility company's first annual report after the change in ownership, less adjustments for depreciation according to a schedule prescribed by the department of local government finance (department). Requires a new public utility company owner of a solar power device or a utility scale battery energy storage system to report the valuation of the solar power device or utility scale battery energy storage system at the same valuation amount that the previous owner last valued the solar power device or utility scale battery energy storage system prior to the change in ownership, less adjustments for depreciation according to a schedule prescribed by the department. Requires the department to create depreciation schedules. Requires the department to prepare and present reports to the interim study committee on energy, utilities, and telecommunications on: (1) the valuation of the devices and systems; and (2) the department's progress in implementing the bill's provisions."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1668"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Culp",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities, Energy and Telecommunications",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities, Energy and Telecommunications",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities, Energy and Telecommunications\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kendell Culp",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kendell Culp\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1668/HB1668.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1668.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1668.01.INTR/HB1668.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1668",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1668",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

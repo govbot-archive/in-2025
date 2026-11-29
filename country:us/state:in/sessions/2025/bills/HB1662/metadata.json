@@ -1,0 +1,200 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1662",
+  "title": "State and local policies on homelessness.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ADDICTION SERVICES; Illicit Drugs, Prescription Drugs, Substances, and Alcohol",
+    "AGENCIES; Department of Corrections (DOC)",
+    "AGENCIES; Department of Education (DOE) and Secretary of Education",
+    "AGENCIES; Housing and Community Development Authority (IHCDA)",
+    "AGENCIES; Indiana State Police (ISP)",
+    "AGENCIES; Prosecuting Attorneys Council (IPAC)",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "COURTS; Generally",
+    "COURTS; Municipal Courts",
+    "CRIMINAL LAW AND PROCEDURE; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Property",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH CARE FACILITIES; Mental Health Facilities",
+    "NATURAL RESOURCES; State Parks",
+    "PROPERTY; Homelessness",
+    "SOCIAL SERVICES; Housing",
+    "STATE ELECTED OFFICIALS; Attorney General",
+    "STATE GOVERNMENT; Buildings, Facilities, and Properties"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Specifies that a person who owns or operates a private camping facility funded under the bill's provisions is immune from civil liability. Prohibits an individual from camping, sleeping, or using for long term shelter land owned by the state or a political subdivision, unless the land has been authorized for that use under law. Provides, if certain elements are met, that a person who knowingly or intentionally uses land owned by the state or a political subdivision for unauthorized camping, sleeping, or long term shelter commits a Class C misdemeanor. Establishes an affirmative defense to such a prosecution. Prohibits a political subdivision from adopting or enforcing any policy that prohibits or discourages the enforcement of any order or ordinance prohibiting public camping, sleeping, or other obstruction of a sidewalk. Authorizes a resident of the political subdivision, an owner of a business located in the political subdivision, or the attorney general to bring a civil action to enjoin a political subdivision that adopts or enforces such a policy. Makes conforming changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1662"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Davis",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Government and Regulatory Reform",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Government and Regulatory Reform",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Government and Regulatory Reform\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: amend do pass, adopted",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Amendment #1 (Bartlett) motion withdrawn",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-withdrawal",
+        "withdrawal"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Second reading: ordered engrossed",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michelle Davis",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michelle Davis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1662/HB1662.02.COMH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1662/HB1662.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Floor Amendment: HB1662.02.COMH.AMH001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1662/versions/hb1662.02.comh/amendments/HB1662.02.COMH.AMH001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1662.02.COMH.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1662.02.COMH/HB1662.02.COMH.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1662.02.COMH.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1662.02.COMH/HB1662.02.COMH.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1662",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1662",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

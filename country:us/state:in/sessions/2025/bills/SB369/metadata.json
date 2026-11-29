@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 369",
+  "title": "Security cameras at child care centers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CHILDREN AND MINORS; Child Care Programs",
+    "CHILDREN AND MINORS; Crimes Against Children",
+    "CIVIL LAW AND PROCEDURE; Evidence",
+    "CRIMINAL LAW AND PROCEDURE; Evidence",
+    "TECHNOLOGY; Computers, Cell Phones, and Devices"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires a child care center to: (1) be equipped with cameras in sufficient number and location to allow visual monitoring of every space inside the child care center, with the exception of adult bathrooms, that can reasonably be expected to be occupied by children; and (2) provide notice to parents that children are subject to video monitoring inside the child care center. Requires a child care center to record footage captured by the child care center's cameras and retain the footage for 90 days, unless: (1) the child care center receives notice of a suspected crime committed against a child at the child care center, in which case the child care center must retain all footage until the investigation of the suspected crime is complete; or (2) the child care center receives a request from a parent to view the footage, in which case the child care center must retain all footage until the parent has had an opportunity to view the footage. Allows a parent of a child who has reason to believe that a crime was committed against the parent's child at a child care center to view the footage recorded by the child care center. Requires an individual to report suspected child abuse and neglect witnessed by the individual on a child care center's camera footage."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb369"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Young M",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Family and Children Services",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Family and Children Services",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Family and Children Services\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michael Young",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael Young\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0369/SB0369.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0369.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0369.01.INTR/SB0369.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/369",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0369",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

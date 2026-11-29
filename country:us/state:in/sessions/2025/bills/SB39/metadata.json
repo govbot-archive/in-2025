@@ -1,0 +1,116 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 39",
+  "title": "Referendum property tax levy for parks.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ELECTIONS; Public Questions and Referendums",
+    "LOCAL GOVERNMENT; Generally",
+    "RECREATION AND ENTERTAINMENT",
+    "TAXES; Tax Levies"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Allows a municipal legislative body to adopt a resolution to place a referendum on the ballot to impose a capital projects referendum tax levy (capital projects referendum levy) to pay for capital expenditures incurred by the municipal park district. Requires a municipal legislative body to certify a copy of: (1) the resolution to place a referendum for a capital projects referendum levy on the ballot; and (2) the language for the question; to the department of local government finance for review and approval. Specifies that if the voters approve the capital projects referendum levy, the maximum term of the capital projects referendum levy is eight years. Allows a capital projects referendum levy to be reimposed or extended. Provides that during the period beginning with the adoption of a resolution by a municipal legislative body to place a capital projects referendum levy question on the ballot and continuing through the day on which the referendum is submitted to the voters, neither the municipal legislative body nor the municipal park district may promote a position on the referendum by taking certain actions. Provides that specified elected or appointed municipal officials may discuss and personally advocate a position on a capital projects referendum levy outside a park's or park facility's regular operating hours as long as public funds are not used. Sets forth when a referendum is to be held and specifies various duties for the: (1) clerk of the circuit court with respect to the referendum; and (2) county auditor, including: (A) determining the estimated average percentage of property tax increase on property owners in the municipal park district that must be included on the question; and (B) distribution of proceeds attributable to property taxes imposed after being approved by the voters in a referendum to the municipal park district. Places limitations on: (1) holding successive capital projects referendum levies if a referendum is approved by the voters in a calendar year; and (2) the simultaneous imposition of more than one additional capital projects referendum levy approved in a subsequent referendum when a municipal park district is already imposing a referendum. Requires the municipal park board to establish a capital projects referendum tax levy fund (fund) if the voters approve the capital projects referendum levy. Specifies that money in the fund may be used only for capital expenditures, including the acquisition of land, incurred by the municipal park district."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb39"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Local Government",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Ford J.D.",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.D. Ford",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0039/SB0039.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0039.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0039.01.INTR/SB0039.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/39",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0039",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:35Z"
+  }
+}

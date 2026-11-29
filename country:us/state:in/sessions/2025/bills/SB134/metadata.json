@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 134",
+  "title": "Water management authority.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Environmental Management (IDEM)",
+    "AGENCIES; Department of Natural Resources (DNR)",
+    "AGENCIES; Generally",
+    "ENVIRONMENT; Drains and Drainage",
+    "ENVIRONMENT; Water Pollution",
+    "HEALTH; Drinking Water",
+    "NATURAL RESOURCES; Flood Control",
+    "NATURAL RESOURCES; Lakes, Ponds, and Reservoirs",
+    "NATURAL RESOURCES; Rivers, Streams, and Waterways",
+    "STATE ELECTED OFFICIALS; Governor",
+    "TRANSPORTATION; Infrastructure; Highways, Roads, and Streets"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Establishes the water management authority as an agency of state government. Requires the governor to appoint an administrator of the authority (administrator). Provides for the adoption and implementation of a statewide water management plan. Provides that, upon adoption of the statewide water management plan, the administrator assumes powers and duties related to: (1) water rights and emergency regulation of surface and ground water; (2) potable water rights; (3) water resources management; (4) the Great Lakes compact; (5) reservoirs; (6) preservation and legal action concerning lakes; (7) flood control; (8) construction of channels; and (9) conservancy districts. Establishes one regional water management council for each of nine hydrological regions in Indiana. Provides for the designation of a drainage project as a \"drainage project of water management importance\" if it meets certain conditions, and provides that a permit from the administrator is required for such a project. Requires an agency that constructs and repairs highways to consult with the administrator to limit sedimentation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb134"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Ford J.D.",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.D. Ford",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0134/SB0134.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0134.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0134.01.INTR/SB0134.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/134",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0134",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

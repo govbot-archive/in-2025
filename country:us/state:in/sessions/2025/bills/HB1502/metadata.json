@@ -1,0 +1,247 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1502",
+  "title": "State employee health plan payment limits.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; State Personnel Department (SPD)",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH; Billing and Costs",
+    "INSURANCE; Health Insurance",
+    "INSURANCE; Medicare",
+    "SENIOR CITIZENS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Limits the amount that a state employee health plan may pay for a medical facility service provided to a covered individual to: (1) the lesser of the amount of compensation established by the network plan or 200% of the amount paid by the Medicare program for that type of medical facility service or for a medical facility service of a similar type, if the medical facility service is provided by an in network provider; and (2) 185% of the amount paid by the Medicare program for that type of medical facility service or for a medical facility service of a similar type, if the medical facility service is provided by an out of network provider. Prohibits a provider from charging a covered individual an additional amount for a medical facility service, other than cost sharing amounts authorized by the terms of the state employee health plan. Requires a medical facility that provides drugs to a covered individual, in billing a state employee health plan for the cost of the drugs, to include in the billing the same \"TB\" or \"JG\" modifier that the medical facility would include in the billing if the medical facility were billing the Medicare program for the drugs."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1502"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representative Carbaugh",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative McGuire",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Insurance",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Insurance",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Insurance\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: do pass, adopted",
+      "date": "2025-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Julie McGuire",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Julie McGuire\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Martin Carbaugh",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Carbaugh\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1502/HB1502.02.COMH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1502/HB1502.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH006",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH006?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH007",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH007?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH003",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH003?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH004",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH004?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH005",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH005?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor Amendment: HB1502.02.COMH.AMH008",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1502/versions/hb1502.02.comh/amendments/HB1502.02.COMH.AMH008?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1502.02.COMH.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1502.02.COMH/HB1502.02.COMH.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1502",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1502",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

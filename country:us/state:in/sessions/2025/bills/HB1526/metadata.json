@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1526",
+  "title": "Children in need of services.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Child Services (DCS)",
+    "CHILDREN AND MINORS; Children in Need of Services (CHINS)",
+    "CHILDREN AND MINORS; Crimes Against Children",
+    "COURTS; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Abuse and Domestic Violence (Excluding Animals)"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that when the department of child services (department) enters into a contract with a provider to provide services under the department's community partners for child safety program, the contract must require the provider to: (1) submit monthly reports to the department regarding the progress of an individual receiving services from the provider; and (2) immediately report to the department under specified circumstances. Requires a court in an action regarding a report of child abuse or neglect or an action regarding a petition alleging that a child is a child in need of services (CHINS action) to appoint a guardian ad litem or court appointed special advocate, or both, if the court finds that there is a documented history of: (1) chronic abuse of alcohol or a controlled substance by; or (2) substantiated allegations of physical or sexual abuse having been committed by; the child's parent, guardian, or custodian. Provides that evidence that a child's parent, guardian, or custodian is actively engaged in chronic use of a controlled substance creates a rebuttable presumption that the child's physical or mental health is seriously endangered for purposes of finding that the child is a child in need of services. Provides that if the court in a CHINS action finds that a child is a child in need of services and that the child's parent, guardian, or custodian is actively engaged in chronic use of a controlled substance: (1) there is a rebuttable presumption that removal of the child from the child's home is in the child's best interests; and (2) the dispositional decree entered by the court must require the parent, guardian, or custodian to: (A) participate in drug abuse treatment services; and (B) submit to routine, randomly scheduled drug testing."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1526"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative DeVon",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Dale DeVon",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Dale DeVon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1526/HB1526.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1526.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1526.01.INTR/HB1526.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1526",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1526",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

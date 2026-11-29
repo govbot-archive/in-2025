@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1566",
+  "title": "Bail.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Criminal Justice Institute (ICJI)",
+    "CITIES AND TOWNS; Generally",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "CORRECTIONS; Community Corrections",
+    "COURTS; Bail and Bail Bondsmen",
+    "COURTS; Supreme Court",
+    "COURTS; Trial Courts",
+    "LAW ENFORCEMENT; County Sheriffs' Departments",
+    "LOCAL ELECTED OFFICIALS; County Clerk"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Prohibits a court from requiring an arrestee to pay bail as a condition of pretrial release, unless: (1) the court finds by clear and convincing evidence that the arrestee is a flight risk or danger to the community; (2) the arrestee is charged with murder or treason; (3) the arrestee is on pretrial release not related to the incident that is the basis for the present arrest; or (4) the arrestee is on probation, parole, or other community supervision. Requires that the amount of bail be the lowest amount required, based on the defendant's financial circumstances, to assure the arrestee's appearance at trial and to protect the community."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1566"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Hatcher",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Courts and Criminal Code",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Courts and Criminal Code",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Courts and Criminal Code\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ragen Hatcher",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ragen Hatcher\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1566/HB1566.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1566.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1566.01.INTR/HB1566.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1566",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1566",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

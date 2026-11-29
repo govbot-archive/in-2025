@@ -1,0 +1,137 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1328",
+  "title": "Landlord-tenant matters.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "COURTS; Generally",
+    "LOCAL ELECTED OFFICIALS; County Clerk",
+    "PROPERTY; Landlords and Tenants",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Water"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "For purposes of a residential rental unit, defines: (1) \"essential services\" as certain utility services needed for the safe and habitable occupation by a tenant of the tenant's rental unit; and (2) \"essential systems\" as certain systems used to deliver essential services to a rental unit. Requires a landlord to repair or replace an essential system not later than 48 hours after being notified by a tenant that the tenant's rental unit is without essential services as a result of: (1) a malfunction in the essential system; or (2) the landlord's failure to maintain the system in good and safe working condition. Requires a landlord to pay all penalties or fines imposed by a political subdivision for violation of the landlord's obligations with regard to a rental premises. Requires a landlord to pay all penalties or fines and make all repairs required by a political subdivision before the landlord may deliver the rental premises to a tenant. Provides that a tenant may enforce a statutory obligation of a landlord by: (1) providing 30 days notice to the landlord of the landlord's noncompliance with the obligation; and (2) if the landlord fails to make the repairs necessary to remedy the noncompliance, withholding from the next regular rental payment the estimated cost of the repairs and using the amount withheld to make the repairs. Provides that, during the pendency of a court action brought by a tenant to enforce a statutory obligation of a landlord, the court may order the tenant to make the regular rental payments otherwise due to the landlord under the rental agreement to: (1) the clerk of the court; or (2) an attorney trust account; to be held in trust for disbursal to the prevailing party, as ordered by the court."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1328"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Bauer",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Coauthored by Representative Errington",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Maureen Bauer",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Maureen Bauer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sue Errington",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sue Errington\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1328/HB1328.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1328.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1328.01.INTR/HB1328.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1328",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1328",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

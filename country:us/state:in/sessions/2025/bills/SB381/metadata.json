@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 381",
+  "title": "Delivery of alcoholic beverages.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Alcohol and Tobacco Commission (ATC)",
+    "ALCOHOL AND TOBACCO; Alcohol Products",
+    "ALCOHOL AND TOBACCO; Licenses and Permits",
+    "HEALTH CARE FACILITIES; Pharmacies",
+    "TRANSPORTATION; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Permits a beer, liquor, or wine dealer that is the proprietor of a drug store (which includes a pharmacy within a grocery or big box store) to sell certain alcoholic beverages for curbside pickup. Allows all wine dealers to deliver wine under certain circumstances. Allows alcoholic beverage dealers to make deliveries to customers using a common carrier. Creates a delivery service permit to allow an operator of a third party delivery service to arrange for delivery of alcoholic beverages ordered by consumers: (1) from retailers; and (2) through the operator's computer platform. Creates a delivery agent permit to allow an employee or independent contractor of a third party delivery service to deliver alcoholic beverages picked up from a retailer to the consumer's residence. Requires a delivery agent to complete alcohol server training. Exempts delivery agent permittees from permit restrictions imposed due to tax delinquency. Establishes a fee of: (1) $500 for a delivery service permit; and (2) $45 for a delivery agent permit."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb381"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Goode",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Public Policy",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Public Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Greg Goode",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Goode\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0381/SB0381.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0381.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0381.01.INTR/SB0381.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/381",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0381",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

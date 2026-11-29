@@ -1,0 +1,145 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 394",
+  "title": "Various tax and fiscal matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Education (DOE) and Secretary of Education",
+    "CHILDREN AND MINORS; Child Care Programs",
+    "ENERGY; Alternative (Including Renewable)",
+    "FINANCIAL SERVICES; Loans and Mortgages",
+    "FIREFIGHTERS; Generally",
+    "GAMBLING, GAMING, AND WAGERING; Casinos and Riverboats",
+    "HEALTH; Physical Disabilities",
+    "LABOR AND EMPLOYMENT; Social Security",
+    "LAW ENFORCEMENT; Generally",
+    "PROPERTY; Landlords and Tenants",
+    "PROPERTY; Real Estate",
+    "SCHOOLS; Financial Assistance (Including Vouchers, Choice Scholarships, and Education Savings Accounts)",
+    "SCHOOLS; Generally",
+    "SCHOOLS; Teachers",
+    "SENIOR CITIZENS",
+    "TAXES; Adjusted Gross Income Taxes",
+    "TAXES; Deductions",
+    "TAXES; Excise Taxes (Not Including Vehicles)",
+    "TAXES; Property Taxes",
+    "TAXES; Sales and Use Taxes",
+    "TAXES; Tobacco Taxes",
+    "VETERANS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides a maximum property tax liability credit for certain homestead owners based on the owner's age and annual income. Specifies the amount of the credit. Makes certain changes to the deduction amounts and qualification requirements for the disabled veteran deductions. Provides a 100% property tax exemption for permanently disabled veterans. Increases the amount of certain personal exemptions from $1,000 to $3,500 for individual taxpayers who satisfy certain income criteria. Provides an additional adjusted gross income tax deduction of $5,000 for educators in elementary or secondary education, police officers, firefighters, and veterans. Provides an adjusted gross income tax deduction for taxpayers who install solar energy panels on the taxpayer's homestead equal to the cost of the labor and materials for the installation of the solar energy panels. Repeals the renter's deduction and instead provides a refundable income tax credit for renters. Provides that the amount of the credit is $6,000, or $7,500 in the case of a disabled veteran. Provides a refundable income tax mortgage credit for first time home buyers. Provides that the amount of the credit is $15,000, which may be claimed for five consecutive taxable years. Provides an adjusted gross income tax deduction for the first $16,000 of retirement income received by an individual who is at least 62 years of age. Defines \"retirement income\". Provides a sales tax exemption for utility services, including water, natural gas, and electricity. Provides a sales and use tax exemption period during the last week of January and the last week of August each year for school supplies, backpacks, clothing, or computers, if the item is purchased for use by: (A) a student in a public or private elementary or secondary school; or (B) a student attending a postsecondary school; in Indiana. Appropriates $140,000,000 for the biennium to the department of education to be used as supplemental funding for the federal Child Care and Development Fund voucher program. Increases the maximum amount of the income tax credit for an individual employed as a teacher for amounts expended for classroom supplies from $100 to $1,000 per taxable year. Increases the cigarette tax by $1 per pack. Increases the river boat wagering tax, and increases the supplemental wagering tax, slot machine wagering tax, and sports wagering tax and deposits the revenue from the increases in the state general fund. Increases the beer excise tax, liquor excise tax, wine excise tax, and hard cider excise tax and deposits the revenue from the increases in the state general fund."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb394"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Qaddoura",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Tax and Fiscal Policy",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Tax and Fiscal Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Tax and Fiscal Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fady Qaddoura",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fady Qaddoura\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0394/SB0394.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0394.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0394.01.INTR/SB0394.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: SB0394.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0394.01.INTR/SB0394.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/394",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0394",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

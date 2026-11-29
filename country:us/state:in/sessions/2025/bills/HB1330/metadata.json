@@ -1,0 +1,116 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1330",
+  "title": "Child operated refreshment stands.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Health (IDOH)",
+    "CHILDREN AND MINORS; Generally",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "PROFESSIONAL AND OCCUPATIONAL LICENSING; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that a local health department, the health and hospital corporation of Marion County, a county, a municipality, or a township may not adopt or enforce a law, rule, ordinance, or resolution that prohibits or regulates, including by requiring a license, permit, or fee, the sale of lemonade or other nonalcoholic beverages from a stand on private property by an individual who is less than 18 years of age. Provides that the individual who operates the stand must comply with certain requirements. Provides that a stand is not considered a food establishment and does not require a certified food protection manager. Provides that the governing documents of a homeowners association may not prohibit or regulate, including by requiring a permit or fee, the sale of lemonade or other nonalcoholic beverages from a stand on property located in the subdivision by an individual who is less than 18 years of age. Provides that a homeowners association: (1) does not owe a duty of care to persons participating in a beverage sale; and (2) is not liable for any injury to persons participating in a beverage sale; except for willful or wanton acts or gross negligence of the homeowners association."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1330"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Johnson B",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Commerce, Small Business and Economic Development",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Commerce, Small Business and Economic Development",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Commerce, Small Business and Economic Development\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Blake Johnson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Blake Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1330/HB1330.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1330.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1330.01.INTR/HB1330.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1330",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1330",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

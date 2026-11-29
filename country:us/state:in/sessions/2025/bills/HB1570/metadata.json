@@ -1,0 +1,113 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1570",
+  "title": "Social Security number search requests.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "TRADE REGULATIONS; Consumer Credit and Consumer Protection (Including the Uniform Consumer Credit Code (UCCC))"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Defines \"Social Security number search request\" (search request) as a request made by a consumer to a consumer reporting agency to conduct a search of all files maintained by the consumer reporting agency to determine if the consumer's Social Security number is associated with one or more consumer credit files not associated with the consumer. Provides that after December 31, 2025, upon receiving a search request from a consumer, a consumer reporting agency shall fulfill the consumer's search request if the consumer reporting agency: (1) maintains a file on the consumer; and (2) receives: (A) proper identification from the consumer; and (B) the consumer's written and signed consent for the consumer reporting agency to verify with the Social Security Administration that the consumer's Social Security number belongs to the consumer. Provides that in fulfilling a search request, a consumer reporting agency shall: (1) verify with the Social Security Administration that the Social Security number supplied by the consumer belongs to the consumer; (2) conduct a search of all files maintained by the consumer reporting agency to determine if the consumer's Social Security number is associated with one or more files not associated with the consumer; and (3) if the search indicates that the consumer's Social Security number is associated with any files not associated with the consumer, provide information as to: (A) the number of such files; and (B) each person that procured a consumer report in connection with those files during the one year period immediately preceding the date of the consumer's search request. Prohibits a consumer reporting agency from: (1) charging a consumer an additional fee in connection with a search request; (2) increasing any fee lawfully imposed in connection with the consumer's request for information in the consumer's file because that request includes a search request; or (3) charging a consumer a fee in connection with the consumer's request for information in the consumer's file because that request includes a search request, if the consumer is entitled under the federal Fair Credit Reporting Act to receive the information in the consumer's file without charge."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1570"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Lauer",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Financial Institutions",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Financial Institutions",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Financial Institutions\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ryan Lauer",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ryan Lauer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1570/HB1570.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1570.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1570.01.INTR/HB1570.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1570",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1570",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 347",
+  "title": "Indiana economic development corporation.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Local Government Finance (DLGF)",
+    "AGENCIES; Economic Development Corporation (IEDC)",
+    "CITIES AND TOWNS; Generally",
+    "COUNTY GOVERNMENT",
+    "STATE GOVERNMENT; Buildings, Facilities, and Properties",
+    "STATE GOVERNMENT; State and Local Funding",
+    "TAXES; Property Taxes"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Allows the fiscal body of a county, city, or town to adopt an ordinance to require the Indiana economic development corporation (corporation) to make payments in lieu of taxes (PILOTS) with respect to real property that satisfies each of the following conditions: (1) The corporation is the owner of any real property that is exempt from property taxes. (2) The corporation has been the owner of such real property for at least one year on the date that an ordinance is adopted. Specifies that the assessed value of the real property subject to PILOTS is equal to the assessed value of the real property on the assessment date of the calendar year in which the corporation purchased the real property while the ordinance is in effect. Provides for the submission of an annual report of the activities of an innovation development district as to financial information pertaining to tax increment financing districts in an innovation development district to the: (1) fiscal body of the county, city, or town; and (2) department of local government finance. Continuously appropriates from the state general fund the amount necessary for the corporation to pay the required PILOTS."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb347"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Buchanan",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Tax and Fiscal Policy",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Tax and Fiscal Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Tax and Fiscal Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:35Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brian Buchanan",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brian Buchanan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0347/SB0347.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0347.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0347.01.INTR/SB0347.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/347",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0347",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:35Z"
+  }
+}

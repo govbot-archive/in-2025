@@ -1,0 +1,117 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1311",
+  "title": "Adoption for abandoned infants.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Child Services (DCS)",
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "CHILDREN AND MINORS; Adoption",
+    "CHILDREN AND MINORS; Children in Need of Services (CHINS)",
+    "MARRIAGE AND FAMILY LAW; Child Support, Custody, and Visitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that when the department of child services (department) or a licensed child placing agency takes custody of a child who is voluntarily left with an emergency services provider or in a newborn safety device, the department or licensed child placing agency shall: (1) not later than 72 hours after taking custody of the child, contact each licensed child placing agency in Indiana and request that the licensed child placing agency inform the department of any suitable prospective adoptive parent for the child known to the licensed child placing agency; and (2) collaborate with licensed child placing agencies to identify a prospective adoptive parent for the child. Requires the department to: (1) request that the Indiana department of health conduct one or more searches of the putative child registry on behalf of the child before a petition is filed to terminate parental rights with regard to the child, with at least one request being made not earlier than 30 days after the estimated date of birth of the child; and (2) notify an individual identified as a potential father by the registry search that the individual's consent to termination of the parent-child relationship will be irrevocably implied if the individual does not file a paternity action with regard to the child. Provides that when considering an out-of-home placement for the child during child in need of services proceedings, if a court, the department, or the licensed child placing agency is unable to locate a suitable and willing relative (or de facto custodian, if applicable) with whom to place the child, the court or the department shall consider placing the child with a prospective adoptive parent before considering any other placement for the child. Requires that a child's case plan include certain information."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1311"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Lauer",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ryan Lauer",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ryan Lauer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1311/HB1311.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1311.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1311.01.INTR/HB1311.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1311",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1311",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

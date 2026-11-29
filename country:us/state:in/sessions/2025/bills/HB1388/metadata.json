@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1388",
+  "title": "School protective door assemblies.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "HOMELAND SECURITY; Fire Prevention and Building Safety Regulations",
+    "SCHOOLS; Buildings and Grounds",
+    "SCHOOLS; Health and Safety Issues"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires, not later than July 1, 2026, the fire prevention and building commission to adopt rules to adopt the: (1) Standard for Life Safety Code (NFPA 101) published by the National Fire Protection Association; and (2) Standard for Fire Doors and Other Opening Protectives (NFPA 80) published by the National Fire Protection Association for the purpose of regulating protective door assemblies for schools. Requires each school corporation, charter school, or state accredited nonpublic school (school) to annually inspect each protective door assembly in each school building that is being used to provide instruction to students. Provides that the inspection must: (1) be performed by a qualified inspector; (2) verify whether each particular protective door assembly meets certain standards; and (3) include a report to the school with the results of the inspection. Provides that if a protective door assembly is determined to not be in compliance with standards and there is a serious risk for a fire or life safety hazard, the school shall remedy the noncompliant protective door assembly not later than 180 days after the date of the inspection. Provides that if a protective door assembly is determined to not be in compliance with standards, but there is not a serious risk for a fire or life safety hazard, the school shall remedy the noncompliant protective door assembly not later than 18 months after the date of the inspection. Provides that the department of homeland security (department) or the department's designee shall annually review a school's inspection records. Provides that the department or the department's designee shall issue an order to the school if the protective door assembly is not brought into compliance within the designated period to remedy. Requires a school that receives an order to post the citation on the school's website until the noncompliant protective door assembly is made compliant with certain standards. Requires the fire prevention and building commission to adopt administrative rules."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1388"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representatives Bartels and Davis",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Pressel",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Education",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Education",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Education\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jim Pressel",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jim Pressel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Bartels",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Bartels\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michelle Davis",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michelle Davis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1388/HB1388.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1388.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1388.01.INTR/HB1388.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1388",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1388",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

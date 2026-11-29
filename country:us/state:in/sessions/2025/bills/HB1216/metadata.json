@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1216",
+  "title": "Land banks.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COUNTY GOVERNMENT",
+    "LOCAL ELECTED OFFICIALS; Recorders",
+    "LOCAL ELECTED OFFICIALS; Treasurers",
+    "LOCAL GOVERNMENT; Generally",
+    "TAXES; Property Taxes",
+    "TAXES; Tax Sales",
+    "ZONING AND PLANNING"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Allows a county to adopt an ordinance requiring a person who wishes to participate in a tax sale as a bidder to pay a neighborhood investment fee of not more than $150 and specifies the manner in which neighborhood investment fees collected are to be distributed to land banks. Allows a county to adopt an ordinance to impose, in addition to the 5% penalty for delinquent real property taxes, an additional penalty of not more than 3% for a total penalty that may not exceed 8% of the amount of delinquent real property taxes (additional penalty ordinance). Specifies the manner in which the amounts collected attributable to an additional penalty ordinance are to be distributed to land banks. Allows a county to adopt an ordinance imposing a $15 fee for each document recorded on a tract located in the territory of a land bank and specifies the manner in which the fee shall be distributed to land banks. Makes various changes to the statutes governing land banks that concern certain land bank powers, objectives, and duties. Provides that a majority of the directors of a land bank's board must have demonstrated competency in an occupation or discipline that is relevant to the primary purpose of a land bank. Allows a land bank to establish advisory committees composed of specified community members to consult with and advise the land bank on: (1) properties within the territory of the land bank that are imposing the greatest harm on residents and neighborhoods; (2) resident and neighborhood priorities for new uses of land bank properties; and (3) options for potential transferees of land bank properties. Provides, subject to certain limitations, that a land bank may use an interlocal agreement to establish processes to improve the quality of title and marketability of property the land bank owns by extinguishing any liens that exist on the property. Provides that, if a land bank enters into an interlocal agreement, any employees of an eligible unit who may be contracted to provide staffing services to the land bank pursuant to the interlocal agreement retain their status as public employees of the eligible unit. Requires a county executive to provide a land bank in the county with a list of tracts located in the territory of the land bank that: (1) are delinquent on property taxes; and (2) have been offered for public sale at least two times and remain unsold; on an annual basis. Specifies that list must be provided to the land bank within 60 days after the end of the last tax sale for which the tracts went unsold. Allows the county executive to transfer its interest in a tract on the list to a land bank if requested by the land bank not later than 90 days after it receives the list."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1216"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Rowray",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Local Government",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Elizabeth Rowray",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elizabeth Rowray\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1216/HB1216.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1216.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1216.01.INTR/HB1216.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1216",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1216",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

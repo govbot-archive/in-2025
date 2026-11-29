@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 446",
+  "title": "Mental health and substance abuse coverage.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ADDICTION SERVICES; Illicit Drugs, Prescription Drugs, Substances, and Alcohol",
+    "HEALTH CARE FACILITIES; Generally",
+    "HEALTH CARE PROFESSIONALS; Behavioral Health",
+    "HEALTH; Behavioral Health; Generally",
+    "HEALTH; Behavioral Health; Mental Illness and Treatment",
+    "HEALTH; Billing and Costs",
+    "HEALTH; Generally",
+    "INSURANCE; Health Insurance",
+    "INSURANCE; Health Maintenance Organizations (HMOs)"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Sets forth certain standards regarding reimbursement rates for providers of mental illness or substance abuse services. Provides that if a provider of health care services that provides both medical or surgical services and mental illness or substance abuse services is credentialed with an insurer or health maintenance organization for purposes of providing medical or surgical services, the provider must be considered automatically credentialed for purposes of providing mental illness or substance abuse services in instances under which the insurer provides coverage of mental illness or substance abuse services through a third party vendor."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb446"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Crider",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Health and Provider Services",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Health and Provider Services",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Health and Provider Services\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michael Crider",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael Crider\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0446/SB0446.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0446.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0446.01.INTR/SB0446.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/446",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0446",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

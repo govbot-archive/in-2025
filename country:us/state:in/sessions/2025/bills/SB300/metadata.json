@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 300",
+  "title": "Residential landlord-tenant matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CITIES AND TOWNS; Generally",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "CIVIL LAW AND PROCEDURE; Liens and Encumbrances",
+    "COUNTY GOVERNMENT",
+    "COURTS; Generally",
+    "LOCAL ELECTED OFFICIALS; County Clerk",
+    "PROPERTY; Landlords and Tenants",
+    "PROPERTY; Leases",
+    "REAL ESTATE APPRAISERS, BROKERS, AND SALESPERSONS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that the court may appoint a receiver upon request by a county, city, or town when the property owner of a multifamily residential property with more than four dwelling units has failed to pay damages, costs, or attorney's fees that have been incurred by the multifamily residential property in a nuisance action brought by the county, city, or town. Allows a city, county, or town to bring a nuisance action against a tenant or other person responsible for a nuisance. Defines \"essential services\" as certain services needed for the safe and habitable occupation by a tenant of the tenant's rental unit. Defines \"essential systems\" as certain systems used to deliver essential services to a rental unit. Requires a landlord to provide and maintain a rental premises that is free from the following: (1) Pests, including rodents and invasive insects. (2) Mold. (3) Rot. Sets forth a procedure for a tenant to use to initiate a request for repairs. Requires a landlord to repair or replace an essential system not later than 72 hours after being notified by a tenant that the tenant's rental unit is without essential services under certain circumstances. Allows for certain remedies to the tenant for the landlord's noncompliance, including a procedure for the deposit of rent that is due with the clerk of the court if the landlord fails or refuses to make repairs or take remedial action. Provides that, during the pendency of a court action brought by a tenant, the court may order the tenant to make the regular rental payments otherwise due under the rental agreement to the clerk of the court or an attorney trust account, to be held in trust for disbursal to the prevailing party, as ordered by the court. Requires a clerk to collect a $30 fee from the landlord if the court finds that an escrow account is needed for the regular rental payments held by the clerk of the court. Provides that a landlord may apply for release of rent deposits. Provides that, after June 30, 2025, a landlord may not manage a rental property in Indiana unless the landlord: (1) is authorized to do business in Indiana; (2) maintains an office at one or more physical locations in Indiana; or (3) appoints an Indiana licensed real estate broker or broker company to manage the rental property. Makes conforming changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb300"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Walker G",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Greg Walker",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Walker\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0300/SB0300.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0300.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0300.01.INTR/SB0300.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/300",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0300",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

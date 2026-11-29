@@ -1,0 +1,221 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1223",
+  "title": "Tourism development projects.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Labor (DOL)",
+    "AGENCIES; Department of Revenue (DOR)",
+    "AGENCIES; Indiana Destination Development Corporation (IDDC)",
+    "AGENCIES; State Budget Agency (SBA)",
+    "AUDITS AND AUDITORS (Non-Elected)",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "CONSTRUCTION",
+    "LABOR AND EMPLOYMENT; Unemployment",
+    "LOCAL ELECTED OFFICIALS; Auditors",
+    "PROPERTY; Generally",
+    "RECREATION AND ENTERTAINMENT",
+    "RESTAURANTS AND LODGING",
+    "TAXES; Tax Sales",
+    "UTILITIES; Electric",
+    "UTILITIES; Gas",
+    "UTILITIES; Water"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Establishes a program administered by the Indiana destination development corporation (IDDC) to provide an incentive for tourism development projects in the form of a sales tax rebate available to businesses that are able to satisfy the requirements needed to enter into an agreement with the IDDC with respect to specified tourism development projects. Sets forth the: (1) types of tourism development projects that may qualify for the incentive; (2) approval process to receive the incentive; and (3) required elements of the agreement between the board of the IDDC and a business approved for the incentive. Specifies the manner in which a business may claim the incentive. Requires the board of the IDDC, in negotiating the approved costs in a tourism development project agreement with an approved company, to collaborate with the executive of a county, city, or town to establish a maximum amount of approved costs.  Provides that a person may circulate a petition to create a tourism improvement district (district) within the territory of a county, city, or town. Specifies the contents of the tourism improvement district plan that must be filed with a petition to establish a district. Provides that the legislative body of the county, city, or town may require in the district plan of a tourism development district that the boundaries of the district be drawn to: (1) exclude businesses; or (2) prevent overlap of the district with another area or district in which a special assessment is imposed. Excludes from inclusion within a district: (1) property that receives a homestead standard deduction; (2) property used for single family residential housing; and (3) property used for multi-unit residential housing. Provides that owners of businesses located within a district may be charged a special assessment to fund improvements and other district activities. Provides that, after a hearing on a petition to establish a district, a county, city, or town legislative body may adopt the ordinance establishing the district only if it determines that the petition has been signed by: (1) at least 50% of the owners of businesses within the proposed district; or (2) the owners of businesses within the proposed district that constitute more than 50% of the revenue to be collected from the assessments. Specifies the contents of the ordinance establishing a district and the length of time for which a district may exist. Allows a district to issue bonds. Requires the county, city, or town legislative body to contract with a nonprofit district management association to administer and implement the district's activities and improvements."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1223"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Karickhoff",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Coauthored by Representatives Baird, Smaltz, Rowray",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Government and Regulatory Reform",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Government and Regulatory Reform",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Government and Regulatory Reform\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Harris added as coauthor",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Committee report: amend do pass, adopted",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Smaltz removed as coauthor",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Recommitted to Committee on Ways and Means pursuant to House Rule 126.3",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michael Karickhoff",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael Karickhoff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Beau Baird",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Beau Baird\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elizabeth Rowray",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Elizabeth Rowray\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Earl Harris",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Earl Harris\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1223/HB1223.02.COMH.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1223/HB1223.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1223.02.COMH.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1223.02.COMH/HB1223.02.COMH.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1223",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1223",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

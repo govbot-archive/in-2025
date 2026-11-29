@@ -1,0 +1,135 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 344",
+  "title": "Veterans service officers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Veteran's Affairs (DVA)",
+    "ARMED FORCES; Generally",
+    "COUNTY GOVERNMENT",
+    "LAW ENFORCEMENT; Generally",
+    "VETERANS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Defines \"qualified part-time service officer\". Establishes the county service officer grant fund to provide grants to counties for salaries for county service officers, including qualified part-time service officers. Requires the Indiana department of veterans' affairs commission (commission) to adopt rules establishing minimum annual salaries that a county must pay for county service officers, including qualified part-time service officers, in order for the county to receive a grant. Provides that the Indiana department of veterans' affairs (department) shall administer the fund. Requires a county or city service officer appointed or employed after June 30, 2025, to be accredited by the National Association of County Service Officers. Requires each county to appoint a county service officer. (Current law provides that a county may appoint a county service officer.) Requires a county that does not contain a consolidated city to employ: (1) a full-time service officer or two qualified part-time service officers if the county has at least 5,000 veterans residing in the county; and (2) an additional qualified part-time service officer for each additional 2,500 veterans. Requires a county containing a consolidated city to hire at least one full-time service officer or two qualified part-time service officers for each 10,000 veterans residing in the county. Requires that a county or city service officer appointed or employed before July 1, 2025, must be accredited by the National Association of County Service Officers before July 1, 2027. Makes an appropriation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb344"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Qaddoura",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Veterans Affairs and The Military",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Veterans Affairs and The Military",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Veterans Affairs and The Military\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Tomes added as second author",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fady Qaddoura",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fady Qaddoura\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James Tomes",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"James Tomes\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0344/SB0344.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0344.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0344.01.INTR/SB0344.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/344",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0344",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

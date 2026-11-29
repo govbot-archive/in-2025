@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 412",
+  "title": "Payment card network interchange fees.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "FINANCIAL SERVICES; Financial Institutions",
+    "RETAIL MERCHANTS",
+    "STATE ELECTED OFFICIALS; Attorney General",
+    "TAXES; Deductions",
+    "TAXES; Generally",
+    "TRADE REGULATIONS; Consumer Credit and Consumer Protection (Including the Uniform Consumer Credit Code (UCCC))"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Defines an \"interchange fee\" as a fee established, charged, or received by a payment card network to compensate an issuer of a debit card or credit card for the issuer's involvement in an electronic payment transaction. Provides that the amount of: (1) certain taxes (covered taxes) collected by; and (2) any gratuity paid to; a merchant in an electronic payment transaction must be excluded from the amount upon which any interchange fee is charged in connection with the electronic payment transaction. Requires a payment card network to do one of the following: (1) At the time of settlement of an electronic payment transaction, deduct from the calculation of any interchange fees to be imposed for the transaction the amount of any: (A) covered tax collected; and (B) gratuity paid; in the electronic payment transaction. (2) Rebate a portion of the interchange fee imposed in the transaction in an amount equal to the amount of the interchange fee attributable to any: (A) covered tax collected; and (B) gratuity paid; in the electronic payment transaction. Provides that the required deduction or rebate must occur at the time of settlement when the merchant is able to capture and transmit tax and gratuity amounts relevant to the electronic payment transaction at the time of the transaction. Provides an exception allowing a payment card network to credit a merchant's settlement account for interchange fees collected on amounts that included covered taxes or gratuities, in cases in which a merchant is not able to capture and transmit tax or gratuity amounts relevant to the electronic payment transaction at the time of the transaction. Provides that a payment card network that violates these provisions: (1) is liable for a civil penalty in an amount not to exceed $1,000 per violation; and (2) shall refund to each merchant affected by the violation the amount of excess interchange fees collected. Provides that a payment card network that alters or manipulates the computation or imposition of an interchange fee for purposes of circumventing or offsetting the bill's requirements commits a deceptive act that is actionable only by the attorney general under the Indiana statute concerning deceptive consumer sales."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb412"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Pol",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Insurance and Financial Institutions",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Insurance and Financial Institutions",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Insurance and Financial Institutions\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rodney Pol",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodney Pol\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0412/SB0412.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0412.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0412.01.INTR/SB0412.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/412",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0412",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 470",
+  "title": "Domestic violence.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CORRECTIONS; Community Corrections",
+    "COURTS; Supreme Court",
+    "CRIMINAL LAW AND PROCEDURE; Abuse and Domestic Violence (Excluding Animals)",
+    "CRIMINAL LAW AND PROCEDURE; Criminal History and Expungements",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Persons",
+    "FIREARMS AND WEAPONS",
+    "LAW ENFORCEMENT; Academy and Training",
+    "LAW ENFORCEMENT; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires inservice training about the seizure and retention of firearms owned by an allegedly dangerous individual. Specifies that the office of judicial administration shall report a conviction for a misdemeanor crime of domestic violence in conviction data it transmits to the Federal Bureau of Investigation for inclusion in the NICS data base. Provides that a court may require a defendant who has at least one conviction for invasion of privacy and is charged with a crime of domestic violence to complete rehabilitative services. Requires a court to conduct an evidence based risk assessment for a defendant who has at least one conviction for invasion of privacy and is charged with a crime of domestic violence. Provides that a court shall require a person to wear a monitoring device as a condition of bail if the person is charged with a crime of domestic violence and has a prior unrelated conviction. Requires a court to order a person convicted of a crime of domestic violence to relinquish any firearms in the person's possession. Requires that if the rightful owner of a firearm has been convicted of murder, a law enforcement agency shall destroy the firearm. Provides that a person who has been convicted of a crime of domestic violence and knowingly or intentionally possesses a firearm commits a Class A misdemeanor. Provides the process for firearm confiscation. Adds a person convicted of two or more offenses under invasion of privacy to the definition of \"dangerous\" for purposes of the seizure and retention of a firearm. Adds that a violation of a civil protection order under the Indiana Civil Protection Order Act may be used to establish that an individual is dangerous for the purposes of the seizure and retention of a firearm."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb470"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Qaddoura",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Corrections and Criminal Law\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Fady Qaddoura",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fady Qaddoura\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0470/SB0470.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0470.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0470.01.INTR/SB0470.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/470",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0470",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

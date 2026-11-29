@@ -1,0 +1,165 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1419",
+  "title": "Grain indemnity.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGRICULTURE; Crops",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+    "INSURANCE; Generally",
+    "LOCAL GOVERNMENT; Contracts, Procurements, and Purchases",
+    "NATURAL RESOURCES; Fish and Wildlife"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Defines \"revocation of a license\". Creates a process in which the director of the Indiana grain buyers and warehouse licensing agency (agency) determines whether a building or other protected enclosure constitutes a single warehouse that requires one or more licenses. Specifies the documents a person who desires to conduct business as a grain buyer, warehouse operator, or buyer-warehouse (licensee) must submit to the agency to renew a license to operate. Specifies how a business as a licensee may renew its license. Specifies the types of licenses the agency shall issue and how a license may be relinquished. Establishes what information must be included in a financial statement submitted by a licensee to the agency. Removes the ability of the agency to temporarily suspend a licensee's license. Specifies various matters related to on-premises inspections. Permits the director of the agency (director) to call an informal meeting with a licensee. Provides how the director may begin an enforcement action and what information the director must send to the licensee. Provides when the director may revoke a licensee's license and what information the director must share with the licensee. Establishes various notice requirements. Permits the agency to adopt rules. Requires the director to inspect and test all equipment used to test the moisture content of grain purchased from producers once per year. Requires the Indiana grain indemnity corporation board to elect a chairperson and vice chairperson and take on various new responsibilities. Addresses various issues with producer premiums. Provides that a grain buyer shall keep accurate and correct records of grain purchased from producers documenting the producer premiums paid by producers. Establishes storage fees to determine storage loss."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1419"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Baird",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Agriculture and Rural Development",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Agriculture and Rural Development",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Agriculture and Rural Development\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Coauthored by Representative Prescott",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Culp added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Beau Baird",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Beau Baird\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. Prescott",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. Prescott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kendell Culp",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kendell Culp\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1419/HB1419.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1419.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1419.01.INTR/HB1419.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1419.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1419.01.INTR/HB1419.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1419",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1419",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

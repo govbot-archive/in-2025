@@ -1,0 +1,190 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 122",
+  "title": "Nonprofit loan center loans for state employees.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Charitable Organizations and Nonprofits",
+    "FINANCIAL SERVICES; Financial Institutions",
+    "FINANCIAL SERVICES; Loans and Mortgages",
+    "HIGHER EDUCATION; Financial Assistance (Including Student Assistance, Loans, Grants, and FAFSA)",
+    "LABOR AND EMPLOYMENT; Collective Bargaining, Benefits, and Wages",
+    "STATE ELECTED OFFICIALS; Comptroller",
+    "STATE ELECTED OFFICIALS; Treasurer",
+    "STATE GOVERNMENT; Employees"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that not later than: (1) September 1, 2025, in the case of a state agency other than a state educational institution or a school corporation; (2) September 1, 2026, in the case of a state agency that is a state educational institution; or (3) September 1, 2027, in the case of a state agency that is a school corporation; a state agency shall partner with each nonprofit loan center (NLC) operating in Indiana to become a participating employer in the NLC's nonprofit loan center program (NLC program) by offering voluntary payroll deductions for eligible full-time employees to make payments toward the balance of a nonprofit loan center loan (NLC loan) made by a nonprofit loan center lender (NLC lender). Provides that after becoming a participating employer in an NLC program, a state agency shall allow an eligible employee to: (1) voluntarily request and establish payroll deductions for an NLC loan at any time; and (2) revoke the employee's authorization for payroll deductions for an NLC loan at any time; including any time that falls outside a designated open enrollment period for benefits. Defines an \"NLC loan\" as a loan that meets certain requirements with respect to the principal amount, loan term, finance charge, authorized fees, method of repayment, and other loan terms. Authorizes the state comptroller to authorize the electronic transfer of funds from the state treasury to a designated NLC lender in payment of an NLC loan on behalf of an eligible employee who has voluntarily given the state comptroller written authorization to make the transfer. Specifies that: (1) a loan made under the bill's provisions; or (2) a person that makes a loan under the bill's provisions; is subject to the requirements of the Uniform Consumer Credit Code chapter governing consumer loans. Provides that a depository institution may make a loan under the same terms and conditions that apply with respect to a nonprofit loan center loan to an employee of: (1) a state agency; or (2) any other employer; as long as the loan is made in compliance with any applicable law. Allows a wage assignment to be made for the purpose of making payment to a depository institution in repayment of a loan that is made to the employee by the depository institution under the same terms and conditions that apply with respect to an NLC loan. Authorizes the electronic transfer of funds from the state treasury on behalf of an employee of a state agency in payment of a loan made by a depository institution to the employee under the same terms and conditions that apply to an NLC loan."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb122"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senators Deery, Bassler, Walker G",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Insurance and Financial Institutions",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Insurance and Financial Institutions",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Insurance and Financial Institutions\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Ford J.D. added as coauthor",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Hunley added as coauthor",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Randolph added as coauthor",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Spencer Deery",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Spencer Deery\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric Bassler",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric Bassler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Greg Walker",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Walker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. Ford",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Andrea Hunley",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrea Hunley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lonnie Randolph",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lonnie Randolph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0122/SB0122.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0122.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0122.01.INTR/SB0122.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/122",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0122",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

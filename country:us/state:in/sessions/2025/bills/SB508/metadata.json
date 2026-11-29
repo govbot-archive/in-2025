@@ -1,0 +1,150 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 508",
+  "title": "Property tax streamline.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Local Government Finance (DLGF)",
+    "COUNTY GOVERNMENT",
+    "GENERAL ASSEMBLY; Generally",
+    "LOCAL ELECTED OFFICIALS; Assessors",
+    "LOCAL ELECTED OFFICIALS; Auditors",
+    "TASK FORCES AND COMMITTEES; Generally",
+    "TAXES; Assessments, Notices, and Penalties",
+    "TAXES; Property Taxes",
+    "TOWNSHIPS AND TOWNSHIP OFFICERS"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Abolishes the offices of county assessor and township assessor, effective July 1, 2025. Transfers the duties of the assessor to the county auditor. Requires the department of local government finance (DLGF) to develop an automated valuation model system (AVM system) to be used by the DLGF to conduct the assessment of all tangible property statewide, except for agricultural land. Requires the DLGF to conduct all assessments for tangible property, excluding agricultural land, using the AVM system beginning with the first assessment date that an AVM system is operational for use, but not later than 2036. Eliminates the payment of property taxes in arrears beginning with the first assessment date for which the AVM system is applied. Requires the DLGF to present a plan of implementation for an AVM system to the interim study committee on fiscal policy before November 1, 2025, and present an update on the AVM system before November 1 in subsequent years until the AVM system is operational for use. Except for agricultural land, provides that tangible property shall not be subject to assessment beginning with assessments in 2026 through the first assessment date for which the AVM system is applied. Freezes the assessed value of all taxable property, except agricultural land, during this time period at the assessed value determined for the property for the 2025 assessment date. Caps the property tax liability for all taxable property for taxes first due and payable in 2027 through the first date that taxes are first due and payable based on assessments under the AVM system to not more than: (1) for taxes first due and payable in 2027, the property tax liability imposed on the taxpayer's property for taxes first due and payable in 2021; and (2) for taxes first due and payable in 2028 and thereafter, the property tax liability for the calendar year not to exceed a 3% increase from the taxpayer's property tax liability from the previous year. Requires the legislative services agency to prepare legislation for introduction in the 2026 regular session of the general assembly to make appropriate required changes in statutes. Makes corresponding changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb508"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Alexander",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Tax and Fiscal Policy",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Tax and Fiscal Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Tax and Fiscal Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Johnson T added as second author",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Scott Alexander",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott Alexander\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tyler Johnson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tyler Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0508/SB0508.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0508.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0508.01.INTR/SB0508.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: SB0508.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0508.01.INTR/SB0508.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/508",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0508",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 234",
+  "title": "Medicaid matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Family and Social Services Administration (FSSA)",
+    "AGENCIES; Generally",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Budget Committee",
+    "FEDERAL GOVERNMENT; Generally",
+    "HEALTH CARE FACILITIES; Hospitals",
+    "HEALTH; Billing and Costs",
+    "HEALTH; Medicaid",
+    "INSURANCE; Health Insurance",
+    "LABOR AND EMPLOYMENT; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires the office of the secretary of family and social services (office) to report specified Medicaid data to the Medicaid oversight committee. Requires the office to receive and review data from specified federal and state agencies concerning Medicaid recipients to determine whether circumstances have changed that affect Medicaid eligibility for recipients. Prohibits the office from accepting self-attestations of certain information in the administration of the Medicaid program. Requires the office to apply for a Medicaid state plan amendment to remove references to coverage under the Medicaid plan of a certain population. Requires the office to establish: (1) performance standards for hospitals that make presumptive eligibility determinations and sets out action for when hospitals do not comply with the standards; and (2) an appeals procedure for hospitals that dispute the violation determination. Modifies eligibility categories and requirements for the healthy Indiana plan (plan). Specifies limitations for enrollment in the plan."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb234"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senators Johnson T and Charbonneau",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Health and Provider Services",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Health and Provider Services",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Health and Provider Services\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Senator Charbonneau removed as second author",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tyler Johnson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tyler Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0234/SB0234.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0234.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0234.01.INTR/SB0234.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/234",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0234",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1270",
+  "title": "State revenue and expenditure information.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Revenue (DOR)",
+    "AGENCIES; State Board of Accounts (SBOA)",
+    "GENERAL ASSEMBLY; Budget and Appropriations",
+    "STATE ELECTED OFFICIALS; Comptroller",
+    "STATE GOVERNMENT; State and Local Funding",
+    "TAXES; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Requires the department of state revenue (department) to, within a reasonable time after the filing of an Indiana tax return by a taxpayer, issue a letter in hard copy form to every taxpayer who: (1) filed an Indiana tax return for the previous taxable year; and (2) had a state tax liability of at least $1 for the previous taxable year. Provides that the letter must not exceed two pages and must include: (1) the amount of total state income tax the taxpayer remitted for the previous taxable year; (2) information regarding any change to the state income tax rate that occurred over the previous two taxable years; (3) a summary, categorized by revenue source, of income tax revenues received by the state during the previous taxable year; (4) a summary, categorized by expenditure type, of expenditures funded by income tax revenues during the previous taxable year; (5) a proportional categorized breakdown showing an estimate of how the taxpayer's income tax dollars remitted for the previous taxable year were or will be spent; and (6) any other objective information the department determines appropriate in helping to educate the taxpayer about the state's budget, spending, or fiscal wellness. Requires the state comptroller to provide the department assistance with any data or records necessary for the department to prepare the letter."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1270"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representative Shonkwiler",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Ireland",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Andrew Ireland",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Andrew Ireland\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alaina Shonkwiler",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alaina Shonkwiler\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1270/HB1270.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1270.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1270.01.INTR/HB1270.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1270",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1270",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

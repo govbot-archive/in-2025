@@ -1,0 +1,118 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1170",
+  "title": "Elimination of gun-free zones.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Administration (IDOA)",
+    "AGENCIES; Department of Natural Resources (DNR)",
+    "AGENCIES; Department of Workforce Development (DWD)",
+    "BOARDS, COMMISSIONS, AND COUNCILS; State Fair",
+    "FIREARMS AND WEAPONS",
+    "HIGHER EDUCATION; Colleges and Universities (Including Ivy Tech)"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides, with some exceptions, that beginning July 1, 2025, the state of Indiana may not regulate: (1) firearms, ammunition, and firearm accessories; and (2) the ownership, possession, carrying, transportation, registration, transfer, and storage of firearms, ammunition, and firearm accessories. Specifies that a certain provision of an ordinance, measure, enactment, rule, policy, or exercise of proprietary authority is void. Provides that a person not otherwise prohibited from carrying or possessing a firearm under federal or state law may carry or possess a firearm, without restriction, on certain property affiliated with the following state agencies beginning July 1, 2025: (1) The department of natural resources. (2) The state fair commission. (3) The department of administration. (4) The department of workforce development. Prohibits, with some exceptions, a state educational institution (institution) from regulating the possession or transportation of firearms, ammunition, or firearm accessories in particular places. Allows a person to bring an action against an institution if the person is adversely affected by certain rules concerning firearms."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1170"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Lucas",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Public Policy",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Policy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Public Policy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jim Lucas",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jim Lucas\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1170/HB1170.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1170.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1170.01.INTR/HB1170.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1170",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1170",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

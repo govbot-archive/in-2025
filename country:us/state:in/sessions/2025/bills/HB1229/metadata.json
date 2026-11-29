@@ -1,0 +1,154 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1229",
+  "title": "Local government finance.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Local Government Finance (DLGF)",
+    "FINANCIAL SERVICES; Bonds (Non-Judicial)",
+    "LOCAL ELECTED OFFICIALS; Assessors",
+    "LOCAL GOVERNMENT; Generally",
+    "TAXES; Generally",
+    "TAXES; Property Taxes"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Abolishes the assessment of tangible property after December 31, 2025, and the imposition of property taxes after December 31, 2026. Provides that a political subdivision may not issue any new bonds, notes, or warrants, or enter into any leases or obligations to be paid from property tax revenue, or that include a pledge to levy property taxes if other funds are insufficient. Provides that: (1) no property tax increment financing district or allocation area may be established, amended, or renewed; and (2) no bonds, leases, or other obligations may be issued, entered into, or extended for a property tax increment financing district or allocation area. Provides that a school corporation may impose an annual fee to replace the loss of revenue previously collected by the school corporation from the imposition of an operating referendum tax levy or school safety referendum tax levy. Prescribes procedures for the fixing and reviewing of a political subdivision's budget. Prohibits the imposition of new levies for controlled projects, operating referenda, and school safety referenda. Abolishes the offices of county assessor and township assessor. Extends the sales and use tax application to transactions involving services, except for health or mental health services (including insurance premiums for policies covering these services) and services provided for charitable tax exempt purposes. Establishes the local revenue sharing fund (fund) into which revenue from the portion of revenue from the extended sales and use tax is to be deposited. Requires the state comptroller to distribute to taxing units the portion of all the state sales and use tax revenue attributable to services from the fund. Continually appropriates money from the fund. Requires the legislative services agency to prepare legislation for introduction in the 2026 regular session of the general assembly to make appropriate required changes in statutes. Makes corresponding changes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1229"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Prescott",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Coauthored by Representative Haggard",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Payne added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.D. Prescott",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"J.D. Prescott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Craig Haggard",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Craig Haggard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zach Payne",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zach Payne\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1229/HB1229.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1229.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1229.01.INTR/HB1229.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1229",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1229",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

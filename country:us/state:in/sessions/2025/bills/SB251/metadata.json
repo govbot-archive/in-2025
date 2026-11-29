@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB 251",
+  "title": "Indiana economic development corporation.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Economic Development Corporation (IEDC)",
+    "BOARDS, COMMISSIONS, AND COUNCILS; Generally",
+    "COUNTY GOVERNMENT",
+    "ECONOMIC DEVELOPMENT",
+    "ENVIRONMENT; Water Pollution",
+    "LOCAL GOVERNMENT; Generally",
+    "STATE ELECTED OFFICIALS; Governor",
+    "STATE GOVERNMENT; Buildings, Facilities, and Properties",
+    "STATE GOVERNMENT; Contracts, Procurements, and Purchases",
+    "UTILITIES; Generally",
+    "UTILITIES; Water"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that the governor may convene meetings with individuals from certain state agencies to work toward communicating a single, strategic economic development plan for the state. Provides that the state board of accounts shall act as the economic development ombudsman (ombudsman) for the Indiana economic development corporation (IEDC) and a nonprofit subsidiary of the IEDC (nonprofit subsidiary). Requires the state board of accounts to designate an individual to serve as the ombudsman. Sets forth the ombudsman's duties, including the recommendation of policies to the general assembly concerning economic development and transparency matters. Provides that the ombudsman (subject to the state examiner's approval) may employ or contract with assistants necessary to assist the ombudsman in carrying out the ombudsman's duties. Establishes circumstances under which the ombudsman is required to adopt a budget before the ombudsman's costs, including the costs of any assistants, in carrying out the ombudsman's duties are paid from appropriations made to the IEDC and when the ombudsman may bill the IEDC for those costs without using the budget procedure added by the bill. Provides for appointment to the board of the IEDC of two nonvoting, advisory members who are members of the general assembly. Requires the IEDC, before purchasing land that exceeds 100 acres in a county, to first give notice to the county or municipality, or both, in which the land is located not later than 30 days before the closing date for the purchase. Requires the IEDC to establish a dashboard that includes longitudinal representations of certain economic development data derived from elements required to be included in the economic incentives and compliance report. Requires the IEDC to analyze the potential impact of a proposed economic development investment on the costs to provide the following utility services to ratepayers: (1) Water. (2) Wastewater. (3) Electricity. (4) Natural gas. Specifies that in performing the analysis, the IEDC must consider each of the following: (1) The existing utility infrastructure available to serve the project. (2) Any new utility infrastructure needed to serve the project. (3) Water resource availability for the project. Provides that if a proposed economic development investment is projected to negatively impact ratepayers, the IEDC is required to develop and implement a mitigation plan. Allows the IEDC to consult with certain state agencies, utilities providing utility services to the project area, local units of government, and consumer and ratepayer advocates in performing the analysis and mitigation requirements added by the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-sb251"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Deery",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Commerce and Technology",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Commerce and Technology",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Commerce and Technology\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Spencer Deery",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Spencer Deery\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0251/SB0251.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0251.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/SB0251.01.INTR/SB0251.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/251",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/sb0251",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

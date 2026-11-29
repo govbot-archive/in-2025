@@ -1,0 +1,136 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1084",
+  "title": "Real estate land contracts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Financial Institutions (DFI)",
+    "CIVIL LAW AND PROCEDURE; Contracts and Legal Documents",
+    "COURTS; Probate Court and Proceedings",
+    "COURTS; Trial Courts",
+    "PROPERTY; Real Estate",
+    "STATE ELECTED OFFICIALS; Attorney General"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Defines \"principal dwelling land contract\" (contract) as a land contract for the sale of real property: (1) designed for the occupancy of one to two families; and (2) that is or will be occupied by the buyer as the buyer's principal dwelling. Provides that a buyer who has completed the buyer's obligations under the contract is entitled to the homestead deduction regardless of whether the seller has conveyed title. Provides that the seller under a contract must provide the buyer with certain information concerning any liens that encumber the property 10 days before the contract is executed. Sets forth disclosures that must be included in a contract. Requires all preexisting liens on the property to be satisfied by the seller by the end of the contract term. Provides that a contract must permit a buyer to pay the balance owed and receive the deed at any time. Prohibits prepayment penalties or additional charges for an early payoff. Provides a three day cancellation period for both the buyer and seller. Allows the seller and the buyer to transfer their respective interests in the contract to other parties, subject to certain conditions. Requires the seller to provide the buyer with an annual statement of account. Sets forth certain rights and responsibilities of the parties upon default by either the buyer or the seller. Sets forth acts and omissions constituting violations and establishes remedies for these violations. Provides that a violation of these provisions constitutes an incurable deceptive act that is actionable by the attorney general under the deceptive consumer sales act. Authorizes the attorney general, in consultation with the department of financial institutions, to adopt rules to implement these provisions. Requires that the executed contract or a memorandum of land contract be notarized."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1084"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Moed",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Representative Pierce K added as coauthor",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Justin Moed",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Justin Moed\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kyle Pierce",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kyle Pierce\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1084/HB1084.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1084.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1084.01.INTR/HB1084.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1084",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1084",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

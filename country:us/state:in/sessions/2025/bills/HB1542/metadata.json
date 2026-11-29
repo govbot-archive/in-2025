@@ -1,0 +1,157 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1542",
+  "title": "Sale of kratom consumable products.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Agriculture (ISDA)",
+    "AGRICULTURE; Horticulture",
+    "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+    "CRIMINAL LAW AND PROCEDURE; Illicit Drugs, Substances, and Alcohol Offenses",
+    "TRADE REGULATIONS; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides for regulation of the sale of kratom consumable products as follows: (1) Provides that a person must register with the Indiana state department of agriculture (department) in order to manufacture, distribute, or sell a kratom consumable product in Indiana. (2) Provides restrictions on the content of specified substances in a kratom consumable product (content restrictions), and provides for: (A) both civil and criminal penalties for violations; and (B) defenses to imposition of a penalty for a violation. (3) Prohibits the knowing or negligent sale of a kratom consumable product: (A) to an individual less than 21 years of age; (B) without verifying the age of the purchaser under specified conditions; (C) that violates the content restrictions; or (D) through specified retail displays or locations; and provides for civil penalties, and defenses to the imposition of a civil penalty, for violations. (4) Prohibits: (A) a person from knowingly or negligently providing a kratom consumable product to a person less than 21 years of age; (B) a person less than 21 years of age from knowingly or intentionally possessing, purchasing, or attempting to purchase a kratom consumable product; (C) an individual from knowingly or intentionally obtaining or attempting to obtain a kratom consumable product using fraudulent or altered proof of the individual's age or identity; and (D) an individual from knowingly or intentionally allowing another person to use the individual's identification for the purpose of assisting the other person in unlawfully obtaining a kratom consumable product; and provides for criminal penalties for a violation. (5) Requires: (A) a manufacturer of a kratom consumable product; and (B) under specified circumstances, a distributor of a kratom consumable product; to have samples of the a kratom consumable product tested for compliance with the content restrictions, and provides for civil penalties for a violation. (6) Imposes requirements regarding labeling, packaging, and marketing of kratom consumable products, and provides for civil penalties for a violation. (7) Requires a person that sells a kratom consumable product in Indiana to provide notice to the department of each variety of kratom consumable product sold by the person in Indiana. Creates the kratom regulation fund for the purpose of funding enforcement of regulations regarding kratom consumable products and provides that: (1) civil penalties collected for violations of regulations regarding kratom consumable products; and (2) registration fees for manufacturers, distributors, and sellers of kratom consumable products; are deposited in the fund. Makes an appropriation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1542"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representative Lindauer",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Morris",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Commerce, Small Business and Economic Development",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Commerce, Small Business and Economic Development",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Commerce, Small Business and Economic Development\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Robert Morris",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Robert Morris\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shane Lindauer",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shane Lindauer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1542/HB1542.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Committee Amendment: HB1542.01.INTR.AMH04",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/bills/hb1542/versions/hb1542.01.intr/amendments/HB1542.01.INTR.AMH04?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1542.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1542.01.INTR/HB1542.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note: HB1542.01.INTR.FN002",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1542.01.INTR/HB1542.01.INTR.FN002?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1542",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1542",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}

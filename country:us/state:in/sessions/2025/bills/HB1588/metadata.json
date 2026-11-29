@@ -1,0 +1,118 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB 1588",
+  "title": "Long term care savings accounts.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Economic Development Corporation (IEDC)",
+    "AGENCIES; Finance Authority (IFA)",
+    "GENERAL ASSEMBLY; Budget and Appropriations",
+    "HEALTH CARE FACILITIES; Long Term Care Facilities",
+    "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+    "TAXES; Credits"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Establishes the primary care access revolving fund (fund) for the purpose of making loans to primary care medical practices in Indiana. Specifies the purposes for which money in the fund may be loaned. Provides that the Indiana finance authority shall administer the fund. Requires the Indiana economic development corporation (IEDC) to transfer $15,000,000 to the fund from the amount appropriated to the IEDC by the general assembly in the 2025-2026 state fiscal year. Increases the employee threshold for purposes of eligibility for the health reimbursement arrangement income tax credit. Increases the maximum amount of tax credits that may be granted in a year. Specifies the procedure for claiming the credit. Allows an employer to establish a long term care savings account program that allows an employee to save with favorable tax treatment for services required when the employee's or the employee's dependents' functional capacities become chronically impaired due to advanced age or other circumstances. Expands the physician practice ownership tax credit (tax credit) against state tax liability to practicing physicians (instead of only primary care physicians) who have an ownership interest in a physician practice and meet other eligibility criteria. Requires a taxpayer claiming the tax credit to certify that each physician with an ownership interest provides health care services to patients. Provides that the total amount of tax credits awarded in a state fiscal year may not exceed $20,000,000."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2025-hb1588"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Barrett",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Ways and Means",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:24:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brad Barrett",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brad Barrett\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1588/HB1588.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1588.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2025/fiscal-notes/HB1588.01.INTR/HB1588.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1588",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2025/bills/hb1588",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:24:34Z"
+  }
+}
