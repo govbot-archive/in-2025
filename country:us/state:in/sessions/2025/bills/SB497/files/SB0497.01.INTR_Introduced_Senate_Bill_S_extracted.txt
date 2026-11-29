@@ -1,0 +1,1360 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 497
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 6-3-1-3.5; IC 6-3.1-42.
+Synopsis: Tax credit for newborn children. Amends the definition of
+adjusted gross income to remove the additional dependent child
+exemption of $1,500 in the first taxable year in which an allowed child
+is claimed. Establishes a refundable tax credit for newborn children,
+which an eligible taxpayer may claim only in the first taxable year in
+which a particular newborn child is eligible for the exemption allowed
+under specified provisions of the Internal Revenue Code. Defines
+"eligible taxpayer". Provides that the amount of the credit is $500 per
+newborn child, or $250 per eligible newborn child in the case of a
+married individual filing a separate return. Prorates the credit in the
+case of a resident taxpayer residing in Indiana for a period of less than
+the taxpayer's entire taxable year.
+Effective: January 1, 2025 (retroactive).
+Walker G
+January 14, 2025, read first time and referred to Committee on Tax and Fiscal Policy.
+2025 IN 497—LS 6772/DI 120
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 497
+A BILL FOR AN ACT to amend the Indiana Code concerning
+taxation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 6-3-1-3.5, AS AMENDED BY P.L.9-2024,
+2 SECTION 185, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE JANUARY 1, 2025 (RETROACTIVE)]: Sec. 3.5. When
+4 used in this article, the term "adjusted gross income" shall mean the
+5 following:
+6 (a) In the case of all individuals, "adjusted gross income" (as
+7 defined in Section 62 of the Internal Revenue Code), modified as
+8 follows:
+9 (1) Subtract income that is exempt from taxation under this article
+10 by the Constitution and statutes of the United States.
+11 (2) Except as provided in subsection (c), add an amount equal to
+12 any deduction or deductions allowed or allowable pursuant to
+13 Section 62 of the Internal Revenue Code for taxes based on or
+14 measured by income and levied at the state level by any state of
+15 the United States.
+16 (3) Subtract one thousand dollars ($1,000), or in the case of a
+17 joint return filed by a husband and wife, subtract for each spouse
+2025 IN 497—LS 6772/DI 120
+
+2
+1 one thousand dollars ($1,000).
+2 (4) Subtract one thousand dollars ($1,000) for:
+3 (A) each of the exemptions provided by Section 151(c) of the
+4 Internal Revenue Code (as effective January 1, 2017);
+5 (B) each additional amount allowable under Section 63(f) of
+6 the Internal Revenue Code; and
+7 (C) the spouse of the taxpayer if a separate return is made by
+8 the taxpayer and if the spouse, for the calendar year in which
+9 the taxable year of the taxpayer begins, has no gross income
+10 and is not the dependent of another taxpayer.
+11 (5) Subtract each of the following:
+12 (A) One thousand five hundred dollars ($1,500) for each of the
+13 exemptions allowed under Section 151(c)(1)(B) of the Internal
+14 Revenue Code (as effective January 1, 2004). except that in
+15 the first taxable year in which a particular exemption is
+16 allowed under Section 151(c)(1)(B) of the Internal Revenue
+17 Code (as effective January 1, 2004), subtract three thousand
+18 dollars ($3,000) for that exemption.
+19 (B) One thousand five hundred dollars ($1,500) for each
+20 exemption allowed under Section 151(c) of the Internal
+21 Revenue Code (as effective January 1, 2017) for an individual:
+22 (i) who is less than nineteen (19) years of age or is a
+23 full-time student who is less than twenty-four (24) years of
+24 age;
+25 (ii) for whom the taxpayer is the legal guardian; and
+26 (iii) for whom the taxpayer does not claim an exemption
+27 under clause (A).
+28 (C) Five hundred dollars ($500) for each additional amount
+29 allowable under Section 63(f)(1) of the Internal Revenue Code
+30 if the federal adjusted gross income of the taxpayer, or the
+31 taxpayer and the taxpayer's spouse in the case of a joint return,
+32 is less than forty thousand dollars ($40,000). In the case of a
+33 married individual filing a separate return, the qualifying
+34 income amount in this clause is equal to twenty thousand
+35 dollars ($20,000).
+36 (D) Three thousand dollars ($3,000) for each exemption
+37 allowed under Section 151(c) of the Internal Revenue Code (as
+38 effective January 1, 2017) for an individual who is:
+39 (i) an adopted child of the taxpayer; and
+40 (ii) less than nineteen (19) years of age or is a full-time
+41 student who is less than twenty-four (24) years of age.
+42 This amount is in addition to any amount subtracted under
+2025 IN 497—LS 6772/DI 120
+
+3
+1 clause (A) or (B).
+2 This amount is in addition to the amount subtracted under
+3 subdivision (4).
+4 (6) Subtract any amounts included in federal adjusted gross
+5 income under Section 111 of the Internal Revenue Code as a
+6 recovery of items previously deducted as an itemized deduction
+7 from adjusted gross income.
+8 (7) Subtract any amounts included in federal adjusted gross
+9 income under the Internal Revenue Code which amounts were
+10 received by the individual as supplemental railroad retirement
+11 annuities under 45 U.S.C. 231 and which are not deductible under
+12 subdivision (1).
+13 (8) Subtract an amount equal to the amount of federal Social
+14 Security and Railroad Retirement benefits included in a taxpayer's
+15 federal gross income by Section 86 of the Internal Revenue Code.
+16 (9) In the case of a nonresident taxpayer or a resident taxpayer
+17 residing in Indiana for a period of less than the taxpayer's entire
+18 taxable year, the total amount of the deductions allowed pursuant
+19 to subdivisions (3), (4), and (5) shall be reduced to an amount
+20 which bears the same ratio to the total as the taxpayer's income
+21 taxable in Indiana bears to the taxpayer's total income.
+22 (10) In the case of an individual who is a recipient of assistance
+23 under IC 12-10-6-1, IC 12-10-6-2.1, IC 12-15-2-2, or IC 12-15-7,
+24 subtract an amount equal to that portion of the individual's
+25 adjusted gross income with respect to which the individual is not
+26 allowed under federal law to retain an amount to pay state and
+27 local income taxes.
+28 (11) In the case of an eligible individual, subtract the amount of
+29 a Holocaust victim's settlement payment included in the
+30 individual's federal adjusted gross income.
+31 (12) Subtract an amount equal to the portion of any premiums
+32 paid during the taxable year by the taxpayer for a qualified long
+33 term care policy (as defined in IC 12-15-39.6-5) for the taxpayer
+34 or the taxpayer's spouse if the taxpayer and the taxpayer's spouse
+35 file a joint income tax return or the taxpayer is otherwise entitled
+36 to a deduction under this subdivision for the taxpayer's spouse, or
+37 both.
+38 (13) Subtract an amount equal to the lesser of:
+39 (A) two thousand five hundred dollars ($2,500), or one
+40 thousand two hundred fifty dollars ($1,250) in the case of a
+41 married individual filing a separate return; or
+42 (B) the amount of property taxes that are paid during the
+2025 IN 497—LS 6772/DI 120
+
+4
+1 taxable year in Indiana by the individual on the individual's
+2 principal place of residence.
+3 (14) Subtract an amount equal to the amount of a September 11
+4 terrorist attack settlement payment included in the individual's
+5 federal adjusted gross income.
+6 (15) Add or subtract the amount necessary to make the adjusted
+7 gross income of any taxpayer that owns property for which bonus
+8 depreciation was allowed in the current taxable year or in an
+9 earlier taxable year equal to the amount of adjusted gross income
+10 that would have been computed had an election not been made
+11 under Section 168(k) of the Internal Revenue Code to apply bonus
+12 depreciation to the property in the year that it was placed in
+13 service.
+14 (16) Add an amount equal to any deduction allowed under
+15 Section 172 of the Internal Revenue Code (concerning net
+16 operating losses).
+17 (17) Add or subtract the amount necessary to make the adjusted
+18 gross income of any taxpayer that placed Section 179 property (as
+19 defined in Section 179 of the Internal Revenue Code) in service
+20 in the current taxable year or in an earlier taxable year equal to
+21 the amount of adjusted gross income that would have been
+22 computed had an election for federal income tax purposes not
+23 been made for the year in which the property was placed in
+24 service to take deductions under Section 179 of the Internal
+25 Revenue Code in a total amount exceeding the sum of:
+26 (A) twenty-five thousand dollars ($25,000) to the extent
+27 deductions under Section 179 of the Internal Revenue Code
+28 were not elected as provided in clause (B); and
+29 (B) for taxable years beginning after December 31, 2017, the
+30 deductions elected under Section 179 of the Internal Revenue
+31 Code on property acquired in an exchange if:
+32 (i) the exchange would have been eligible for
+33 nonrecognition of gain or loss under Section 1031 of the
+34 Internal Revenue Code in effect on January 1, 2017;
+35 (ii) the exchange is not eligible for nonrecognition of gain or
+36 loss under Section 1031 of the Internal Revenue Code; and
+37 (iii) the taxpayer made an election to take deductions under
+38 Section 179 of the Internal Revenue Code with regard to the
+39 acquired property in the year that the property was placed
+40 into service.
+41 The amount of deductions allowable for an item of property
+42 under this clause may not exceed the amount of adjusted gross
+2025 IN 497—LS 6772/DI 120
+
+5
+1 income realized on the property that would have been deferred
+2 under the Internal Revenue Code in effect on January 1, 2017.
+3 (18) Subtract an amount equal to the amount of the taxpayer's
+4 qualified military income that was not excluded from the
+5 taxpayer's gross income for federal income tax purposes under
+6 Section 112 of the Internal Revenue Code.
+7 (19) Subtract income that is:
+8 (A) exempt from taxation under IC 6-3-2-21.7 (certain income
+9 derived from patents); and
+10 (B) included in the individual's federal adjusted gross income
+11 under the Internal Revenue Code.
+12 (20) Add an amount equal to any income not included in gross
+13 income as a result of the deferral of income arising from business
+14 indebtedness discharged in connection with the reacquisition after
+15 December 31, 2008, and before January 1, 2011, of an applicable
+16 debt instrument, as provided in Section 108(i) of the Internal
+17 Revenue Code. Subtract the amount necessary from the adjusted
+18 gross income of any taxpayer that added an amount to adjusted
+19 gross income in a previous year to offset the amount included in
+20 federal gross income as a result of the deferral of income arising
+21 from business indebtedness discharged in connection with the
+22 reacquisition after December 31, 2008, and before January 1,
+23 2011, of an applicable debt instrument, as provided in Section
+24 108(i) of the Internal Revenue Code.
+25 (21) Add the amount excluded from federal gross income under
+26 Section 103 of the Internal Revenue Code for interest received on
+27 an obligation of a state other than Indiana, or a political
+28 subdivision of such a state, that is acquired by the taxpayer after
+29 December 31, 2011. For purposes of this subdivision:
+30 (A) if the taxpayer receives interest from a pass through entity,
+31 a regulated investment company, a hedge fund, or similar
+32 arrangement, the taxpayer will be considered to have acquired
+33 the obligation on the date the entity acquired the obligation;
+34 (B) if ownership of the obligation occurs by means other than
+35 a purchase, the date of acquisition of the obligation shall be
+36 the date ownership of the obligation was transferred, except to
+37 the extent provided in clause (A), and if a portion of the
+38 obligation is acquired on multiple dates, the date of acquisition
+39 shall be considered separately for each portion of the
+40 obligation; and
+41 (C) if ownership of the obligation occurred as the result of a
+42 refinancing of another obligation, the acquisition date shall be
+2025 IN 497—LS 6772/DI 120
+
+6
+1 the date on which the obligation was refinanced.
+2 (22) Subtract an amount as described in Section 1341(a)(2) of the
+3 Internal Revenue Code to the extent, if any, that the amount was
+4 previously included in the taxpayer's adjusted gross income for a
+5 prior taxable year.
+6 (23) For taxable years beginning after December 25, 2016, add an
+7 amount equal to the deduction for deferred foreign income that
+8 was claimed by the taxpayer for the taxable year under Section
+9 965(c) of the Internal Revenue Code.
+10 (24) Subtract any interest expense paid or accrued in the current
+11 taxable year but not deducted as a result of the limitation imposed
+12 under Section 163(j)(1) of the Internal Revenue Code. Add any
+13 interest expense paid or accrued in a previous taxable year but
+14 allowed as a deduction under Section 163 of the Internal Revenue
+15 Code in the current taxable year. For purposes of this subdivision,
+16 an interest expense is considered paid or accrued only in the first
+17 taxable year the deduction would have been allowable under
+18 Section 163 of the Internal Revenue Code if the limitation under
+19 Section 163(j)(1) of the Internal Revenue Code did not exist.
+20 (25) Subtract the amount that would have been excluded from
+21 gross income but for the enactment of Section 118(b)(2) of the
+22 Internal Revenue Code for taxable years ending after December
+23 22, 2017.
+24 (26) For taxable years beginning after December 31, 2019, and
+25 before January 1, 2021, add an amount of the deduction claimed
+26 under Section 62(a)(22) of the Internal Revenue Code.
+27 (27) For taxable years beginning after December 31, 2019, for
+28 payments made by an employer under an education assistance
+29 program after March 27, 2020:
+30 (A) add the amount of payments by an employer that are
+31 excluded from the taxpayer's federal gross income under
+32 Section 127(c)(1)(B) of the Internal Revenue Code; and
+33 (B) deduct the interest allowable under Section 221 of the
+34 Internal Revenue Code, if the disallowance under Section
+35 221(e)(1) of the Internal Revenue Code did not apply to the
+36 payments described in clause (A). For purposes of applying
+37 Section 221(b) of the Internal Revenue Code to the amount
+38 allowable under this clause, the amount under clause (A) shall
+39 not be added to adjusted gross income.
+40 (28) Add an amount equal to the remainder of:
+41 (A) the amount allowable as a deduction under Section 274(n)
+42 of the Internal Revenue Code; minus
+2025 IN 497—LS 6772/DI 120
+
+7
+1 (B) the amount otherwise allowable as a deduction under
+2 Section 274(n) of the Internal Revenue Code, if Section
+3 274(n)(2)(D) of the Internal Revenue Code was not in effect
+4 for amounts paid or incurred after December 31, 2020.
+5 (29) For taxable years beginning after December 31, 2017, and
+6 before January 1, 2021, add an amount equal to the excess
+7 business loss of the taxpayer as defined in Section 461(l)(3) of the
+8 Internal Revenue Code. In addition:
+9 (A) If a taxpayer has an excess business loss under this
+10 subdivision and also has modifications under subdivisions (15)
+11 and (17) for property placed in service during the taxable year,
+12 the taxpayer shall treat a portion of the taxable year
+13 modifications for that property as occurring in the taxable year
+14 the property is placed in service and a portion of the
+15 modifications as occurring in the immediately following
+16 taxable year.
+17 (B) The portion of the modifications under subdivisions (15)
+18 and (17) for property placed in service during the taxable year
+19 treated as occurring in the taxable year in which the property
+20 is placed in service equals:
+21 (i) the modification for the property otherwise determined
+22 under this section; minus
+23 (ii) the excess business loss disallowed under this
+24 subdivision;
+25 but not less than zero (0).
+26 (C) The portion of the modifications under subdivisions (15)
+27 and (17) for property placed in service during the taxable year
+28 treated as occurring in the taxable year immediately following
+29 the taxable year in which the property is placed in service
+30 equals the modification for the property otherwise determined
+31 under this section minus the amount in clause (B).
+32 (D) Any reallocation of modifications between taxable years
+33 under clauses (B) and (C) shall be first allocated to the
+34 modification under subdivision (15), then to the modification
+35 under subdivision (17).
+36 (30) Add an amount equal to the amount excluded from federal
+37 gross income under Section 108(f)(5) of the Internal Revenue
+38 Code. For purposes of this subdivision:
+39 (A) if an amount excluded under Section 108(f)(5) of the
+40 Internal Revenue Code would be excludible under Section
+41 108(a)(1)(B) of the Internal Revenue Code, the exclusion
+42 under Section 108(a)(1)(B) of the Internal Revenue Code shall
+2025 IN 497—LS 6772/DI 120
+
+8
+1 take precedence; and
+2 (B) if an amount would have been excludible under Section
+3 108(f)(5) of the Internal Revenue Code as in effect on January
+4 1, 2020, the amount is not required to be added back under this
+5 subdivision.
+6 (31) For taxable years ending after March 12, 2020, subtract an
+7 amount equal to the deduction disallowed pursuant to:
+8 (A) Section 2301(e) of the CARES Act (Public Law 116-136),
+9 as modified by Sections 206 and 207 of the Taxpayer Certainty
+10 and Disaster Relief Tax Act (Division EE of Public Law
+11 116-260); and
+12 (B) Section 3134(e) of the Internal Revenue Code.
+13 (32) Subtract the amount of an ESA annual grant amount and, as
+14 applicable, a CSA annual grant amount distributed to a taxpayer's
+15 Indiana education scholarship account under IC 20-51.4 that is
+16 used for an ESA or CSA qualified expense (as defined in
+17 IC 20-51.4-2) or to an Indiana enrichment scholarship account
+18 under IC 20-52 that is used for qualified expenses (as defined in
+19 IC 20-52-2-6), to the extent the distribution used for the qualified
+20 expense is included in the taxpayer's federal adjusted gross
+21 income under the Internal Revenue Code.
+22 (33) For taxable years beginning after December 31, 2019, and
+23 before January 1, 2021, add an amount equal to the amount of
+24 unemployment compensation excluded from federal gross income
+25 under Section 85(c) of the Internal Revenue Code.
+26 (34) For taxable years beginning after December 31, 2022,
+27 subtract an amount equal to the deduction disallowed under
+28 Section 280C(h) of the Internal Revenue Code.
+29 (35) For taxable years beginning after December 31, 2021, add or
+30 subtract amounts related to specified research or experimental
+31 procedures as required under IC 6-3-2-29.
+32 (36) Subtract any other amounts the taxpayer is entitled to deduct
+33 under IC 6-3-2.
+34 (37) Subtract the amount of a CSA annual grant amount
+35 distributed to a taxpayer's career scholarship account under
+36 IC 20-51.4-4.5 that is used for a CSA qualified expense (as
+37 defined in IC 20-51.4-2-3.8), to the extent the distribution used
+38 for the CSA qualified expense is included in the taxpayer's federal
+39 adjusted gross income under the Internal Revenue Code.
+40 (b) In the case of corporations, the same as "taxable income" (as
+41 defined in Section 63 of the Internal Revenue Code) adjusted as
+42 follows:
+2025 IN 497—LS 6772/DI 120
+
+9
+1 (1) Subtract income that is exempt from taxation under this article
+2 by the Constitution and statutes of the United States.
+3 (2) Add an amount equal to any deduction or deductions allowed
+4 or allowable pursuant to Section 170 of the Internal Revenue
+5 Code (concerning charitable contributions).
+6 (3) Except as provided in subsection (c), add an amount equal to
+7 any deduction or deductions allowed or allowable pursuant to
+8 Section 63 of the Internal Revenue Code for taxes based on or
+9 measured by income and levied at the state level by any state of
+10 the United States.
+11 (4) Subtract an amount equal to the amount included in the
+12 corporation's taxable income under Section 78 of the Internal
+13 Revenue Code (concerning foreign tax credits).
+14 (5) Add or subtract the amount necessary to make the adjusted
+15 gross income of any taxpayer that owns property for which bonus
+16 depreciation was allowed in the current taxable year or in an
+17 earlier taxable year equal to the amount of adjusted gross income
+18 that would have been computed had an election not been made
+19 under Section 168(k) of the Internal Revenue Code to apply bonus
+20 depreciation to the property in the year that it was placed in
+21 service.
+22 (6) Add an amount equal to any deduction allowed under Section
+23 172 of the Internal Revenue Code (concerning net operating
+24 losses).
+25 (7) Add or subtract the amount necessary to make the adjusted
+26 gross income of any taxpayer that placed Section 179 property (as
+27 defined in Section 179 of the Internal Revenue Code) in service
+28 in the current taxable year or in an earlier taxable year equal to
+29 the amount of adjusted gross income that would have been
+30 computed had an election for federal income tax purposes not
+31 been made for the year in which the property was placed in
+32 service to take deductions under Section 179 of the Internal
+33 Revenue Code in a total amount exceeding the sum of:
+34 (A) twenty-five thousand dollars ($25,000) to the extent
+35 deductions under Section 179 of the Internal Revenue Code
+36 were not elected as provided in clause (B); and
+37 (B) for taxable years beginning after December 31, 2017, the
+38 deductions elected under Section 179 of the Internal Revenue
+39 Code on property acquired in an exchange if:
+40 (i) the exchange would have been eligible for
+41 nonrecognition of gain or loss under Section 1031 of the
+42 Internal Revenue Code in effect on January 1, 2017;
+2025 IN 497—LS 6772/DI 120
+
+10
+1 (ii) the exchange is not eligible for nonrecognition of gain or
+2 loss under Section 1031 of the Internal Revenue Code; and
+3 (iii) the taxpayer made an election to take deductions under
+4 Section 179 of the Internal Revenue Code with regard to the
+5 acquired property in the year that the property was placed
+6 into service.
+7 The amount of deductions allowable for an item of property
+8 under this clause may not exceed the amount of adjusted gross
+9 income realized on the property that would have been deferred
+10 under the Internal Revenue Code in effect on January 1, 2017.
+11 (8) Add to the extent required by IC 6-3-2-20:
+12 (A) the amount of intangible expenses (as defined in
+13 IC 6-3-2-20) for the taxable year that reduced the corporation's
+14 taxable income (as defined in Section 63 of the Internal
+15 Revenue Code) for federal income tax purposes; and
+16 (B) any directly related interest expenses (as defined in
+17 IC 6-3-2-20) that reduced the corporation's adjusted gross
+18 income (determined without regard to this subdivision). For
+19 purposes of this clause, any directly related interest expense
+20 that constitutes business interest within the meaning of Section
+21 163(j) of the Internal Revenue Code shall be considered to
+22 have reduced the taxpayer's federal taxable income only in the
+23 first taxable year in which the deduction otherwise would have
+24 been allowable under Section 163 of the Internal Revenue
+25 Code if the limitation under Section 163(j)(1) of the Internal
+26 Revenue Code did not exist.
+27 (9) Add an amount equal to any deduction for dividends paid (as
+28 defined in Section 561 of the Internal Revenue Code) to
+29 shareholders of a captive real estate investment trust (as defined
+30 in section 34.5 of this chapter).
+31 (10) Subtract income that is:
+32 (A) exempt from taxation under IC 6-3-2-21.7 (certain income
+33 derived from patents); and
+34 (B) included in the corporation's taxable income under the
+35 Internal Revenue Code.
+36 (11) Add an amount equal to any income not included in gross
+37 income as a result of the deferral of income arising from business
+38 indebtedness discharged in connection with the reacquisition after
+39 December 31, 2008, and before January 1, 2011, of an applicable
+40 debt instrument, as provided in Section 108(i) of the Internal
+41 Revenue Code. Subtract from the adjusted gross income of any
+42 taxpayer that added an amount to adjusted gross income in a
+2025 IN 497—LS 6772/DI 120
+
+11
+1 previous year the amount necessary to offset the amount included
+2 in federal gross income as a result of the deferral of income
+3 arising from business indebtedness discharged in connection with
+4 the reacquisition after December 31, 2008, and before January 1,
+5 2011, of an applicable debt instrument, as provided in Section
+6 108(i) of the Internal Revenue Code.
+7 (12) Add the amount excluded from federal gross income under
+8 Section 103 of the Internal Revenue Code for interest received on
+9 an obligation of a state other than Indiana, or a political
+10 subdivision of such a state, that is acquired by the taxpayer after
+11 December 31, 2011. For purposes of this subdivision:
+12 (A) if the taxpayer receives interest from a pass through entity,
+13 a regulated investment company, a hedge fund, or similar
+14 arrangement, the taxpayer will be considered to have acquired
+15 the obligation on the date the entity acquired the obligation;
+16 (B) if ownership of the obligation occurs by means other than
+17 a purchase, the date of acquisition of the obligation shall be
+18 the date ownership of the obligation was transferred, except to
+19 the extent provided in clause (A), and if a portion of the
+20 obligation is acquired on multiple dates, the date of acquisition
+21 shall be considered separately for each portion of the
+22 obligation; and
+23 (C) if ownership of the obligation occurred as the result of a
+24 refinancing of another obligation, the acquisition date shall be
+25 the date on which the obligation was refinanced.
+26 (13) For taxable years beginning after December 25, 2016:
+27 (A) for a corporation other than a real estate investment trust,
+28 add:
+29 (i) an amount equal to the amount reported by the taxpayer
+30 on IRC 965 Transition Tax Statement, line 1; or
+31 (ii) if the taxpayer deducted an amount under Section 965(c)
+32 of the Internal Revenue Code in determining the taxpayer's
+33 taxable income for purposes of the federal income tax, the
+34 amount deducted under Section 965(c) of the Internal
+35 Revenue Code; and
+36 (B) for a real estate investment trust, add an amount equal to
+37 the deduction for deferred foreign income that was claimed by
+38 the taxpayer for the taxable year under Section 965(c) of the
+39 Internal Revenue Code, but only to the extent that the taxpayer
+40 included income pursuant to Section 965 of the Internal
+41 Revenue Code in its taxable income for federal income tax
+42 purposes or is required to add back dividends paid under
+2025 IN 497—LS 6772/DI 120
+
+12
+1 subdivision (9).
+2 (14) Add an amount equal to the deduction that was claimed by
+3 the taxpayer for the taxable year under Section 250(a)(1)(B) of the
+4 Internal Revenue Code (attributable to global intangible
+5 low-taxed income). The taxpayer shall separately specify the
+6 amount of the reduction under Section 250(a)(1)(B)(i) of the
+7 Internal Revenue Code and under Section 250(a)(1)(B)(ii) of the
+8 Internal Revenue Code.
+9 (15) Subtract any interest expense paid or accrued in the current
+10 taxable year but not deducted as a result of the limitation imposed
+11 under Section 163(j)(1) of the Internal Revenue Code. Add any
+12 interest expense paid or accrued in a previous taxable year but
+13 allowed as a deduction under Section 163 of the Internal Revenue
+14 Code in the current taxable year. For purposes of this subdivision,
+15 an interest expense is considered paid or accrued only in the first
+16 taxable year the deduction would have been allowable under
+17 Section 163 of the Internal Revenue Code if the limitation under
+18 Section 163(j)(1) of the Internal Revenue Code did not exist.
+19 (16) Subtract the amount that would have been excluded from
+20 gross income but for the enactment of Section 118(b)(2) of the
+21 Internal Revenue Code for taxable years ending after December
+22 22, 2017.
+23 (17) Add an amount equal to the remainder of:
+24 (A) the amount allowable as a deduction under Section 274(n)
+25 of the Internal Revenue Code; minus
+26 (B) the amount otherwise allowable as a deduction under
+27 Section 274(n) of the Internal Revenue Code, if Section
+28 274(n)(2)(D) of the Internal Revenue Code was not in effect
+29 for amounts paid or incurred after December 31, 2020.
+30 (18) For taxable years ending after March 12, 2020, subtract an
+31 amount equal to the deduction disallowed pursuant to:
+32 (A) Section 2301(e) of the CARES Act (Public Law 116-136),
+33 as modified by Sections 206 and 207 of the Taxpayer Certainty
+34 and Disaster Relief Tax Act (Division EE of Public Law
+35 116-260); and
+36 (B) Section 3134(e) of the Internal Revenue Code.
+37 (19) For taxable years beginning after December 31, 2022,
+38 subtract an amount equal to the deduction disallowed under
+39 Section 280C(h) of the Internal Revenue Code.
+40 (20) For taxable years beginning after December 31, 2021,
+41 subtract the amount of any:
+42 (A) federal, state, or local grant received by the taxpayer; and
+2025 IN 497—LS 6772/DI 120
+
+13
+1 (B) discharged federal, state, or local indebtedness incurred by
+2 the taxpayer;
+3 for purposes of providing or expanding access to broadband
+4 service in this state.
+5 (21) For taxable years beginning after December 31, 2021, add or
+6 subtract amounts related to specified research or experimental
+7 procedures as required under IC 6-3-2-29.
+8 (22) Add or subtract any other amounts the taxpayer is:
+9 (A) required to add or subtract; or
+10 (B) entitled to deduct;
+11 under IC 6-3-2.
+12 (c) The following apply to taxable years beginning after December
+13 31, 2018, for purposes of the add back of any deduction allowed on the
+14 taxpayer's federal income tax return for wagering taxes, as provided in
+15 subsection (a)(2) if the taxpayer is an individual or subsection (b)(3) if
+16 the taxpayer is a corporation:
+17 (1) For taxable years beginning after December 31, 2018, and
+18 before January 1, 2020, a taxpayer is required to add back under
+19 this section eighty-seven and five-tenths percent (87.5%) of any
+20 deduction allowed on the taxpayer's federal income tax return for
+21 wagering taxes.
+22 (2) For taxable years beginning after December 31, 2019, and
+23 before January 1, 2021, a taxpayer is required to add back under
+24 this section seventy-five percent (75%) of any deduction allowed
+25 on the taxpayer's federal income tax return for wagering taxes.
+26 (3) For taxable years beginning after December 31, 2020, and
+27 before January 1, 2022, a taxpayer is required to add back under
+28 this section sixty-two and five-tenths percent (62.5%) of any
+29 deduction allowed on the taxpayer's federal income tax return for
+30 wagering taxes.
+31 (4) For taxable years beginning after December 31, 2021, and
+32 before January 1, 2023, a taxpayer is required to add back under
+33 this section fifty percent (50%) of any deduction allowed on the
+34 taxpayer's federal income tax return for wagering taxes.
+35 (5) For taxable years beginning after December 31, 2022, and
+36 before January 1, 2024, a taxpayer is required to add back under
+37 this section thirty-seven and five-tenths percent (37.5%) of any
+38 deduction allowed on the taxpayer's federal income tax return for
+39 wagering taxes.
+40 (6) For taxable years beginning after December 31, 2023, and
+41 before January 1, 2025, a taxpayer is required to add back under
+42 this section twenty-five percent (25%) of any deduction allowed
+2025 IN 497—LS 6772/DI 120
+
+14
+1 on the taxpayer's federal income tax return for wagering taxes.
+2 (7) For taxable years beginning after December 31, 2024, and
+3 before January 1, 2026, a taxpayer is required to add back under
+4 this section twelve and five-tenths percent (12.5%) of any
+5 deduction allowed on the taxpayer's federal income tax return for
+6 wagering taxes.
+7 (8) For taxable years beginning after December 31, 2025, a
+8 taxpayer is not required to add back under this section any amount
+9 of a deduction allowed on the taxpayer's federal income tax return
+10 for wagering taxes.
+11 (d) In the case of life insurance companies (as defined in Section
+12 816(a) of the Internal Revenue Code) that are organized under Indiana
+13 law, the same as "life insurance company taxable income" (as defined
+14 in Section 801 of the Internal Revenue Code), adjusted as follows:
+15 (1) Subtract income that is exempt from taxation under this article
+16 by the Constitution and statutes of the United States.
+17 (2) Add an amount equal to any deduction allowed or allowable
+18 under Section 170 of the Internal Revenue Code (concerning
+19 charitable contributions).
+20 (3) Add an amount equal to a deduction allowed or allowable
+21 under Section 805 or Section 832(c) of the Internal Revenue Code
+22 for taxes based on or measured by income and levied at the state
+23 level by any state.
+24 (4) Subtract an amount equal to the amount included in the
+25 company's taxable income under Section 78 of the Internal
+26 Revenue Code (concerning foreign tax credits).
+27 (5) Add or subtract the amount necessary to make the adjusted
+28 gross income of any taxpayer that owns property for which bonus
+29 depreciation was allowed in the current taxable year or in an
+30 earlier taxable year equal to the amount of adjusted gross income
+31 that would have been computed had an election not been made
+32 under Section 168(k) of the Internal Revenue Code to apply bonus
+33 depreciation to the property in the year that it was placed in
+34 service.
+35 (6) Add an amount equal to any deduction allowed under Section
+36 172 of the Internal Revenue Code (concerning net operating
+37 losses).
+38 (7) Add or subtract the amount necessary to make the adjusted
+39 gross income of any taxpayer that placed Section 179 property (as
+40 defined in Section 179 of the Internal Revenue Code) in service
+41 in the current taxable year or in an earlier taxable year equal to
+42 the amount of adjusted gross income that would have been
+2025 IN 497—LS 6772/DI 120
+
+15
+1 computed had an election for federal income tax purposes not
+2 been made for the year in which the property was placed in
+3 service to take deductions under Section 179 of the Internal
+4 Revenue Code in a total amount exceeding the sum of:
+5 (A) twenty-five thousand dollars ($25,000) to the extent
+6 deductions under Section 179 of the Internal Revenue Code
+7 were not elected as provided in clause (B); and
+8 (B) for taxable years beginning after December 31, 2017, the
+9 deductions elected under Section 179 of the Internal Revenue
+10 Code on property acquired in an exchange if:
+11 (i) the exchange would have been eligible for
+12 nonrecognition of gain or loss under Section 1031 of the
+13 Internal Revenue Code in effect on January 1, 2017;
+14 (ii) the exchange is not eligible for nonrecognition of gain or
+15 loss under Section 1031 of the Internal Revenue Code; and
+16 (iii) the taxpayer made an election to take deductions under
+17 Section 179 of the Internal Revenue Code with regard to the
+18 acquired property in the year that the property was placed
+19 into service.
+20 The amount of deductions allowable for an item of property
+21 under this clause may not exceed the amount of adjusted gross
+22 income realized on the property that would have been deferred
+23 under the Internal Revenue Code in effect on January 1, 2017.
+24 (8) Subtract income that is:
+25 (A) exempt from taxation under IC 6-3-2-21.7 (certain income
+26 derived from patents); and
+27 (B) included in the insurance company's taxable income under
+28 the Internal Revenue Code.
+29 (9) Add an amount equal to any income not included in gross
+30 income as a result of the deferral of income arising from business
+31 indebtedness discharged in connection with the reacquisition after
+32 December 31, 2008, and before January 1, 2011, of an applicable
+33 debt instrument, as provided in Section 108(i) of the Internal
+34 Revenue Code. Subtract from the adjusted gross income of any
+35 taxpayer that added an amount to adjusted gross income in a
+36 previous year the amount necessary to offset the amount included
+37 in federal gross income as a result of the deferral of income
+38 arising from business indebtedness discharged in connection with
+39 the reacquisition after December 31, 2008, and before January 1,
+40 2011, of an applicable debt instrument, as provided in Section
+41 108(i) of the Internal Revenue Code.
+42 (10) Add an amount equal to any exempt insurance income under
+2025 IN 497—LS 6772/DI 120
+
+16
+1 Section 953(e) of the Internal Revenue Code that is active
+2 financing income under Subpart F of Subtitle A, Chapter 1,
+3 Subchapter N of the Internal Revenue Code.
+4 (11) Add the amount excluded from federal gross income under
+5 Section 103 of the Internal Revenue Code for interest received on
+6 an obligation of a state other than Indiana, or a political
+7 subdivision of such a state, that is acquired by the taxpayer after
+8 December 31, 2011. For purposes of this subdivision:
+9 (A) if the taxpayer receives interest from a pass through entity,
+10 a regulated investment company, a hedge fund, or similar
+11 arrangement, the taxpayer will be considered to have acquired
+12 the obligation on the date the entity acquired the obligation;
+13 (B) if ownership of the obligation occurs by means other than
+14 a purchase, the date of acquisition of the obligation shall be
+15 the date ownership of the obligation was transferred, except to
+16 the extent provided in clause (A), and if a portion of the
+17 obligation is acquired on multiple dates, the date of acquisition
+18 shall be considered separately for each portion of the
+19 obligation; and
+20 (C) if ownership of the obligation occurred as the result of a
+21 refinancing of another obligation, the acquisition date shall be
+22 the date on which the obligation was refinanced.
+23 (12) For taxable years beginning after December 25, 2016, add:
+24 (A) an amount equal to the amount reported by the taxpayer on
+25 IRC 965 Transition Tax Statement, line 1; or
+26 (B) if the taxpayer deducted an amount under Section 965(c)
+27 of the Internal Revenue Code in determining the taxpayer's
+28 taxable income for purposes of the federal income tax, the
+29 amount deducted under Section 965(c) of the Internal Revenue
+30 Code.
+31 (13) Add an amount equal to the deduction that was claimed by
+32 the taxpayer for the taxable year under Section 250(a)(1)(B) of the
+33 Internal Revenue Code (attributable to global intangible
+34 low-taxed income). The taxpayer shall separately specify the
+35 amount of the reduction under Section 250(a)(1)(B)(i) of the
+36 Internal Revenue Code and under Section 250(a)(1)(B)(ii) of the
+37 Internal Revenue Code.
+38 (14) Subtract any interest expense paid or accrued in the current
+39 taxable year but not deducted as a result of the limitation imposed
+40 under Section 163(j)(1) of the Internal Revenue Code. Add any
+41 interest expense paid or accrued in a previous taxable year but
+42 allowed as a deduction under Section 163 of the Internal Revenue
+2025 IN 497—LS 6772/DI 120
+
+17
+1 Code in the current taxable year. For purposes of this subdivision,
+2 an interest expense is considered paid or accrued only in the first
+3 taxable year the deduction would have been allowable under
+4 Section 163 of the Internal Revenue Code if the limitation under
+5 Section 163(j)(1) of the Internal Revenue Code did not exist.
+6 (15) Subtract the amount that would have been excluded from
+7 gross income but for the enactment of Section 118(b)(2) of the
+8 Internal Revenue Code for taxable years ending after December
+9 22, 2017.
+10 (16) Add an amount equal to the remainder of:
+11 (A) the amount allowable as a deduction under Section 274(n)
+12 of the Internal Revenue Code; minus
+13 (B) the amount otherwise allowable as a deduction under
+14 Section 274(n) of the Internal Revenue Code, if Section
+15 274(n)(2)(D) of the Internal Revenue Code was not in effect
+16 for amounts paid or incurred after December 31, 2020.
+17 (17) For taxable years ending after March 12, 2020, subtract an
+18 amount equal to the deduction disallowed pursuant to:
+19 (A) Section 2301(e) of the CARES Act (Public Law 116-136),
+20 as modified by Sections 206 and 207 of the Taxpayer Certainty
+21 and Disaster Relief Tax Act (Division EE of Public Law
+22 116-260); and
+23 (B) Section 3134(e) of the Internal Revenue Code.
+24 (18) For taxable years beginning after December 31, 2022,
+25 subtract an amount equal to the deduction disallowed under
+26 Section 280C(h) of the Internal Revenue Code.
+27 (19) For taxable years beginning after December 31, 2021, add or
+28 subtract amounts related to specified research or experimental
+29 procedures as required under IC 6-3-2-29.
+30 (20) Add or subtract any other amounts the taxpayer is:
+31 (A) required to add or subtract; or
+32 (B) entitled to deduct;
+33 under IC 6-3-2.
+34 (e) In the case of insurance companies subject to tax under Section
+35 831 of the Internal Revenue Code and organized under Indiana law, the
+36 same as "taxable income" (as defined in Section 832 of the Internal
+37 Revenue Code), adjusted as follows:
+38 (1) Subtract income that is exempt from taxation under this article
+39 by the Constitution and statutes of the United States.
+40 (2) Add an amount equal to any deduction allowed or allowable
+41 under Section 170 of the Internal Revenue Code (concerning
+42 charitable contributions).
+2025 IN 497—LS 6772/DI 120
+
+18
+1 (3) Add an amount equal to a deduction allowed or allowable
+2 under Section 805 or Section 832(c) of the Internal Revenue Code
+3 for taxes based on or measured by income and levied at the state
+4 level by any state.
+5 (4) Subtract an amount equal to the amount included in the
+6 company's taxable income under Section 78 of the Internal
+7 Revenue Code (concerning foreign tax credits).
+8 (5) Add or subtract the amount necessary to make the adjusted
+9 gross income of any taxpayer that owns property for which bonus
+10 depreciation was allowed in the current taxable year or in an
+11 earlier taxable year equal to the amount of adjusted gross income
+12 that would have been computed had an election not been made
+13 under Section 168(k) of the Internal Revenue Code to apply bonus
+14 depreciation to the property in the year that it was placed in
+15 service.
+16 (6) Add an amount equal to any deduction allowed under Section
+17 172 of the Internal Revenue Code (concerning net operating
+18 losses).
+19 (7) Add or subtract the amount necessary to make the adjusted
+20 gross income of any taxpayer that placed Section 179 property (as
+21 defined in Section 179 of the Internal Revenue Code) in service
+22 in the current taxable year or in an earlier taxable year equal to
+23 the amount of adjusted gross income that would have been
+24 computed had an election for federal income tax purposes not
+25 been made for the year in which the property was placed in
+26 service to take deductions under Section 179 of the Internal
+27 Revenue Code in a total amount exceeding the sum of:
+28 (A) twenty-five thousand dollars ($25,000) to the extent
+29 deductions under Section 179 of the Internal Revenue Code
+30 were not elected as provided in clause (B); and
+31 (B) for taxable years beginning after December 31, 2017, the
+32 deductions elected under Section 179 of the Internal Revenue
+33 Code on property acquired in an exchange if:
+34 (i) the exchange would have been eligible for
+35 nonrecognition of gain or loss under Section 1031 of the
+36 Internal Revenue Code in effect on January 1, 2017;
+37 (ii) the exchange is not eligible for nonrecognition of gain or
+38 loss under Section 1031 of the Internal Revenue Code; and
+39 (iii) the taxpayer made an election to take deductions under
+40 Section 179 of the Internal Revenue Code with regard to the
+41 acquired property in the year that the property was placed
+42 into service.
+2025 IN 497—LS 6772/DI 120
+
+19
+1 The amount of deductions allowable for an item of property
+2 under this clause may not exceed the amount of adjusted gross
+3 income realized on the property that would have been deferred
+4 under the Internal Revenue Code in effect on January 1, 2017.
+5 (8) Subtract income that is:
+6 (A) exempt from taxation under IC 6-3-2-21.7 (certain income
+7 derived from patents); and
+8 (B) included in the insurance company's taxable income under
+9 the Internal Revenue Code.
+10 (9) Add an amount equal to any income not included in gross
+11 income as a result of the deferral of income arising from business
+12 indebtedness discharged in connection with the reacquisition after
+13 December 31, 2008, and before January 1, 2011, of an applicable
+14 debt instrument, as provided in Section 108(i) of the Internal
+15 Revenue Code. Subtract from the adjusted gross income of any
+16 taxpayer that added an amount to adjusted gross income in a
+17 previous year the amount necessary to offset the amount included
+18 in federal gross income as a result of the deferral of income
+19 arising from business indebtedness discharged in connection with
+20 the reacquisition after December 31, 2008, and before January 1,
+21 2011, of an applicable debt instrument, as provided in Section
+22 108(i) of the Internal Revenue Code.
+23 (10) Add an amount equal to any exempt insurance income under
+24 Section 953(e) of the Internal Revenue Code that is active
+25 financing income under Subpart F of Subtitle A, Chapter 1,
+26 Subchapter N of the Internal Revenue Code.
+27 (11) Add the amount excluded from federal gross income under
+28 Section 103 of the Internal Revenue Code for interest received on
+29 an obligation of a state other than Indiana, or a political
+30 subdivision of such a state, that is acquired by the taxpayer after
+31 December 31, 2011. For purposes of this subdivision:
+32 (A) if the taxpayer receives interest from a pass through entity,
+33 a regulated investment company, a hedge fund, or similar
+34 arrangement, the taxpayer will be considered to have acquired
+35 the obligation on the date the entity acquired the obligation;
+36 (B) if ownership of the obligation occurs by means other than
+37 a purchase, the date of acquisition of the obligation shall be
+38 the date ownership of the obligation was transferred, except to
+39 the extent provided in clause (A), and if a portion of the
+40 obligation is acquired on multiple dates, the date of acquisition
+41 shall be considered separately for each portion of the
+42 obligation; and
+2025 IN 497—LS 6772/DI 120
+
+20
+1 (C) if ownership of the obligation occurred as the result of a
+2 refinancing of another obligation, the acquisition date shall be
+3 the date on which the obligation was refinanced.
+4 (12) For taxable years beginning after December 25, 2016, add:
+5 (A) an amount equal to the amount reported by the taxpayer on
+6 IRC 965 Transition Tax Statement, line 1; or
+7 (B) if the taxpayer deducted an amount under Section 965(c)
+8 of the Internal Revenue Code in determining the taxpayer's
+9 taxable income for purposes of the federal income tax, the
+10 amount deducted under Section 965(c) of the Internal Revenue
+11 Code.
+12 (13) Add an amount equal to the deduction that was claimed by
+13 the taxpayer for the taxable year under Section 250(a)(1)(B) of the
+14 Internal Revenue Code (attributable to global intangible
+15 low-taxed income). The taxpayer shall separately specify the
+16 amount of the reduction under Section 250(a)(1)(B)(i) of the
+17 Internal Revenue Code and under Section 250(a)(1)(B)(ii) of the
+18 Internal Revenue Code.
+19 (14) Subtract any interest expense paid or accrued in the current
+20 taxable year but not deducted as a result of the limitation imposed
+21 under Section 163(j)(1) of the Internal Revenue Code. Add any
+22 interest expense paid or accrued in a previous taxable year but
+23 allowed as a deduction under Section 163 of the Internal Revenue
+24 Code in the current taxable year. For purposes of this subdivision,
+25 an interest expense is considered paid or accrued only in the first
+26 taxable year the deduction would have been allowable under
+27 Section 163 of the Internal Revenue Code if the limitation under
+28 Section 163(j)(1) of the Internal Revenue Code did not exist.
+29 (15) Subtract the amount that would have been excluded from
+30 gross income but for the enactment of Section 118(b)(2) of the
+31 Internal Revenue Code for taxable years ending after December
+32 22, 2017.
+33 (16) Add an amount equal to the remainder of:
+34 (A) the amount allowable as a deduction under Section 274(n)
+35 of the Internal Revenue Code; minus
+36 (B) the amount otherwise allowable as a deduction under
+37 Section 274(n) of the Internal Revenue Code, if Section
+38 274(n)(2)(D) of the Internal Revenue Code was not in effect
+39 for amounts paid or incurred after December 31, 2020.
+40 (17) For taxable years ending after March 12, 2020, subtract an
+41 amount equal to the deduction disallowed pursuant to:
+42 (A) Section 2301(e) of the CARES Act (Public Law 116-136),
+2025 IN 497—LS 6772/DI 120
+
+21
+1 as modified by Sections 206 and 207 of the Taxpayer Certainty
+2 and Disaster Relief Tax Act (Division EE of Public Law
+3 116-260); and
+4 (B) Section 3134(e) of the Internal Revenue Code.
+5 (18) For taxable years beginning after December 31, 2022,
+6 subtract an amount equal to the deduction disallowed under
+7 Section 280C(h) of the Internal Revenue Code.
+8 (19) For taxable years beginning after December 31, 2021, add or
+9 subtract amounts related to specified research or experimental
+10 procedures as required under IC 6-3-2-29.
+11 (20) Add or subtract any other amounts the taxpayer is:
+12 (A) required to add or subtract; or
+13 (B) entitled to deduct;
+14 under IC 6-3-2.
+15 (f) In the case of trusts and estates, "taxable income" (as defined for
+16 trusts and estates in Section 641(b) of the Internal Revenue Code)
+17 adjusted as follows:
+18 (1) Subtract income that is exempt from taxation under this article
+19 by the Constitution and statutes of the United States.
+20 (2) Subtract an amount equal to the amount of a September 11
+21 terrorist attack settlement payment included in the federal
+22 adjusted gross income of the estate of a victim of the September
+23 11 terrorist attack or a trust to the extent the trust benefits a victim
+24 of the September 11 terrorist attack.
+25 (3) Add or subtract the amount necessary to make the adjusted
+26 gross income of any taxpayer that owns property for which bonus
+27 depreciation was allowed in the current taxable year or in an
+28 earlier taxable year equal to the amount of adjusted gross income
+29 that would have been computed had an election not been made
+30 under Section 168(k) of the Internal Revenue Code to apply bonus
+31 depreciation to the property in the year that it was placed in
+32 service.
+33 (4) Add an amount equal to any deduction allowed under Section
+34 172 of the Internal Revenue Code (concerning net operating
+35 losses).
+36 (5) Add or subtract the amount necessary to make the adjusted
+37 gross income of any taxpayer that placed Section 179 property (as
+38 defined in Section 179 of the Internal Revenue Code) in service
+39 in the current taxable year or in an earlier taxable year equal to
+40 the amount of adjusted gross income that would have been
+41 computed had an election for federal income tax purposes not
+42 been made for the year in which the property was placed in
+2025 IN 497—LS 6772/DI 120
+
+22
+1 service to take deductions under Section 179 of the Internal
+2 Revenue Code in a total amount exceeding the sum of:
+3 (A) twenty-five thousand dollars ($25,000) to the extent
+4 deductions under Section 179 of the Internal Revenue Code
+5 were not elected as provided in clause (B); and
+6 (B) for taxable years beginning after December 31, 2017, the
+7 deductions elected under Section 179 of the Internal Revenue
+8 Code on property acquired in an exchange if:
+9 (i) the exchange would have been eligible for
+10 nonrecognition of gain or loss under Section 1031 of the
+11 Internal Revenue Code in effect on January 1, 2017;
+12 (ii) the exchange is not eligible for nonrecognition of gain or
+13 loss under Section 1031 of the Internal Revenue Code; and
+14 (iii) the taxpayer made an election to take deductions under
+15 Section 179 of the Internal Revenue Code with regard to the
+16 acquired property in the year that the property was placed
+17 into service.
+18 The amount of deductions allowable for an item of property
+19 under this clause may not exceed the amount of adjusted gross
+20 income realized on the property that would have been deferred
+21 under the Internal Revenue Code in effect on January 1, 2017.
+22 (6) Subtract income that is:
+23 (A) exempt from taxation under IC 6-3-2-21.7 (certain income
+24 derived from patents); and
+25 (B) included in the taxpayer's taxable income under the
+26 Internal Revenue Code.
+27 (7) Add an amount equal to any income not included in gross
+28 income as a result of the deferral of income arising from business
+29 indebtedness discharged in connection with the reacquisition after
+30 December 31, 2008, and before January 1, 2011, of an applicable
+31 debt instrument, as provided in Section 108(i) of the Internal
+32 Revenue Code. Subtract from the adjusted gross income of any
+33 taxpayer that added an amount to adjusted gross income in a
+34 previous year the amount necessary to offset the amount included
+35 in federal gross income as a result of the deferral of income
+36 arising from business indebtedness discharged in connection with
+37 the reacquisition after December 31, 2008, and before January 1,
+38 2011, of an applicable debt instrument, as provided in Section
+39 108(i) of the Internal Revenue Code.
+40 (8) Add the amount excluded from federal gross income under
+41 Section 103 of the Internal Revenue Code for interest received on
+42 an obligation of a state other than Indiana, or a political
+2025 IN 497—LS 6772/DI 120
+
+23
+1 subdivision of such a state, that is acquired by the taxpayer after
+2 December 31, 2011. For purposes of this subdivision:
+3 (A) if the taxpayer receives interest from a pass through entity,
+4 a regulated investment company, a hedge fund, or similar
+5 arrangement, the taxpayer will be considered to have acquired
+6 the obligation on the date the entity acquired the obligation;
+7 (B) if ownership of the obligation occurs by means other than
+8 a purchase, the date of acquisition of the obligation shall be
+9 the date ownership of the obligation was transferred, except to
+10 the extent provided in clause (A), and if a portion of the
+11 obligation is acquired on multiple dates, the date of acquisition
+12 shall be considered separately for each portion of the
+13 obligation; and
+14 (C) if ownership of the obligation occurred as the result of a
+15 refinancing of another obligation, the acquisition date shall be
+16 the date on which the obligation was refinanced.
+17 (9) For taxable years beginning after December 25, 2016, add an
+18 amount equal to:
+19 (A) the amount reported by the taxpayer on IRC 965
+20 Transition Tax Statement, line 1;
+21 (B) if the taxpayer deducted an amount under Section 965(c)
+22 of the Internal Revenue Code in determining the taxpayer's
+23 taxable income for purposes of the federal income tax, the
+24 amount deducted under Section 965(c) of the Internal Revenue
+25 Code; and
+26 (C) with regard to any amounts of income under Section 965
+27 of the Internal Revenue Code distributed by the taxpayer, the
+28 deduction under Section 965(c) of the Internal Revenue Code
+29 attributable to such distributed amounts and not reported to the
+30 beneficiary.
+31 For purposes of this article, the amount required to be added back
+32 under clause (B) is not considered to be distributed or
+33 distributable to a beneficiary of the estate or trust for purposes of
+34 Sections 651 and 661 of the Internal Revenue Code.
+35 (10) Subtract any interest expense paid or accrued in the current
+36 taxable year but not deducted as a result of the limitation imposed
+37 under Section 163(j)(1) of the Internal Revenue Code. Add any
+38 interest expense paid or accrued in a previous taxable year but
+39 allowed as a deduction under Section 163 of the Internal Revenue
+40 Code in the current taxable year. For purposes of this subdivision,
+41 an interest expense is considered paid or accrued only in the first
+42 taxable year the deduction would have been allowable under
+2025 IN 497—LS 6772/DI 120
+
+24
+1 Section 163 of the Internal Revenue Code if the limitation under
+2 Section 163(j)(1) of the Internal Revenue Code did not exist.
+3 (11) Add an amount equal to the deduction for qualified business
+4 income that was claimed by the taxpayer for the taxable year
+5 under Section 199A of the Internal Revenue Code.
+6 (12) Subtract the amount that would have been excluded from
+7 gross income but for the enactment of Section 118(b)(2) of the
+8 Internal Revenue Code for taxable years ending after December
+9 22, 2017.
+10 (13) Add an amount equal to the remainder of:
+11 (A) the amount allowable as a deduction under Section 274(n)
+12 of the Internal Revenue Code; minus
+13 (B) the amount otherwise allowable as a deduction under
+14 Section 274(n) of the Internal Revenue Code, if Section
+15 274(n)(2)(D) of the Internal Revenue Code was not in effect
+16 for amounts paid or incurred after December 31, 2020.
+17 (14) For taxable years beginning after December 31, 2017, and
+18 before January 1, 2021, add an amount equal to the excess
+19 business loss of the taxpayer as defined in Section 461(l)(3) of the
+20 Internal Revenue Code. In addition:
+21 (A) If a taxpayer has an excess business loss under this
+22 subdivision and also has modifications under subdivisions (3)
+23 and (5) for property placed in service during the taxable year,
+24 the taxpayer shall treat a portion of the taxable year
+25 modifications for that property as occurring in the taxable year
+26 the property is placed in service and a portion of the
+27 modifications as occurring in the immediately following
+28 taxable year.
+29 (B) The portion of the modifications under subdivisions (3)
+30 and (5) for property placed in service during the taxable year
+31 treated as occurring in the taxable year in which the property
+32 is placed in service equals:
+33 (i) the modification for the property otherwise determined
+34 under this section; minus
+35 (ii) the excess business loss disallowed under this
+36 subdivision;
+37 but not less than zero (0).
+38 (C) The portion of the modifications under subdivisions (3)
+39 and (5) for property placed in service during the taxable year
+40 treated as occurring in the taxable year immediately following
+41 the taxable year in which the property is placed in service
+42 equals the modification for the property otherwise determined
+2025 IN 497—LS 6772/DI 120
+
+25
+1 under this section minus the amount in clause (B).
+2 (D) Any reallocation of modifications between taxable years
+3 under clauses (B) and (C) shall be first allocated to the
+4 modification under subdivision (3), then to the modification
+5 under subdivision (5).
+6 (15) For taxable years ending after March 12, 2020, subtract an
+7 amount equal to the deduction disallowed pursuant to:
+8 (A) Section 2301(e) of the CARES Act (Public Law 116-136),
+9 as modified by Sections 206 and 207 of the Taxpayer Certainty
+10 and Disaster Relief Tax Act (Division EE of Public Law
+11 116-260); and
+12 (B) Section 3134(e) of the Internal Revenue Code.
+13 (16) For taxable years beginning after December 31, 2022,
+14 subtract an amount equal to the deduction disallowed under
+15 Section 280C(h) of the Internal Revenue Code.
+16 (17) Except as provided in subsection (c), for taxable years
+17 beginning after December 31, 2022, add an amount equal to any
+18 deduction or deductions allowed or allowable in determining
+19 taxable income under Section 641(b) of the Internal Revenue
+20 Code for taxes based on or measured by income and levied at the
+21 state level by any state of the United States.
+22 (18) For taxable years beginning after December 31, 2021, add or
+23 subtract amounts related to specified research or experimental
+24 procedures as required under IC 6-3-2-29.
+25 (19) Add or subtract any other amounts the taxpayer is:
+26 (A) required to add or subtract; or
+27 (B) entitled to deduct;
+28 under IC 6-3-2.
+29 (g) For purposes of IC 6-3-2.1, IC 6-3-4-12, IC 6-3-4-13, and
+30 IC 6-3-4-15 for taxable years beginning after December 31, 2022,
+31 "adjusted gross income" of a pass through entity means the items of
+32 ordinary income and loss in the case of a partnership or a corporation
+33 described in IC 6-3-2-2.8(2), or distributions subject to tax for state and
+34 federal income tax for beneficiaries in the case of a trust or estate,
+35 whichever is applicable, for the taxable year modified as follows:
+36 (1) Add the separately stated items of income and gains, or the
+37 equivalent items that must be considered separately by a
+38 beneficiary, as determined for federal purposes, attributed to the
+39 partners, shareholders, or beneficiaries of the pass through entity,
+40 determined without regard to whether the owner is permitted to
+41 exclude all or part of the income or gain or deduct any amount
+42 against the income or gain.
+2025 IN 497—LS 6772/DI 120
+
+26
+1 (2) Subtract the separately stated items of deductions or losses or
+2 items that must be considered separately by beneficiaries, as
+3 determined for federal purposes, attributed to partners,
+4 shareholders, or beneficiaries of the pass through entity and that
+5 are deductible by an individual in determining adjusted gross
+6 income as defined under Section 62 of the Internal Revenue
+7 Code:
+8 (A) limited as if the partners, shareholders, and beneficiaries
+9 deducted the maximum allowable loss or deduction allowable
+10 for the taxable year prior to any amount deductible from the
+11 pass through entity; but
+12 (B) not considering any disallowance of deductions resulting
+13 from federal basis limitations for the partner, shareholder, or
+14 beneficiary.
+15 (3) Add or subtract any modifications to adjusted gross income
+16 that would be required both for individuals under subsection (a)
+17 and corporations under subsection (b) to the extent otherwise
+18 provided in those subsections, including amounts that are
+19 allowable for which such modifications are necessary to account
+20 for separately stated items in subdivision (1) or (2).
+21 (h) Subsections (a)(36), (b)(22), (d)(20), (e)(20), or (f)(19) may not
+22 be construed to require an add back or allow a deduction or exemption
+23 more than once for a particular add back, deduction, or exemption.
+24 (i) For taxable years beginning after December 25, 2016, if:
+25 (1) a taxpayer is a shareholder, either directly or indirectly, in a
+26 corporation that is an E&P deficit foreign corporation as defined
+27 in Section 965(b)(3)(B) of the Internal Revenue Code, and the
+28 earnings and profit deficit, or a portion of the earnings and profit
+29 deficit, of the E&P deficit foreign corporation is permitted to
+30 reduce the federal adjusted gross income or federal taxable
+31 income of the taxpayer, the deficit, or the portion of the deficit,
+32 shall also reduce the amount taxable under this section to the
+33 extent permitted under the Internal Revenue Code, however, in no
+34 case shall this permit a reduction in the amount taxable under
+35 Section 965 of the Internal Revenue Code for purposes of this
+36 section to be less than zero (0); and
+37 (2) the Internal Revenue Service issues guidance that such an
+38 income or deduction is not reported directly on a federal tax
+39 return or is to be reported in a manner different than specified in
+40 this section, this section shall be construed as if federal adjusted
+41 gross income or federal taxable income included the income or
+42 deduction.
+2025 IN 497—LS 6772/DI 120
+
+27
+1 (j) If a partner is required to include an item of income, a deduction,
+2 or another tax attribute in the partner's adjusted gross income tax return
+3 pursuant to IC 6-3-4.5, such item shall be considered to be includible
+4 in the partner's federal adjusted gross income or federal taxable
+5 income, regardless of whether such item is actually required to be
+6 reported by the partner for federal income tax purposes. For purposes
+7 of this subsection:
+8 (1) items for which a valid election is made under IC 6-3-4.5-6,
+9 IC 6-3-4.5-8, or IC 6-3-4.5-9 shall not be required to be included
+10 in the partner's adjusted gross income or taxable income; and
+11 (2) items for which the partnership did not make an election under
+12 IC 6-3-4.5-6, IC 6-3-4.5-8, or IC 6-3-4.5-9, but for which the
+13 partnership is required to remit tax pursuant to IC 6-3-4.5-18,
+14 shall be included in the partner's adjusted gross income or taxable
+15 income.
+16 (k) The following apply for purposes of this section:
+17 (1) For purposes of subsections (b) and (f), if a taxpayer is an
+18 organization that has more than one (1) trade or business subject
+19 to the provisions of Section 512(a)(6) of the Internal Revenue
+20 Code, the following rules apply for taxable years beginning after
+21 December 31, 2017:
+22 (A) If a trade or business has federal unrelated business
+23 taxable income of zero (0) or greater for a taxable year, the
+24 unrelated business taxable income and modifications required
+25 under this section shall be combined in determining the
+26 adjusted gross income of the taxpayer and shall not be treated
+27 as being subject to the provisions of Section 512(a)(6) of the
+28 Internal Revenue Code if one (1) or more trades or businesses
+29 have negative Indiana adjusted gross income after
+30 adjustments.
+31 (B) If a trade or business has federal unrelated business
+32 taxable income of less than zero (0) for a taxable year, the
+33 taxpayer shall apply the modifications under this section for
+34 the taxable year against the net operating loss in the manner
+35 required under IC 6-3-2-2.5 and IC 6-3-2-2.6 for separately
+36 stated net operating losses. However, if the application of
+37 modifications required under IC 6-3-2-2.5 or IC 6-3-2-2.6
+38 results in the separately stated net operating loss for the trade
+39 or business being zero (0), the modifications that increase
+40 adjusted gross income under this section and remain after the
+41 calculations to adjust the separately stated net operating loss
+42 to zero (0) that result from the trade or business must be
+2025 IN 497—LS 6772/DI 120
+
+28
+1 treated as modifications to which clause (A) applies for the
+2 taxable year.
+3 (C) If a trade or business otherwise described in Section
+4 512(a)(6) of the Internal Revenue Code incurred a net
+5 operating loss for a taxable year beginning after December 31,
+6 2017, and before January 1, 2021, and the net operating loss
+7 was carried back for federal tax purposes:
+8 (i) if the loss was carried back to a taxable year for which
+9 the requirements under Section 512(a)(6) of the Internal
+10 Revenue Code did not apply, the portion of the loss and
+11 modifications attributable to the loss shall be treated as
+12 adjusted gross income of the taxpayer for the first taxable
+13 year of the taxpayer beginning after December 31, 2022, and
+14 shall be treated as part of the adjusted gross income
+15 attributable to clause (A), unless, and to the extent, the loss
+16 and modifications were applied to adjusted gross income for
+17 a previous taxable year, as determined under this article; and
+18 (ii) if the loss was carried back to a taxable year for which
+19 the requirements under Section 512(a)(6) of the Internal
+20 Revenue Code applied, the portion of the loss and
+21 modifications attributable to the loss shall be treated as
+22 adjusted gross income of the taxpayer for the first taxable
+23 year of the taxpayer beginning after December 31, 2022, and
+24 for purposes of this clause, the inclusion of losses and
+25 modifications shall be in the same manner as provided in
+26 clause (B), unless, and to the extent, the loss and
+27 modifications were applied to adjusted gross income for a
+28 previous taxable year, as determined under this article.
+29 (D) Notwithstanding any provision in this subdivision, if a
+30 taxpayer computed its adjusted gross income for a taxable year
+31 beginning before January 1, 2023, based on a reasonable
+32 interpretation of this article, the taxpayer shall be permitted to
+33 compute its adjusted gross income for those taxable years
+34 based on that interpretation. However, a taxpayer must
+35 continue to report any tax attributes for taxable years
+36 beginning after December 31, 2022, in a manner consistent
+37 with its previous interpretation.
+38 (2) In the case of a corporation, other than a captive real estate
+39 investment trust, for which the adjusted gross income under this
+40 article is determined after a deduction for dividends paid under
+41 the Internal Revenue Code, the modifications required under this
+42 section shall be applied in ratio to the corporation's taxable
+2025 IN 497—LS 6772/DI 120
+
+29
+1 income (as defined in Section 63 of the Internal Revenue Code)
+2 after deductions for dividends paid under the Internal Revenue
+3 Code compared to the corporation's taxable income (as defined in
+4 Section 63 of the Internal Revenue Code) before the deduction for
+5 dividends paid under the Internal Revenue Code.
+6 (3) In the case of a trust or estate, the trust or estate is required to
+7 include only the portion of the modifications not passed through
+8 to beneficiaries.
+9 (4) In the case of a taxpayer for which modifications are required
+10 to be applied against a separately stated net operating loss under
+11 IC 6-3-2-2.5 or IC 6-3-2-2.6, the modifications required under this
+12 section must be adjusted to reflect the required application of the
+13 modifications against a separately stated net operating loss, in
+14 order to avoid the application of a particular modification
+15 multiple times.
+16 SECTION 2. IC 6-3.1-42 IS ADDED TO THE INDIANA CODE
+17 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+18 JANUARY 1, 2025 (RETROACTIVE)]:
+19 Chapter 42. Tax Credit for Newborn Children
+20 Sec. 1. As used in this chapter, "adjusted gross income" has the
+21 meaning set forth in IC 6-3-1-3.5.
+22 Sec. 2. As used in this chapter, "eligible newborn child" means
+23 a child who is a dependent:
+24 (1) that meets the criteria for an exemption allowed under
+25 Section 151(c)(1)(B) of the Internal Revenue Code (as effective
+26 January 1, 2004); and
+27 (2) in the taxpayer's first taxable year in which that particular
+28 dependent is eligible for the exemption allowed under Section
+29 151(c)(1)(B) of the Internal Revenue Code (as effective
+30 January 1, 2004).
+31 Sec. 3. As used in this chapter, "eligible taxpayer" means a
+32 taxpayer who:
+33 (1) had adjusted gross income not exceeding seven hundred
+34 twenty percent (720%) of the federal poverty level for the
+35 taxable year; and
+36 (2) is a resident or part-year resident of Indiana.
+37 Sec. 4. As used in this chapter, "federal poverty level" refers to
+38 the poverty income guidelines published by the United States
+39 Department of Health and Human Services.
+40 Sec. 5. As used in this chapter, "state income tax liability"
+41 means the taxpayer's total tax liability that is incurred under
+42 IC 6-3-1 through IC 6-3-7 (the adjusted gross income tax), as
+2025 IN 497—LS 6772/DI 120
+
+30
+1 computed after the application of the credits that, under
+2 IC 6-3.1-1-2, are to be applied before the credit provided by this
+3 chapter.
+4 Sec. 6. As used in this chapter, "taxpayer" means:
+5 (1) an individual filing a single return;
+6 (2) a married couple filing a joint return; or
+7 (3) a married individual filing a separate return.
+8 Sec. 7. An eligible taxpayer is entitled to a credit against the
+9 taxpayer's state income tax liability under this chapter that may be
+10 claimed only in the first taxable year in which a particular eligible
+11 newborn child is eligible for the exemption allowed under Section
+12 151(c)(1)(B) of the Internal Revenue Code (as effective January 1,
+13 2004).
+14 Sec. 8. The amount of the credit allowed under this chapter for
+15 a taxable year is equal to:
+16 (1) five hundred dollars ($500) per eligible newborn child, or
+17 two hundred fifty dollars ($250) per eligible newborn child in
+18 the case of a married individual filing a separate return; and
+19 (2) in the case of a resident taxpayer residing in Indiana for a
+20 period of less than the taxpayer's entire taxable year, the
+21 amount of the credit is equal to the product of:
+22 (A) the amount determined under subdivision (1);
+23 multiplied by
+24 (B) the quotient of:
+25 (i) the taxpayer's income taxable in Indiana; divided by
+26 (ii) the taxpayer's total income.
+27 Sec. 9. If the credit under this chapter exceeds the taxpayer's
+28 state income tax liability for the taxable year, the excess shall be
+29 refunded to the taxpayer.
+30 SECTION 3. [EFFECTIVE JANUARY 1, 2025 (RETROACTIVE)]
+31 (a) IC 6-3.1-42, as added by this act, and IC 6-3-1-3.5, as amended
+32 by this act, apply to taxable years beginning after December 31,
+33 2024.
+34 (b) This SECTION expires July 1, 2028.
+35 SECTION 4. An emergency is declared for this act.
+2025 IN 497—LS 6772/DI 120

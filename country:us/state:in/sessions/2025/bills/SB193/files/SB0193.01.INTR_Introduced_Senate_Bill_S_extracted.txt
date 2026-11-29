@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 193
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 13-11-2; IC 13-14-2-2; IC 13-18-10.7.
+Synopsis: Annual inspection of CFOs. Requires the operator of a
+confined feeding operation (CFO) to annually submit to the department
+of environmental management (department) a report concerning the
+operation of the CFO and any satellite manure storage structure
+associated with the CFO. Requires the department, after receiving a
+report concerning a CFO, to conduct an onsite inspection of the CFO
+to verify the information contained in the report. Requires the
+environmental rules board to adopt rules that: (1) adopt a form to be
+used by operators of CFOs in submitting annual reports; (2) specify the
+information concerning a CFO that must be contained in an annual
+report; and (3) provide for the performance by the department of annual
+inspections of CFOs. Makes conforming amendments.
+Effective: July 1, 2025.
+Niemeyer
+January 8, 2025, read first time and referred to Committee on Environmental Affairs.
+2025 IN 193—LS 6570/DI 150
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 193
+A BILL FOR AN ACT to amend the Indiana Code concerning
+environmental law.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 13-11-2-148, AS AMENDED BY P.L.176-2023,
+2 SECTION 21, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 148. (a) "Operator", for purposes of IC 13-18-10
+4 and IC 13-18-10.7, means the person in direct or responsible charge
+5 or control of one (1) or more confined feeding operations.
+6 (b) "Operator", for purposes of IC 13-18-11 and environmental
+7 management laws, means the person in direct or responsible charge and
+8 supervising the operation of:
+9 (1) a water treatment plant;
+10 (2) a wastewater treatment plant; or
+11 (3) a water distribution system.
+12 (c) "Operator", for purposes of IC 13-20-6, means a corporation, a
+13 limited liability company, a partnership, a business association, a unit,
+14 or an individual who is a sole proprietor that is one (1) of the following:
+15 (1) A broker.
+16 (2) A person who manages the activities of a transfer station that
+17 receives municipal waste.
+2025 IN 193—LS 6570/DI 150
+
+2
+1 (3) A transporter.
+2 (d) "Operator", for purposes of IC 13-23, except as provided in
+3 subsections (e), (g), and (h), means a person:
+4 (1) in control of; or
+5 (2) having responsibility for;
+6 the daily operation of an underground storage tank or aboveground
+7 storage tank.
+8 (e) "Operator", for purposes of IC 13-23-13, does not include the
+9 following:
+10 (1) A person who:
+11 (A) does not participate in the management of an underground
+12 storage tank or aboveground storage tank;
+13 (B) is otherwise not engaged in the:
+14 (i) production;
+15 (ii) refining; and
+16 (iii) marketing;
+17 of regulated substances; and
+18 (C) holds evidence of ownership, primarily to protect the
+19 owner's security interest in the tank.
+20 (2) A person that is a lender that did not participate in
+21 management of an underground storage tank or aboveground
+22 storage tank before foreclosure, notwithstanding that the person:
+23 (A) forecloses on the vessel or facility; and
+24 (B) after foreclosure, sells, re-leases (in the case of a lease
+25 finance transaction), or liquidates the underground storage
+26 tank or aboveground storage tank, maintains business
+27 activities, winds up operations, undertakes a response action
+28 under Section 107(d)(1) of CERCLA (42 U.S.C. 9607(d)(1))
+29 or under the direction of an on-scene coordinator appointed
+30 under the National Contingency Plan with respect to the
+31 underground storage tank or aboveground storage tank, or
+32 takes any other measure to preserve, protect, or prepare the
+33 underground storage tank or aboveground storage tank prior to
+34 sale or disposition;
+35 if the person seeks to sell, re-lease (in the case of a lease finance
+36 transaction), or otherwise divest the person of the underground
+37 storage tank or aboveground storage tank at the earliest
+38 practicable, commercially reasonable time, on commercially
+39 reasonable terms, taking into account market conditions and legal
+40 and regulatory requirements.
+41 (3) A person who:
+42 (A) does not own or lease, directly or indirectly, the facility or
+2025 IN 193—LS 6570/DI 150
+
+3
+1 business at which the underground storage tank or
+2 aboveground storage tank is located;
+3 (B) does not participate in the management of the facility or
+4 business described in clause (A); and
+5 (C) is engaged only in:
+6 (i) filling;
+7 (ii) gauging; or
+8 (iii) filling and gauging;
+9 the product level in the course of delivering fuel to an
+10 underground storage tank or aboveground storage tank.
+11 (4) A political subdivision (as defined in IC 36-1-2-13) or unit of
+12 federal or state government that:
+13 (A) acquires ownership or control of an underground storage
+14 tank or aboveground storage tank on a brownfield because of:
+15 (i) bankruptcy;
+16 (ii) foreclosure;
+17 (iii) tax delinquency, including an acquisition under
+18 IC 6-1.1-24 or IC 6-1.1-25;
+19 (iv) abandonment;
+20 (v) the exercise of eminent domain, including any purchase
+21 of property once an offer to purchase has been tendered
+22 under IC 32-24-1-5;
+23 (vi) receivership;
+24 (vii) transfer from another political subdivision or unit of
+25 federal or state government;
+26 (viii) acquiring an area needing redevelopment (as defined
+27 in IC 36-7-1-3) or conducting redevelopment activities,
+28 specifically under IC 36-7-14-22.2, IC 36-7-14-22.5,
+29 IC 36-7-15.1-15.1, IC 36-7-15.1-15.2, and
+30 IC 36-7-15.1-15.5;
+31 (ix) other circumstances in which the political subdivision
+32 or unit of federal or state government involuntarily acquired
+33 an interest in the property because of the political
+34 subdivision's or unit's function as sovereign; or
+35 (x) any other means to conduct remedial actions on a
+36 brownfield; and
+37 (B) is engaged only in activities in conjunction with:
+38 (i) investigation or remediation of hazardous substances,
+39 petroleum, and other pollutants associated with a
+40 brownfield, including complying with land use restrictions
+41 and institutional controls; or
+42 (ii) monitoring or closure of an underground storage tank or
+2025 IN 193—LS 6570/DI 150
+
+4
+1 aboveground storage tank;
+2 unless existing contamination on the brownfield is exacerbated
+3 due to gross negligence or intentional misconduct by the
+4 political subdivision or unit of federal or state government.
+5 (f) For purposes of subsection (e)(4)(B), reckless, willful, or wanton
+6 misconduct constitutes gross negligence.
+7 (g) "Operator" does not include a person that after June 30, 2009,
+8 meets, for purposes of the determination under IC 13-23-13 of liability
+9 for a release from an underground storage tank or aboveground storage
+10 tank, the exemption criteria under Section 107(q) of CERCLA (42
+11 U.S.C. 9607(q)) that apply for purposes of the determination of liability
+12 for a release of a hazardous substance.
+13 (h) "Operator" does not include a person that meets, for purposes of
+14 the determination under IC 13-23-13 of liability for a release from an
+15 underground storage tank or aboveground storage tank, the exemption
+16 criteria under Section 107(r) of CERCLA (42 U.S.C. 9607(r)) that
+17 apply for purposes of the determination of liability for a release of a
+18 hazardous substance, except that the person acquires ownership of the
+19 facility after June 30, 2009.
+20 SECTION 2. IC 13-11-2-196.2, AS ADDED BY P.L.189-2011,
+21 SECTION 9, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+22 JULY 1, 2025]: Sec. 196.2. (a) "Satellite manure storage structure", for
+23 purposes of IC 13-18-10.5 and IC 13-18-10.7, means any of the items
+24 listed in subsection (b) that:
+25 (1) are not located at a livestock or poultry production area; and
+26 (2) are designed for use in whole or in part for the storage of:
+27 (A) at least one million (1,000,000) gallons of manure; or
+28 (B) at least five thousand (5,000) cubic yards of manure.
+29 (b) The items referred to in subsection (a) are as follows:
+30 (1) A building.
+31 (2) A lagoon.
+32 (3) A pad.
+33 (4) A pit.
+34 (5) A pond.
+35 (6) A tank.
+36 SECTION 3. IC 13-14-2-2, AS AMENDED BY P.L.133-2012,
+37 SECTION 79, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+38 JULY 1, 2025]: Sec. 2. The department may have a designated agent,
+39 upon presentation of proper credentials, enter upon private or public
+40 property to inspect for and investigate possible violations of any of the
+41 following:
+42 (1) Air pollution control laws.
+2025 IN 193—LS 6570/DI 150
+
+5
+1 (2) Water pollution control laws.
+2 (3) Environmental management laws.
+3 (4) IC 13-18-9.
+4 (5) IC 13-18-10.
+5 (6) IC 13-18-10.7.
+6 (6) (7) IC 13-19-3.
+7 (7) (8) Any rule adopted by the board.
+8 SECTION 4. IC 13-18-10.7 IS ADDED TO THE INDIANA CODE
+9 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+10 JULY 1, 2025]:
+11 Chapter 10.7. Confined Feeding Operations; Annual Report and
+12 Inspection
+13 Sec. 1. (a) After December 31, 2025, the operator of a confined
+14 feeding operation shall annually submit to the department a report
+15 concerning the operation of the confined feeding operation and any
+16 satellite manure storage structure associated with the confined
+17 feeding operation.
+18 (b) A report submitted under this section:
+19 (1) must be prepared on a form adopted by the board; and
+20 (2) must contain the information specified by the board;
+21 under section 4 of this chapter.
+22 (c) The operator of a confined feeding operation shall submit a
+23 report under this section each year not later than the date specified
+24 by the department under section 2 of this chapter.
+25 Sec. 2. The department shall annually:
+26 (1) specify; and
+27 (2) provide at least thirty (30) days advance notice to the
+28 operator of a confined feeding operation of;
+29 the date by which a report required by section 1 of this chapter
+30 concerning the confined feeding operation must be submitted to the
+31 department.
+32 Sec. 3. (a) After receiving a report required by section 1 of this
+33 chapter concerning a confined feeding operation, the department
+34 shall conduct an onsite inspection of the confined feeding operation
+35 and any satellite manure storage structure associated with the
+36 confined feeding operation to verify the information contained in
+37 the report.
+38 (b) The department shall notify the operator of a confined
+39 feeding operation of the date on which the department intends to
+40 conduct an onsite inspection under this section. The department
+41 shall provide notification under this subsection at least thirty (30)
+42 days before the intended date of the inspection.
+2025 IN 193—LS 6570/DI 150
+
+6
+1 (c) Upon arriving at a confined feeding operation to conduct an
+2 onsite inspection, the officer, employee, or authorized
+3 representative of the department shall, if possible, present the
+4 credentials of the officer, employee, or authorized representative
+5 for inspection by the operator of the confined feeding operation or
+6 an employee or agent of the operator.
+7 (d) An onsite inspection of a confined feeding operation must be
+8 conducted in compliance with any biosecurity procedures
+9 developed by the department in consultation with:
+10 (1) the Indiana state board of animal health; or
+11 (2) the operator of the confined feeding operation.
+12 (e) The officer, employee, or authorized representative of the
+13 department conducting an onsite inspection under this section:
+14 (1) may enter:
+15 (A) the premises of the confined feeding operation;
+16 (B) the premises of any satellite manure storage structure
+17 associated with the confined feeding operation; and
+18 (C) any other location where:
+19 (i) records concerning the confined feeding operation
+20 must be kept under the terms and conditions of the
+21 approval obtained for the confined feeding operation
+22 under IC 13-18-10; or
+23 (ii) records concerning the satellite manure storage
+24 structure must be kept under the terms and conditions of
+25 the approval obtained for the satellite manure storage
+26 structure under IC 13-18-10.5;
+27 (2) may have access to and inspect any records referred to in
+28 subdivision (1)(C); and
+29 (3) may inspect:
+30 (A) any facilities or equipment;
+31 (B) any waste management system or other system; and
+32 (C) any practices;
+33 used in operating the confined feeding operation.
+34 Sec. 4. (a) Before January 1, 2026, the board shall adopt rules
+35 under IC 4-22-2 and IC 13-14-9 to implement this chapter.
+36 (b) The rules adopted under this section must do the following:
+37 (1) Adopt a form to be used in submitting reports under
+38 section 1 of this chapter.
+39 (2) Specify the information concerning a confined feeding
+40 operation that must be contained in a report submitted under
+41 section 1 of this chapter, including:
+42 (A) whether the confined feeding operation:
+2025 IN 193—LS 6570/DI 150
+
+7
+1 (i) was constructed or expanded; and
+2 (ii) is being maintained and operated;
+3 in compliance with all terms and conditions of the
+4 approval obtained by the operator of the confined feeding
+5 operation under IC 13-18-10;
+6 (B) whether any satellite manure storage structure
+7 associated with the confined feeding operation:
+8 (i) was constructed or expanded; and
+9 (ii) is being maintained and operated;
+10 in compliance with all terms and conditions of the
+11 approval obtained by the operator of the satellite manure
+12 storage structure under IC 13-18-10.5;
+13 (C) whether the operator of the confined feeding operation
+14 is complying with the manure management plan submitted
+15 to the department under 327 IAC 19-7-5; and
+16 (D) whether the operator of the confined feeding operation
+17 is taking all reasonable steps to prevent, minimize, or
+18 correct any adverse effect on the environment resulting
+19 from noncompliance with:
+20 (i) the approval obtained for the confined feeding
+21 operation under IC 13-18-10; or
+22 (ii) IC 13-18-10, IC 13-18-10.5, or any water pollution
+23 control laws.
+24 (3) Provide for the performance by the department of annual
+25 inspections of confined feeding operations as provided in
+26 section 3 of this chapter.
+2025 IN 193—LS 6570/DI 150

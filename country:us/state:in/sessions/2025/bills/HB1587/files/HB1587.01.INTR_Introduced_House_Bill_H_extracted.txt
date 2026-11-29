@@ -1,0 +1,764 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1587
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 5-10-8-23; IC 24-15-1-1; IC 27-1-13-18;
+IC 27-2-26; IC 27-8-6-8; IC 27-13-7-27; IC 32-17-14; IC 34-6-2;
+IC 34-50-3.
+Synopsis: Insurance matters. Provides that the requirement for a state
+employee health plan, policy of accident and sickness insurance, and
+a health maintenance organization contract to provide reimbursement
+for emergency medical services includes emergency medical services
+that are performed or provided as part of a mobile integrated healthcare
+program. Provides that the article regarding consumer data protection
+does not apply to any organization exempt from taxation under Section
+501(c)(4) of the Internal Revenue Code that is established to detect or
+prevent insurance related crime or fraud. Changes the applicability date
+for provisions regarding insurance coverage on property transferred by
+a transfer on death deed from after June 30, 2025, to after December
+31, 2025. Removes language regarding coverage under a casualty
+insurance policy or liability insurance policy on property transferred by
+a transfer on death deed. Repeals the statute requiring carriers of health
+insurance plans to conduct annual public forums. Allows a person who
+has legal custody of a minor to settle or compromise and enter into a
+settlement agreement with a person against whom the minor has a
+claim or from whom the minor is to receive proceeds from the sale of
+real estate if certain conditions are met. Makes corresponding changes.
+Effective: July 1, 2025; January 1, 2026.
+Carbaugh
+January 21, 2025, read first time and referred to Committee on Insurance.
+2025 IN 1587—LS 7698/DI 141
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1587
+A BILL FOR AN ACT to amend the Indiana Code concerning
+insurance.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 5-10-8-23, AS AMENDED BY P.L.93-2024,
+2 SECTION 42, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 23. (a) As used in this section, "covered
+4 individual" means an individual who is entitled to coverage under a
+5 state employee health plan.
+6 (b) As used in this section, "emergency medical services provider
+7 organization" means a provider of emergency medical services that is
+8 certified by the Indiana emergency medical services commission as an
+9 advanced life support provider organization under rules adopted under
+10 IC 16-31-3.
+11 (c) As used in this section, "state employee health plan" means
+12 either of the following that provides coverage for emergency medical
+13 services:
+14 (1) A self-insurance program established under section 7(b) of
+15 this chapter to provide group health coverage.
+16 (2) A contract with a prepaid health care delivery plan that is
+17 entered into or renewed under section 7(c) of this chapter.
+2025 IN 1587—LS 7698/DI 141
+
+2
+1 (d) A state employee health plan that provides coverage for
+2 emergency medical services must at least provide reimbursement,
+3 subject to applicable deductible and coinsurance, for a covered
+4 individual for emergency medical services that are:
+5 (1) rendered by an emergency medical services provider
+6 organization;
+7 (2) within the emergency medical services provider organization's
+8 scope of practice;
+9 (3) performed or provided as advanced life support services; and
+10 (4) performed or provided:
+11 (A) during a response initiated through the 911 system; or
+12 (B) as part of a mobile integrated healthcare program
+13 described in IC 16-31-12;
+14 regardless of whether the patient was transported.
+15 (e) If multiple emergency medical services provider organizations
+16 qualify and submit a claim for reimbursement under this section for an
+17 encounter, the state employee health plan:
+18 (1) may only reimburse, subject to applicable deductible and
+19 coinsurance, under this section for one (1) claim per patient
+20 encounter; and
+21 (2) shall reimburse, subject to applicable deductible and
+22 coinsurance, the claim submitted by the emergency medical
+23 services provider organization that performed or provided the
+24 majority of advanced life support services for the patient.
+25 (f) The state personnel department may adopt rules under IC 4-22-2
+26 to implement this section.
+27 (g) This section does not restrict the state employee health plan from
+28 providing coverage beyond the requirements in this section.
+29 SECTION 2. IC 24-15-1-1, AS ADDED BY P.L.94-2023,
+30 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JANUARY 1, 2026]: Sec. 1. (a) This article applies to a person that
+32 conducts business in Indiana or produces products or services that are
+33 targeted to residents of Indiana and that during a calendar year:
+34 (1) controls or processes personal data of at least one hundred
+35 thousand (100,000) consumers who are Indiana residents; or
+36 (2) controls or processes personal data of at least twenty-five
+37 thousand (25,000) consumers who are Indiana residents and
+38 derives more than fifty percent (50%) of gross revenue from the
+39 sale of personal data.
+40 (b) This article does not apply to any of the following:
+41 (1) Either of the following:
+42 (A) The state, a state agency, or a body, authority, board,
+2025 IN 1587—LS 7698/DI 141
+
+3
+1 bureau, commission, district, or agency of any political
+2 subdivision of the state.
+3 (B) A third party under contract with an entity described in
+4 clause (A), when acting on behalf of the entity. This clause
+5 does not exempt data held or created by third parties outside
+6 of the scope of the contract with the entity.
+7 (2) Any financial institutions and affiliates, or data subject to Title
+8 V of the federal Gramm-Leach-Bliley Act (15 U.S.C. 6801 et
+9 seq.).
+10 (3) Any covered entity or business associate governed by the
+11 privacy, security, and breach notification rules issued by the
+12 United States Department of Health and Human Services (45 CFR
+13 Parts 160 and 164) pursuant to HIPAA.
+14 (4) Any nonprofit organization.
+15 (5) Any institution of higher education.
+16 (6) Any public utility (as defined in IC 8-1-2-1(a)) or service
+17 company affiliated with a public utility (as defined in
+18 IC 8-1-2-1(a)). For purposes of this subdivision, "service
+19 company" means an associate company within a holding company
+20 system organized specifically for the purpose of providing goods
+21 or services to a public utility (as defined in IC 8-1-2-1(a)) in the
+22 same holding company system.
+23 (7) Any organization exempt from taxation under Section
+24 501(c)(4) of the Internal Revenue Code that is established to
+25 detect or prevent insurance related crime or fraud.
+26 SECTION 3. IC 27-1-13-18, AS AMENDED BY P.L.161-2024,
+27 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2025]: Sec. 18. (a) This section applies to a loss or damages
+29 incurred after June 30, 2025, December 31, 2025, for a policy of
+30 insurance that is described in:
+31 (1) Class 3 3(a) of IC 27-1-5-1; or
+32 (2) Class 2 2(h) of IC 27-1-5-1. except for a policy of insurance
+33 that is described in Class 2(j) of IC 27-1-5-1.
+34 (b) This section applies regardless of whether the policy of
+35 insurance was created before, on, or after July 1, 2025, January 1,
+36 2026, unless the application of this section to the policy of insurance
+37 would:
+38 (1) for a policy issued before July 1, 2025, January 1, 2026, give
+39 a right to a beneficiary that the beneficiary was not reasonably
+40 intended to have, other than the beneficiary's right to insurance
+41 coverage until the time limitation described in subsection (e); or
+42 (2) for a policy issued at any time, relieve a beneficiary from a
+2025 IN 1587—LS 7698/DI 141
+
+4
+1 duty or liability imposed on the insured by the terms of the policy.
+2 (c) The following definitions apply throughout this section:
+3 (1) "Beneficiary" has the meaning set forth in IC 32-17-14-3(1).
+4 (2) "Insurable interest" means an insured's interest in real or
+5 personal property, concerning which the insured is entitled to the
+6 benefits of insurance coverage under a property and casualty
+7 insurance policy or liability insurance policy.
+8 (3) "Insured" means a person who is entitled to the benefits of
+9 insurance coverage under a property and casualty insurance
+10 policy or liability insurance policy.
+11 (4) "Named insured" means a person identified by name as an
+12 insured under a property and casualty insurance policy or liability
+13 insurance policy.
+14 (5) "Property and casualty insurance policy or liability insurance
+15 policy" means a policy of insurance that is described in Class 2
+16 2(h) or Class 3 3(a) of IC 27-1-5-1.
+17 (6) "Transfer" means an ownership change in a named insured's
+18 insurable interest in real or personal property to a beneficiary of
+19 a transfer on death transfer deed that occurs as a consequence of
+20 the named insured's death.
+21 (7) "Transferee" means a person who has acquired or received a
+22 named insured's insurable interest in real or personal property
+23 through a transfer.
+24 (8) "Transfer on death transfer" deed" has the meaning set forth
+25 in IC 32-17-14-3(17). IC 32-17-14-3(16).
+26 (d) Subject to subsection (e), each transferee of a named insured's
+27 insurable interest in real or personal property is also an insured to the
+28 extent of the named insured's insurable interest in real or personal
+29 property that the transferee has acquired or received through a transfer.
+30 (e) Except as provided in subsections (f) and (g) and IC 32-38-3-1,
+31 for a period of sixty (60) days immediately following the death of the
+32 insured, each transferee is an insured under a property and casualty
+33 insurance policy or liability insurance policy insuring the real or
+34 personal property the transferee acquired or received through a
+35 transfer. At the time of the insured's death, the transferee succeeds to
+36 the rights and obligations of the insured under the property and
+37 casualty insurance policy or liability insurance policy, to the extent of
+38 the insured's insurable interest in real or personal property that the
+39 transferee has acquired or received through a transfer, for the sixty (60)
+40 day period.
+41 (f) If a property and casualty insurance policy or liability insurance
+42 policy has a policy expiration date that is less than sixty (60) days after
+2025 IN 1587—LS 7698/DI 141
+
+5
+1 the death of the insured, insurance coverage continues for either:
+2 (1) thirty (30) days; or
+3 (2) the policy expiration date;
+4 whichever is later.
+5 (g) If a transferee obtains a property and casualty insurance policy
+6 or liability insurance policy insuring the real or personal property the
+7 transferee acquired or received through a transfer, the transferee is not
+8 an insured on the insurance policy described in subsection (e) once the
+9 transferee's property and casualty insurance policy or liability insurance
+10 policy becomes effective.
+11 SECTION 4. IC 27-2-26 IS REPEALED [EFFECTIVE JULY 1,
+12 2025]. (Public Forums by Health Carriers).
+13 SECTION 5. IC 27-8-6-8, AS AMENDED BY P.L.93-2024,
+14 SECTION 198, IS AMENDED TO READ AS FOLLOWS
+15 [EFFECTIVE JULY 1, 2025]: Sec. 8. (a) As used in this section,
+16 "emergency medical services" has the meaning set forth in
+17 IC 16-18-2-110.
+18 (b) As used in this section, "emergency medical services provider
+19 organization" means a provider of emergency medical services that is
+20 certified by the Indiana emergency medical services commission as an
+21 advanced life support provider organization under rules adopted under
+22 IC 16-31-3.
+23 (c) As used in this section, "policy of accident and sickness
+24 insurance" has the meaning set forth in IC 27-8-5-1. However, for
+25 purposes of this section, the term does not include the following:
+26 (1) Accident only, credit, dental, vision, Medicare supplement,
+27 long term care, or disability income insurance.
+28 (2) Coverage issued as a supplement to liability insurance.
+29 (3) Automobile medical payment insurance.
+30 (4) A specified disease policy.
+31 (5) A policy that provides a stipulated daily, weekly, or monthly
+32 payment to an insured without regard to the actual expense of the
+33 confinement.
+34 (6) A short term insurance plan (as defined in IC 27-8-5.9-3).
+35 (d) A policy of accident and sickness insurance that provides
+36 coverage for emergency medical services must provide reimbursement
+37 for emergency medical services that are:
+38 (1) rendered by an emergency medical services provider
+39 organization;
+40 (2) within the emergency medical services provider organization's
+41 scope of practice;
+42 (3) performed or provided as advanced life support services; and
+2025 IN 1587—LS 7698/DI 141
+
+6
+1 (4) performed or provided:
+2 (A) during a response initiated through the 911 system; or
+3 (B) as part of a mobile integrated healthcare program
+4 described in IC 16-31-12;
+5 regardless of whether the patient is transported.
+6 (e) Reimbursement for basic and advanced life support services
+7 through a policy to which this section applies must be provided on an
+8 equal basis regardless of whether the services involve transportation of
+9 the patient by ambulance.
+10 (f) If multiple emergency medical services provider organizations
+11 qualify and submit a claim for reimbursement under this section for an
+12 encounter, the insurer:
+13 (1) may reimburse under this section only for one (1) claim per
+14 patient encounter; and
+15 (2) shall reimburse the claim submitted by the emergency medical
+16 services provider organization that performed or provided the
+17 majority of advanced life support services for the patient.
+18 (g) The department may adopt rules under IC 4-22-2 to implement
+19 this section.
+20 (h) This section does not require a policy of accident and sickness
+21 insurance to provide coverage for emergency medical services.
+22 SECTION 6. IC 27-13-7-27, AS AMENDED BY P.L.93-2024,
+23 SECTION 200, IS AMENDED TO READ AS FOLLOWS
+24 [EFFECTIVE JULY 1, 2025]: Sec. 27. (a) This section applies to each
+25 of the following:
+26 (1) An individual contract.
+27 (2) A group contract.
+28 (b) As used in this section, "emergency medical services" has the
+29 meaning set forth in IC 16-18-2-110.
+30 (c) As used in this section, "emergency medical services provider
+31 organization" means a provider of emergency medical services that is
+32 certified by the Indiana emergency medical services commission as an
+33 advanced life support provider organization under rules adopted under
+34 IC 16-31-3.
+35 (d) An individual contract and a group contract that provide
+36 coverage for emergency medical services must provide reimbursement
+37 for emergency medical services that are:
+38 (1) rendered by an emergency medical services provider
+39 organization;
+40 (2) within the emergency medical services provider organization's
+41 scope of practice;
+42 (3) performed or provided as advanced life support services; and
+2025 IN 1587—LS 7698/DI 141
+
+7
+1 (4) performed or provided:
+2 (A) during a response initiated through the 911 system; or
+3 (B) as part of a mobile integrated healthcare program
+4 described in IC 16-31-12;
+5 regardless of whether the patient is transported.
+6 (e) Reimbursement for basic and advanced life support services
+7 through a contract to which this section applies must be provided on an
+8 equal basis regardless of whether the services involve transportation of
+9 the patient by ambulance.
+10 (f) If multiple emergency medical services provider organizations
+11 qualify and submit a claim for reimbursement under this section, the
+12 health maintenance organization:
+13 (1) may reimburse under this section only for one (1) claim per
+14 patient encounter; and
+15 (2) shall reimburse the claim submitted by the emergency medical
+16 services provider organization that performed or provided the
+17 majority of advanced life support services.
+18 (g) The department may adopt rules under IC 4-22-2 to implement
+19 this section.
+20 (h) This section does not require an individual contract or a group
+21 contract to provide coverage for emergency medical services.
+22 SECTION 7. IC 32-17-14-11, AS AMENDED BY P.L.99-2024,
+23 SECTION 19, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+24 JULY 1, 2025]: Sec. 11. (a) A transfer on death deed transfers the
+25 interest provided to the beneficiary if the transfer on death deed is:
+26 (1) executed by the owner or owner's legal representative; and
+27 (2) recorded with the recorder of deeds in the county in which the
+28 real property is situated before the death of the owner.
+29 (b) A transfer on death deed is void if it is not recorded with the
+30 recorder of deeds in the county in which the real property is situated
+31 before the death of the owner.
+32 (c) A transfer on death deed is not required to be supported by
+33 consideration or delivered to the grantee beneficiary.
+34 (d) A transfer on death deed may be used to transfer an interest in
+35 real property to either a revocable or an irrevocable trust.
+36 (e) If the owner records a transfer on death deed, the effect of the
+37 recording the transfer on death deed is determined as follows:
+38 (1) If the owner's interest in the real property is as a tenant by the
+39 entirety, the conveyance is inoperable and void unless the other
+40 spouse joins in the conveyance.
+41 (2) If the owner's interest in the real property is as a joint tenant
+42 with rights of survivorship, the conveyance severs the joint
+2025 IN 1587—LS 7698/DI 141
+
+8
+1 tenancy and the cotenancy becomes a tenancy in common.
+2 (3) If the owner's interest in the real property is as a joint tenant
+3 with rights of survivorship and the property is subject to a
+4 beneficiary designation, a conveyance of any joint owner's interest
+5 has no effect on the original beneficiary designation for the
+6 nonsevering joint tenant.
+7 (4) If the owner's interest is as a tenant in common, the owner's
+8 interest passes to the beneficiary as a transfer on death transfer.
+9 (5) If the owner's interest is a life estate determined by the owner's
+10 life, the conveyance is inoperable and void.
+11 (6) If the owner's interest is any other interest, the interest passes
+12 in accordance with this chapter and the terms and conditions of
+13 the conveyance establishing the interest. If a conflict exists
+14 between the conveyance establishing the interest and this chapter,
+15 the terms and conditions of the conveyance establishing the
+16 interest prevail.
+17 (f) A beneficiary designation in a transfer on death deed may be
+18 worded in substance as "(insert owner's name) conveys and warrants
+19 (or quitclaims) to (insert owner's name), TOD to (insert beneficiary's
+20 name)". This example is not intended to be exhaustive.
+21 (g) A transfer on death deed using the phrase "pay on death to" or
+22 the abbreviation "POD" may not be construed to require the liquidation
+23 of the real property being transferred.
+24 (h) This section does not preclude other methods of conveying real
+25 property that are permitted by law and have the effect of postponing
+26 enjoyment of an interest in real property until after the death of the
+27 owner. This section applies only to transfer on death deeds and does
+28 not invalidate any deed that is otherwise effective by law to convey title
+29 to the interest and estates provided in the deed.
+30 (i) The endorsement of the county auditor under IC 36-2-11-14 and
+31 IC 36-2-9-18 is necessary to record a transfer on death deed under this
+32 section.
+33 (j) For a transfer on death deed executed after December 31, 2024,
+34 2025, the transfer on death deed may include the following warning:
+35 "WARNING: After the death of the owner, the owner's insurance
+36 policy is required by IC 27-1-13-18 to cover the real property
+37 transferred for a period of time as set forth in IC 27-1-13-18(e)
+38 and IC 27-1-13-18(f). Once the period of time as set forth in
+39 IC 27-1-13-18(e) and IC 27-1-13-18(f) expires, the insurance
+40 policy may no longer cover the real property and the beneficiary
+41 of a transfer on death deed and the real property may become
+42 uninsured.".
+2025 IN 1587—LS 7698/DI 141
+
+9
+1 A transfer on death deed is not invalid due to the failure to include the
+2 warning described in this subsection, or due to a defect in the wording
+3 of the warning described in this subsection.
+4 SECTION 8. IC 32-17-14-26, AS AMENDED BY P.L.2-2024,
+5 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 26. (a) If an agreement between the owner and a
+7 transferring entity is required to carry out a transfer on death transfer
+8 as described in section 7 of this chapter, a transferring entity may not
+9 adopt rules for the making, execution, acceptance, and revocation of a
+10 beneficiary designation that are inconsistent with this chapter.
+11 (b) The following rules apply to a beneficiary designation:
+12 (1) A beneficiary designation or a request for registration of
+13 property in beneficiary form must be made in writing, signed by
+14 the owner, dated, and, in the case of a transfer on death deed,
+15 compliant with all requirements for the recording of deeds.
+16 (2) A security that is not registered in the name of the owner may
+17 be registered in beneficiary form on instructions given by a broker
+18 or person delivering the security.
+19 (3) A beneficiary designation may designate one (1) or more
+20 primary beneficiaries and one (1) or more contingent
+21 beneficiaries.
+22 (4) On property registered in beneficiary form, a primary
+23 beneficiary is the person shown immediately following the
+24 transfer on death direction. Words indicating that the person is a
+25 primary beneficiary are not required. The name of a contingent
+26 beneficiary in the registration must have the words "contingent
+27 beneficiary" or words of similar meaning to indicate the
+28 contingent nature of the interest being transferred.
+29 (5) Multiple surviving beneficiaries share equally in the property
+30 being transferred unless a different percentage or fractional share
+31 is stated for each beneficiary. If a percentage or fractional share
+32 is designated for multiple beneficiaries, the surviving
+33 beneficiaries share in the proportion that their designated shares
+34 bear to each other.
+35 (6) A transfer of unequal shares to multiple beneficiaries for
+36 property registered in beneficiary form may be expressed in
+37 numerical form following the name of the beneficiary in the
+38 registration.
+39 (7) A transfer on death transfer of property also transfers any
+40 interest, rent, royalties, earnings, dividends, or credits earned or
+41 declared on the property but not paid or credited before the
+42 owner's death.
+2025 IN 1587—LS 7698/DI 141
+
+10
+1 (8) If a distribution by a transferring entity under a transfer on
+2 death transfer results in fractional shares in a security or other
+3 property that is not divisible, the transferring entity may distribute
+4 the fractional shares in the name of all beneficiaries as tenants in
+5 common or as the beneficiaries may direct, or the transferring
+6 entity may sell the property that is not divisible and distribute the
+7 proceeds to the beneficiaries in the proportions to which they are
+8 entitled.
+9 (9) On the death of the owner, the property, minus all amounts
+10 and charges owed by the owner to the transferring entity, belongs
+11 to the surviving beneficiaries and, in the case of substitute
+12 beneficiaries permitted under section 22 of this chapter, the lineal
+13 descendants of designated beneficiaries who did not survive the
+14 owner are entitled to the property as follows:
+15 (A) If there are multiple primary beneficiaries and a primary
+16 beneficiary does not survive the owner and does not have a
+17 substitute under section 22 of this chapter, the share of the
+18 nonsurviving beneficiary is allocated among the surviving
+19 beneficiaries in the proportion that their shares bear to each
+20 other.
+21 (B) If there are no surviving primary beneficiaries and there
+22 are no substitutes for the nonsurviving primary beneficiaries
+23 under section 22 of this chapter, the property belongs to the
+24 surviving contingent beneficiaries in equal shares or according
+25 to the percentages or fractional shares stated in the
+26 registration.
+27 (C) If there are multiple contingent beneficiaries and a
+28 contingent beneficiary does not survive the owner and does not
+29 have a substitute under section 22 of this chapter, the share of
+30 the nonsurviving contingent beneficiary is allocated among the
+31 surviving contingent beneficiaries in the proportion that their
+32 shares bear to each other.
+33 (10) If a trustee designated as a beneficiary:
+34 (A) does not survive the owner;
+35 (B) resigns; or
+36 (C) is unable or unwilling to execute the trust as trustee and no
+37 successor trustee is appointed in the twelve (12) months
+38 following the owner's death;
+39 the transferring entity may make the distribution as if the trust did
+40 not survive the owner.
+41 (11) If a trustee is designated as a beneficiary and no affidavit of
+42 certification of trust or probated will creating an express trust is
+2025 IN 1587—LS 7698/DI 141
+
+11
+1 presented to the transferring entity within the twelve (12) months
+2 after the owner's death, the transferring entity may make the
+3 distribution as if the trust did not survive the owner.
+4 (12) If the transferring entity is not presented evidence during the
+5 twelve (12) months after the owner's death that there are lineal
+6 descendants of a nonsurviving beneficiary for whom LDPS
+7 distribution applies who survived the owner, the transferring
+8 entity may make the transfer as if the nonsurviving beneficiary's
+9 descendants also failed to survive the owner.
+10 (13) If a beneficiary cannot be located at the time the transfer is
+11 made to located beneficiaries, the transferring entity shall hold the
+12 missing beneficiary's share. If the missing beneficiary's share is
+13 not claimed by the beneficiary or by the beneficiary's personal
+14 representative or successor during the twelve (12) months after
+15 the owner's death, the transferring entity shall transfer the share
+16 as if the beneficiary did not survive the owner.
+17 (14) A transferring entity has no obligation to attempt to locate a
+18 missing beneficiary, to pay interest on the share held for a missing
+19 beneficiary, or to invest the share in any different property.
+20 (15) Cash, interest, rent, royalties, earnings, or dividends payable
+21 to a missing beneficiary may be held by the transferring entity at
+22 interest or reinvested by the transferring entity in the account or
+23 in a dividend reinvestment account associated with a security held
+24 for the missing beneficiary.
+25 (16) If a transferring entity is required to make a transfer on death
+26 transfer to a minor or an incapacitated adult, the transfer may be
+27 made under the Indiana Uniform Transfers to Minors Act, the
+28 Indiana Uniform Custodial Trust Act, or a similar law of another
+29 state.
+30 (17) A written request for the execution of a transfer on death
+31 transfer may be made by any beneficiary, a beneficiary's legal
+32 representative or attorney in fact, or the owner's personal
+33 representative.
+34 (18) A transfer under a transfer on death deed occurs
+35 automatically upon the owner's death, subject to the
+36 requirements of subdivision (20), and does not require a request
+37 for the execution of the transfer.
+38 (19) A written request for the execution of a transfer on death
+39 transfer must be accompanied by the following:
+40 (A) A certificate or instrument evidencing ownership of the
+41 contract, account, security, or property.
+42 (B) Proof of the deaths of the owner and any nonsurviving
+2025 IN 1587—LS 7698/DI 141
+
+12
+1 beneficiary.
+2 (C) An inheritance tax waiver from states that require it.
+3 (D) In the case of a request by a legal representative, a copy of
+4 the instrument creating the legal authority or a certified copy
+5 of the court order appointing the legal representative.
+6 (E) Any other proof of the person's entitlement that the
+7 transferring entity may require.
+8 (20) For purposes of providing notice to the county, on the death
+9 of an owner whose transfer on death deed has been recorded, the
+10 beneficiary shall file an affidavit in the office of the recorder of
+11 the county in which the real property is located. The affidavit
+12 must be endorsed by the county auditor under IC 36-2-11-14 in
+13 order to be recorded. The affidavit must contain the following:
+14 (A) The legal description of the property.
+15 (B) The date of death of the owner.
+16 (C) The name and address of each designated beneficiary who
+17 survives the owner or is in existence on the date of the owner's
+18 death.
+19 (D) The name of each designated beneficiary who has not
+20 survived the owner's death or is not in existence on the date of
+21 the owner's death.
+22 (E) A cross-reference to the recorded transfer on death deed.
+23 A failure by the beneficiary to file the affidavit under this
+24 subdivision or a delay by the county recorder in recording the
+25 affidavit does not affect the validity of the transfer on death
+26 transfer to the beneficiary under this chapter. However, until the
+27 affidavit is recorded, the transfer on death beneficiary or
+28 beneficiaries named in the transfer on death deed and the estate
+29 of the deceased owner are jointly and severally liable for property
+30 taxes assessed with respect to the real property under IC 6-1.1 for
+31 assessment years beginning with the assessment year in which the
+32 owner's death occurs.
+33 (c) A beneficiary designation is presumed to be valid. A party may
+34 rely on the presumption of validity unless the party has actual
+35 knowledge that the beneficiary designation was not validly executed.
+36 A person who acts in good faith reliance on a transfer on death deed is
+37 immune from liability to the same extent as if the person had dealt
+38 directly with the named owner and the named owner had been
+39 competent and not incapacitated.
+40 SECTION 9. IC 34-6-2-46.3 IS ADDED TO THE INDIANA CODE
+41 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+42 1, 2025]: Sec. 46.3. "Financial institution", for purposes of
+2025 IN 1587—LS 7698/DI 141
+
+13
+1 IC 34-50-3, means a bank, bank holding company, savings bank,
+2 savings and loan association, trust company, or credit union that
+3 is organized or supervised under the laws of any state or the United
+4 States.
+5 SECTION 10. IC 34-6-2-83 IS AMENDED TO READ AS
+6 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 83. "Minor", for
+7 purposes of IC 34-28-3 and IC 34-50-3, means a person less than
+8 eighteen (18) years of age.
+9 SECTION 11. IC 34-50-3 IS ADDED TO THE INDIANA CODE
+10 AS A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]:
+12 Chapter 3. Settlements Involving Minors
+13 Sec. 1. A person who has legal custody of a minor may settle or
+14 compromise and enter into a settlement agreement with a person
+15 against whom the minor has a claim or from whom the minor is to
+16 receive proceeds from the sale of real estate for the settlement of
+17 any estate or from any other source if:
+18 (1) a guardian has not been appointed for the minor;
+19 (2) the total amount of the settlement proceeds due to the
+20 minor, after reduction from the total settlement amount of
+21 any medical expenses, medical liens, other liens, and
+22 reasonable attorney's fees and costs, is twenty-five thousand
+23 dollars ($25,000) or less and paid in cash, by draft or check,
+24 by direct deposit, or by the purchase of a premium for an
+25 annuity;
+26 (3) the moneys payable under the settlement agreement will
+27 be paid as provided in sections 3 and 4 of this chapter; and
+28 (4) the person entering into the settlement agreement on
+29 behalf of the minor completes an affidavit or verified
+30 statement that attests that the person:
+31 (A) has made a reasonable inquiry and to the best of the
+32 person's knowledge:
+33 (i) the minor will be fully compensated by the settlement;
+34 or
+35 (ii) there is no practical way to obtain additional
+36 amounts from the party or parties entering into the
+37 settlement agreement with the minor; and
+38 (B) understands and acknowledges that the person is
+39 obligated by law to:
+40 (i) deposit the settlement directly into a restricted
+41 savings or other restricted investment account; or
+42 (ii) purchase an annuity in accordance with section 3 of
+2025 IN 1587—LS 7698/DI 141
+
+14
+1 this chapter.
+2 Sec. 2. If an attorney represents a person entering into a
+3 settlement agreement on behalf of a minor, the attorney shall
+4 maintain the affidavit or verified statement completed under
+5 section 1(4) of this chapter in the attorney's file for a period of at
+6 least five (5) years.
+7 Sec. 3. (a) The moneys payable under the settlement agreement
+8 must be paid as follows:
+9 (1) If the minor or person entering into the settlement
+10 agreement on behalf of the minor is represented by an
+11 attorney and the settlement is paid in cash, by draft or check,
+12 or by direct deposit into the attorney's trust account to be
+13 held for the benefit of the minor, the attorney shall:
+14 (A) timely deposit the moneys received on behalf of the
+15 minor directly into a restricted savings or other restricted
+16 investment account that only allows withdrawals from the
+17 account under any of the circumstances set forth in section
+18 4 of this chapter; or
+19 (B) purchase an annuity by direct payment to the issuer of
+20 the annuity with the minor designated as the sole
+21 beneficiary of the annuity.
+22 (2) If the minor or person entering into the settlement
+23 agreement on behalf of the minor is not represented by an
+24 attorney and the settlement is paid by check, draft, or direct
+25 deposit, the minor or person entering into the settlement
+26 agreement on behalf of the minor shall provide the person or
+27 entity with whom the minor has settled the claim with the
+28 information sufficient to draw a check or draft made payable
+29 or complete an electronic transfer of settlement funds:
+30 (A) into a restricted savings or other restricted investment
+31 account that only allows withdrawals from the account
+32 under the circumstances set forth in section 4 of this
+33 chapter; or
+34 (B) to purchase an annuity by direct payment to the issuer
+35 of the annuity with the minor designated as the sole
+36 beneficiary of the annuity.
+37 (3) If the minor is under the care, custody, and supervision of
+38 the department of child services, the department of child
+39 services shall establish a restricted trust account or
+40 subaccount of a trust account that earns interest for the
+41 benefit of the minor for the purpose of receiving moneys
+42 payable to the minor under the settlement agreement. If the
+2025 IN 1587—LS 7698/DI 141
+
+15
+1 settlement is paid:
+2 (A) in cash or by draft or check, the moneys received on
+3 behalf of the minor must be timely deposited into the
+4 account established under this subdivision and notice of
+5 the deposit must be delivered by personal service or first
+6 class mail to the minor and the person entering into the
+7 settlement agreement on behalf of the minor;
+8 (B) by direct deposit, the minor, the person entering into
+9 the settlement on behalf of the minor, or the department of
+10 child services shall provide the person or entity with whom
+11 the minor has settled the claim with the information
+12 sufficient to complete an electronic transfer of settlement
+13 funds into the account established under this subdivision
+14 and notice of the deposit must be delivered by personal
+15 service or first class mail to the minor and the person
+16 entering into the settlement agreement on behalf of the
+17 minor; or
+18 (C) through the purchase of an annuity, direct payment
+19 must be made to the issuer of the annuity with the minor
+20 designated as the sole beneficiary of the annuity.
+21 (b) In the event that a person under this section elects to deposit
+22 the moneys received on behalf of the minor into a restricted
+23 savings account of a financial institution, the person may execute
+24 documents to open and administer the restricted savings account
+25 on behalf of the minor.
+26 (c) In the event that a person under this section elects to deposit
+27 the moneys received on behalf of the minor into a restricted
+28 savings account of a financial institution, the restricted savings
+29 account is exempt from IC 32-34-1.5 until the earlier of one (1) of
+30 the events described in section 4 of this chapter.
+31 Sec. 4. (a) The moneys in a minor's restricted savings or other
+32 restricted investment account, trust account, or trust subaccount
+33 established under section 3 of this chapter may not be withdrawn,
+34 removed, paid out, or transferred by any person, including the
+35 minor, except as follows:
+36 (1) Under a court order.
+37 (2) Upon the minor attaining the age of majority or being
+38 otherwise emancipated.
+39 (3) Upon the minor's death.
+40 (b) Upon the minor's or account holder's death, the balance of
+41 the account must be paid:
+42 (1) to a beneficiary of a transfer on death transfer in
+2025 IN 1587—LS 7698/DI 141
+
+16
+1 accordance with IC 32-17-14; or
+2 (2) in the absence of a beneficiary designation of a transfer on
+3 death transfer, in accordance with IC 29.
+4 Sec. 5. A signed settlement agreement entered into on behalf of
+5 the minor in compliance with section 1 of this chapter:
+6 (1) is binding on the minor without the need for court
+7 approval or review;
+8 (2) has the same force and effect as if the minor were a
+9 competent adult entering into the settlement agreement;
+10 (3) serves to fully release all claims of the minor encompassed
+11 by the settlement agreement; and
+12 (4) may be relied on by a financial institution or other entity
+13 in lieu of a court order when:
+14 (A) opening a restricted savings or other restricted
+15 investment account; or
+16 (B) purchasing an annuity on behalf of a minor under this
+17 chapter.
+18 Sec. 6. (a) A person or entity:
+19 (1) against whom a minor has a claim; and
+20 (2) that settles the claim with the minor in good faith under
+21 this chapter;
+22 is immune from civil liability to the minor from any claims arising
+23 from the settlement of the claim.
+24 (b) An insurer who in good faith transfers funds at the direction
+25 of the settling minor or the minor's representative:
+26 (1) into a restricted savings or other restricted investment
+27 account; or
+28 (2) to purchase an annuity;
+29 is immune from civil liability to the minor or the minor's
+30 representative for any claims arising from the use of the funds
+31 after the transfer is completed.
+32 (c) A financial institution who in good faith opens a restricted
+33 savings or other restricted investment account at the direction of
+34 the minor or the minor's representative who entered into a
+35 settlement agreement is immune from civil liability to the minor or
+36 the minor's representative for any claims arising from the use of
+37 the funds in the restricted savings or other restricted investment
+38 account.
+39 Sec. 7. (a) Nothing in this chapter may be construed to prevent:
+40 (1) any person acting on behalf of a minor from:
+41 (A) filing for guardianship, limited guardianship, or
+42 conservatorship in the appropriate district court; and
+2025 IN 1587—LS 7698/DI 141
+
+17
+1 (B) requesting the district court to approve the settlement
+2 on behalf of the minor and oversee the settlement
+3 proceeds; or
+4 (2) the minor or any person acting on behalf of the minor
+5 from filing in an appropriate district court and requesting the
+6 district court to approve:
+7 (A) the settlement agreement;
+8 (B) the affidavit or verified statement of the person
+9 entering into the settlement agreement;
+10 (C) the terms and disposition of the settlement proceeds; or
+11 (D) any other matter or agreement relating to or arising
+12 from the claims encompassed by the settlement agreement.
+13 (b) A district court shall award any docket fees required to file
+14 an action described in subsection (a)(2) to the minor or person
+15 acting on behalf of the minor.
+2025 IN 1587—LS 7698/DI 141

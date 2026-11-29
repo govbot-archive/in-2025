@@ -1,0 +1,274 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 290
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 6-1.1-18.5-31; IC 6-3.6.
+Synopsis: Local taxes in certain municipalities. Requires the
+department of local government finance to increase the maximum
+permissible property tax levy for certain qualifying municipalities for
+property taxes first due and payable in 2025 to include all debt service
+levies of the qualifying municipality for property taxes first due and
+payable in 2025. Specifies that the adjustment is a one time and
+permanent increase. Changes the local income tax trust account
+threshold percentage of a county that contains a qualifying
+municipality, which is used for purposes of determining whether the
+county shall receive a supplemental distribution. Modifies the certified
+share allocation determination for a qualifying municipality.
+Effective: Upon passage.
+Walker K, Holdman
+January 13, 2025, read first time and referred to Committee on Tax and Fiscal Policy.
+2025 IN 290—LS 6791/DI 120
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 290
+A BILL FOR AN ACT to amend the Indiana Code concerning
+taxation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 6-1.1-18.5-31 IS ADDED TO THE INDIANA
+2 CODE AS A NEW SECTION TO READ AS FOLLOWS
+3 [EFFECTIVE UPON PASSAGE]: Sec. 31. (a) This section applies
+4 only to counties that contain at least four (4) municipalities each
+5 with a population greater than forty thousand (40,000), as
+6 determined by the most recent federal decennial census.
+7 (b) As used in this section, "maximum levy to assessed value
+8 comparison" refers to the maximum property tax levy to property
+9 assessed value comparison determined under subsection (e).
+10 (c) As used in this section, "municipality" means a city or town.
+11 (d) As used in this section, "qualifying municipality" means a
+12 municipality that meets the condition set forth in subsection (f).
+13 (e) The department of local government finance shall, before
+14 August 1, determine a maximum property tax levy to property
+15 assessed value comparison for all municipalities statewide using the
+16 following formula:
+17 STEP ONE: For each municipality, determine the
+2025 IN 290—LS 6791/DI 120
+
+2
+1 municipality's maximum permissible ad valorem property tax
+2 levy for taxes first due and payable in 2024.
+3 STEP TWO: For each municipality, determine the total
+4 property assessed value of the municipality, as certified by the
+5 county auditor, for taxes first due and payable in 2024.
+6 STEP THREE: For each municipality, determine the quotient
+7 of:
+8 (A) STEP ONE; divided by
+9 (B) STEP TWO;
+10 expressed as a percentage.
+11 (f) This section applies only to a municipality in which for taxes
+12 first due and payable in 2025, the municipality has a maximum
+13 levy to assessed value comparison that is in the lowest twentieth
+14 percentile of municipalities under STEP THREE of subsection (e)
+15 when compared to all municipalities statewide.
+16 (g) If this section applies, the executive of a qualified
+17 municipality may, not later than July 1, 2025, and after receiving
+18 approval by the legislative body, submit a petition to the
+19 department of local government finance to increase the maximum
+20 permissible ad valorem property tax levy of a qualified
+21 municipality under this subsection. If a petition is submitted under
+22 this subsection, the department of local government finance shall
+23 increase the maximum permissible ad valorem property tax levy
+24 of the qualifying municipality for property taxes first due and
+25 payable in 2025 to include all debt service levies of the qualifying
+26 municipality for property taxes first due and payable in 2025.
+27 (h) An adjustment under this section is a one (1) time and
+28 permanent increase. The qualifying municipality's ad valorem
+29 property tax levy for property taxes first due and payable in 2025,
+30 as adjusted under this section, shall be used in the determination
+31 of the qualifying municipality's maximum permissible ad valorem
+32 property tax levy under this chapter for property taxes first due
+33 and payable in 2026 and thereafter.
+34 (i) Notwithstanding STEP ONE of section 3(a) of this chapter,
+35 for purposes of determining a qualified municipality's maximum
+36 permissible ad valorem property tax levy for property taxes first due
+37 and payable in 2026, the amount determined in STEP ONE of section
+38 3(a) of this chapter shall be the result determined in STEP TWO of the
+39 following calculation:
+40 STEP ONE: Determine a qualified municipality's maximum
+41 permissible ad valorem property tax levy for property taxes
+42 first due and payable in 2025 without regard to the
+2025 IN 290—LS 6791/DI 120
+
+3
+1 adjustment under this section.
+2 STEP TWO: Determine the sum of:
+3 (A) STEP ONE; plus
+4 (B) the amount of the adjustment under this section.
+5 This calculation only applies to determining a qualified
+6 municipality's maximum ad valorem property tax levy for
+7 property taxes first due and payable in 2026 and not to a
+8 determination for any other tax year.
+9 (j) This section expires June 30, 2030.
+10 SECTION 2. IC 6-3.6-6-12, AS AMENDED BY P.L.247-2017,
+11 SECTION 20, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+12 UPON PASSAGE]: Sec. 12. (a) Except as provided in this chapter and
+13 IC 6-3.6-11, this section applies to an allocation of certified shares in
+14 all counties.
+15 (b) The allocation amount of a civil taxing unit during a calendar
+16 year must be based on the amounts for the calendar year preceding the
+17 distribution year and is equal to the amount determined using the
+18 following formula:
+19 STEP ONE: Determine the sum of the total property taxes being
+20 imposed by the civil taxing unit.
+21 STEP TWO: Determine the sum of the following:
+22 (A) Amounts appropriated from property taxes to pay the
+23 principal of or interest on any debenture or other debt
+24 obligation issued after June 30, 2005, other than an obligation
+25 described in subsection (c).
+26 (B) Amounts appropriated from property taxes to make
+27 payments on any lease entered into after June 30, 2005, other
+28 than a lease described in subsection (d).
+29 STEP THREE: Subtract the STEP TWO amount from the STEP
+30 ONE amount.
+31 STEP FOUR: Determine the sum of:
+32 (A) the STEP THREE amount; plus
+33 (B) the civil taxing unit's certified shares plus the amount
+34 distributed under section 3(a)(2) of this chapter for the
+35 previous calendar year; plus
+36 (C) in the case of a qualifying municipality as defined in
+37 IC 6-1.1-18.5-31(d) that is located in a county described in
+38 IC 6-1.1-18.5-31(a), and only for the allocation of certified
+39 shares in 2026, the amount of the levy for the
+40 municipality's debt service and lease rental funds that was
+41 certified in 2025. This clause expires January 1, 2027.
+42 The allocation amount is subject to adjustment as provided in
+2025 IN 290—LS 6791/DI 120
+
+4
+1 IC 36-8-19-7.5.
+2 (c) Except as provided in this subsection, an appropriation for the
+3 calendar year preceding the distribution year from property taxes to
+4 repay interest and principal of a debt obligation is not deducted from
+5 the allocation amount for a civil taxing unit if:
+6 (1) the debt obligation was issued; and
+7 (2) the proceeds were appropriated from property taxes;
+8 to refund or otherwise refinance a debt obligation or a lease issued
+9 before July 1, 2005. However, an appropriation from property taxes
+10 related to a debt obligation issued after June 30, 2005, is deducted if
+11 the debt extends payments on a debt or lease beyond the time in which
+12 the debt or lease would have been payable if the debt or lease had not
+13 been refinanced or increases the total amount that must be paid on a
+14 debt or lease in excess of the amount that would have been paid if the
+15 debt or lease had not been refinanced. The amount of the deduction is
+16 the annual amount for each year of the extension period or the annual
+17 amount of the increase over the amount that would have been paid.
+18 (d) Except as provided in this subsection, an appropriation for the
+19 calendar year preceding the distribution year from property taxes to
+20 make payments on a lease is not deducted from the allocation amount
+21 for a civil taxing unit if:
+22 (1) the lease was issued; and
+23 (2) the proceeds were appropriated from property taxes;
+24 to refinance a debt obligation or lease issued before July 1, 2005.
+25 However, an appropriation from property taxes related to a lease
+26 entered into after June 30, 2005, is deducted if the lease extends
+27 payments on a debt or lease beyond the time in which the debt or lease
+28 would have been payable if the debt or lease had not been refinanced
+29 or increases the total amount that must be paid on a debt or lease in
+30 excess of the amount that would have been paid if the debt or lease had
+31 not been refinanced. The amount of the deduction is the annual amount
+32 for each year of the extension period or the annual amount of the
+33 increase over the amount that would have been paid.
+34 SECTION 3. IC 6-3.6-9-15, AS AMENDED BY P.L.239-2023,
+35 SECTION 15, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+36 UPON PASSAGE]: Sec. 15. (a) If the budget agency determines that
+37 the balance in a county trust account exceeds fifteen percent (15%) (or
+38 the percentage set forth in subsection (g), if applicable) of the
+39 certified distributions to be made to the county in the determination
+40 year, the budget agency shall make a supplemental distribution to the
+41 county from the county's trust account. The budget agency shall use the
+42 trust account balance as of December 31 of the year that precedes the
+2025 IN 290—LS 6791/DI 120
+
+5
+1 determination year by two (2) years (referred to as the "trust account
+2 balance year" in this section).
+3 (b) A supplemental distribution described in subsection (a) must be:
+4 (1) made at the same time as the determinations are provided to
+5 the county auditor under subsection (d)(3); and
+6 (2) allocated in the same manner as certified distributions for the
+7 purposes described in this article.
+8 (c) The amount of a supplemental distribution described in
+9 subsection (a) is equal to the amount by which:
+10 (1) the balance in the county trust account; minus
+11 (2) the amount of any supplemental or special distribution that has
+12 not yet been accounted for in the last known balance of the
+13 county's trust account;
+14 exceeds fifteen percent (15%) (or the percentage set forth in
+15 subsection (g), if applicable) of the certified distributions to be made
+16 to the county in the determination year.
+17 (d) For a county that qualifies for a supplemental distribution under
+18 this section in a year, the following apply:
+19 (1) Before February 15, the budget agency shall update the
+20 information described in section 9 of this chapter to include the
+21 excess account balances to be distributed under this section.
+22 (2) Before May 2, the budget agency shall provide the amount of
+23 the supplemental distribution for the county to the department of
+24 local government finance and to the county auditor.
+25 (3) The department of local government finance shall determine
+26 for the county and each taxing unit within the county:
+27 (A) the amount and allocation of the supplemental distribution
+28 attributable to the taxes that were imposed as of December 31
+29 of the trust account balance year, including any specific
+30 distributions for that year; and
+31 (B) the amount of the allocation for each of the purposes set
+32 forth in this article, using the allocation percentages in effect
+33 in the trust account balance year.
+34 The department of local government finance shall provide these
+35 determinations to the county auditor before May 16 of the
+36 determination year.
+37 (4) Before June 1, the county auditor shall distribute to each
+38 taxing unit the amount of the supplemental distribution that is
+39 allocated to the taxing unit under subdivision (3). However, for a
+40 county with a former tax to provide for a levy freeze under
+41 IC 6-3.6-11-1, the supplemental distribution shall first be
+42 distributed as determined in any resolution adopted under
+2025 IN 290—LS 6791/DI 120
+
+6
+1 IC 6-3.6-11-1(d).
+2 For determinations before 2019, the tax rates in effect under and the
+3 allocation methods specified in the former income tax laws shall be
+4 used for the determinations under subdivision (3).
+5 (e) For any part of a supplemental distribution attributable to
+6 property tax credits under a former income tax or IC 6-3.6-5, the
+7 adopting body for the county may allocate the supplemental
+8 distribution to property tax credits for not more than the three (3) years
+9 after the year the supplemental distribution is received.
+10 (f) Any income earned on money held in a trust account established
+11 for a county under this chapter shall be deposited in that trust account.
+12 (g) This subsection applies only to counties that contain at least
+13 four (4) municipalities (cities or towns) each with a population
+14 greater than forty thousand (40,000), as determined by the most
+15 recent federal decennial census, in which at least one (1) of those
+16 municipalities meets the definition of a qualifying municipality
+17 under IC 6-1.1-18.5-31(d). The following percentages apply for
+18 purposes of the determinations under subsections (a) and (c):
+19 (1) For the determination year beginning after December 31,
+20 2025, and ending before January 1, 2027, twelve and
+21 five-tenths percent (12.5%).
+22 (2) For the determination year beginning after December 31,
+23 2026, and ending before January 1, 2028, ten percent (10%).
+24 (3) For a determination year beginning after December 31,
+25 2027, and ending before January 1, 2033, seven and
+26 five-tenths percent (7.5%).
+27 The percentages under this subsection apply only to those years
+28 specified in subdivisions (1) through (3) and not to any other years.
+29 This subsection expires June 30, 2034.
+30 SECTION 4. An emergency is declared for this act.
+2025 IN 290—LS 6791/DI 120

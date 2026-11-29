@@ -433,6 +433,7 @@
     "division_id": "ocd-division/country:us/state:in"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T10:24:34Z"
+    "logs_latest_update": "2026-11-29T10:24:34Z",
+    "text_extraction_latest_update": "2026-11-29T10:59:37.311433Z"
   }
 }

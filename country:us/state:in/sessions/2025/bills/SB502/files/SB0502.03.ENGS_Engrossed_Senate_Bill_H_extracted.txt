@@ -1,0 +1,116 @@
+Title: 
+Official Title: 
+Source: versions - Engrossed Senate Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+*SB0502.2*
+Reprinted
+February 14, 2025
+SENATE BILL No. 502
+_____
+DIGEST OF SB 502 (Updated February 13, 2025 3:41 pm - DI 119)
+Citations Affected: Noncode.
+Synopsis: Attachments to utility poles. Requires a person, other than
+an electricity supplier, that seeks authorization to attach
+communications service equipment to a utility pole utilizing funds from
+certain state or federal programs to report specified information to the
+Indiana broadband office (office) on a quarterly basis regarding
+attachment requests made by the person during the reporting period.
+Requires the office to post the quarterly reports on the office's website.
+Authorizes the office to adopt guidelines to implement these
+provisions. Provides that these provisions expire July 1, 2030.
+Effective: July 1, 2025.
+Zay, Koch
+January 14, 2025, read first time and referred to Committee on Utilities.
+February 6, 2025, amended, reported favorably — Do Pass.
+February 13, 2025, read second time, amended, ordered engrossed.
+SB 502—LS 7289/DI 119
+
+Reprinted
+February 14, 2025
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 502
+A BILL FOR AN ACT concerning utilities.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. [EFFECTIVE JULY 1, 2025] (a) The following
+2 definitions apply throughout this SECTION:
+3 (1) "Attaching entity" means a person, other than an
+4 electricity supplier as defined in IC 8-1-2.3-2(b), that seeks an
+5 attachment, or has an attachment, to a pole.
+6 (2) "Attachment request" means a request made by an
+7 attaching entity to a pole owner for authorization to install
+8 communications service equipment on one (1) or more poles
+9 owned by the pole owner utilizing funds obtained by the
+10 attaching entity from a state or federal program directly
+11 related to the expansion of communications services to rural
+12 areas.
+13 (3) "Communications service equipment" means any
+14 equipment or facility used to provide communications service
+15 (as defined in IC 8-1-32.5-3).
+16 (4) "Office" refers to the Indiana broadband office.
+17 (5) "Pole" refers to an electric distribution pole.
+SB 502—LS 7289/DI 119
+
+2
+1 (6) "Pole owner" means a person that owns or controls one (1)
+2 or more poles.
+3 (b) Beginning with the calendar quarter ending September 30,
+4 2025, an attaching entity shall report to the office, on a quarterly
+5 basis and in the form and manner prescribed by the office, the
+6 following information with respect to the reporting period:
+7 (1) The name of the attaching entity.
+8 (2) The name of each pole owner to whom the attaching entity
+9 submitted an attachment request.
+10 (3) For each attachment request identified under subdivision
+11 (2):
+12 (A) the date of the attachment request;
+13 (B) the county in which each pole included in the
+14 attachment request is located; and
+15 (C) the date an authorization or denial for the attachment
+16 request was issued, as applicable.
+17 (c) Upon receiving a report from an attaching entity under
+18 subsection (b), the office shall publish the report on the office's
+19 website.
+20 (d) The office may adopt guidelines to implement this
+21 SECTION.
+22 (e) This SECTION expires July 1, 2030.
+SB 502—LS 7289/DI 119
+
+3
+COMMITTEE REPORT
+Mr. President: The Senate Committee on Utilities, to which was
+referred Senate Bill No. 502, has had the same under consideration and
+begs leave to report the same back to the Senate with the
+recommendation that said bill be AMENDED as follows:
+Delete the title and insert the following:
+A BILL FOR AN ACT concerning utilities.
+Delete everything after the enacting clause and insert the following:
+(SEE TEXT OF BILL)
+and when so amended that said bill do pass.
+(Reference is to SB 502 as introduced.)
+KOCH, Chairperson
+Committee Vote: Yeas 9, Nays 1.
+_____
+SENATE MOTION
+Mr. President: I move that Senate Bill 502 be amended to read as
+follows:
+Page 1, line 3, delete "person" and insert "person, other than an
+electricity supplier as defined in IC 8-1-2.3-2(b),".
+Page 1, line 8, delete "owner." and insert "owner utilizing funds
+obtained by the attaching entity from a state or federal program
+directly related to the expansion of communications services to
+rural areas.".
+(Reference is to SB 502 as printed February 7, 2025.)
+ZAY
+SB 502—LS 7289/DI 119

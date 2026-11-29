@@ -1,0 +1,434 @@
+Title: 
+Official Title: 
+Source: versions - Introduced Senate Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+SENATE BILL No. 423
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 8-1-44.
+Synopsis: Small modular nuclear reactor pilot program. Establishes
+the small modular nuclear reactor partnership pilot program (program).
+Provides that certain electric utilities (eligible utilities) may partner
+with one or more other specified types of partners (eligible partners) to
+develop one or more small modular nuclear reactors (SMRs) at an
+eligible project site, subject to the approval of the Indiana utility
+regulatory commission (IURC). For purposes of these provisions,
+provides that an eligible project site is: (1) a location in Indiana; or (2)
+the site of a nuclear energy facility that supplies electricity to Indiana
+retail customers on July 1, 2011. Provides that the IURC may approve
+a project under the program at not more than two eligible project sites.
+Provides that an eligible utility that seeks to develop a project with one
+or more eligible partners may petition the IURC for approval to
+participate in the program. Sets forth the information that an eligible
+utility's petition must include. Sets forth the factors that the IURC must
+consider in reviewing a petition. Requires the IURC to issue a final
+order approving or denying a petition not later than 180 days after
+receiving the petition and the eligible utility's complete case in chief,
+subject to the IURC's right to extend the time for review if the eligible
+utility does not object to the extension. Provides that the IURC shall
+approve a petition if the IURC makes specified findings. Provides that
+an eligible utility may petition the IURC for approval to incur, before
+obtaining a certificate of convenience and necessity to construct an
+SMR under the program, eligible project development costs. Defines
+"eligible project development costs" as project development costs that:
+(1) have been, or are reasonably estimated to be, incurred by an eligible
+(Continued next page)
+Effective: July 1, 2025.
+Koch
+January 13, 2025, read first time and referred to Committee on Utilities.
+2025 IN 423—LS 7483/DI 101
+
+Digest Continued
+utility in the development of one or more SMRs under the program;
+and (2) have not been and will not be recovered by the eligible utility
+through contributions of any money, services, or property provided at
+no cost to the eligible utility by an eligible partner or a governmental
+agency. Sets forth certain factors that the IURC must consider in
+reviewing an eligible utility's petition to incur eligible project
+development costs. Provides that if an eligible utility receives approval
+to incur eligible project development costs, the eligible utility may
+petition the IURC for the approval of a rate schedule that periodically
+adjusts the eligible utility's rates and charges to provide for the timely
+recovery of eligible project development costs. Provides that an eligible
+utility that receives approval to recover eligible project development
+costs shall: (1) recover 80% of the approved eligible project
+development costs under the approved rate schedule; and (2) defer the
+remaining 20% of approved eligible project development costs for
+recovery as part of the eligible utility's next general rate case before the
+IURC. Provides that actual project development costs that are incurred
+by an eligible utility and that exceed the approved amount of eligible
+project development costs may not be included in rates unless shown
+by the eligible utility to be necessary and prudent, and unless approved
+by the IURC.
+22002255 IINN 442233——LLSS 77448833//DDII 110011
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+SENATE BILL No. 423
+A BILL FOR AN ACT to amend the Indiana Code concerning
+utilities.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 8-1-44 IS ADDED TO THE INDIANA CODE AS
+2 A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]:
+4 Chapter 44. Pilot Program for Small Modular Nuclear Reactor
+5 Partnerships
+6 Sec. 1. As used in this chapter, "certificate of public convenience
+7 and necessity", or "CPCN", means a certificate required under
+8 IC 8-1-8.5-2 for the construction, purchase, or lease of any facility
+9 for the generation of electricity to be directly or indirectly used for
+10 the furnishing of public utility service.
+11 Sec. 2. As used in this chapter, "commission" refers to the
+12 Indiana utility regulatory commission created by IC 8-1-1-2.
+13 Sec. 3. As used in this chapter, "eligible partner" means any of
+14 the following:
+15 (1) An eligible utility.
+2025 IN 423—LS 7483/DI 101
+
+2
+1 (2) A person that is a current or prospective customer of an
+2 eligible utility and that commits to:
+3 (A) use electricity generated by an SMR to be constructed
+4 under the program; or
+5 (B) host on the person's premises an SMR to be
+6 constructed under the program.
+7 (3) A capital partner or third party investor.
+8 (4) A military installation (as defined in IC 1-1-16-5).
+9 (5) A reuse authority established under IC 36-7-30-3 for a
+10 military base reuse area established under IC 36-7-30-10.
+11 (6) A manufacturer of SMRs.
+12 (7) A state educational institution (as defined in
+13 IC 21-7-13-32).
+14 Sec. 4. As used in this chapter, "eligible partnership" means a
+15 group or entity, however organized, that:
+16 (1) consists of:
+17 (A) at least one (1) eligible utility; and
+18 (B) one (1) or more other eligible partners described in
+19 section 3(1) through 3(6) of this chapter; and
+20 (2) is formed for the purpose of developing one (1) or more
+21 SMRs at an eligible project site under the program.
+22 Sec. 5. As used in this chapter, "eligible project development
+23 costs" means project development costs that:
+24 (1) have been incurred, or are reasonably estimated to be
+25 incurred, by an eligible utility in the development of one (1) or
+26 more SMRs under the program; and
+27 (2) have not been and will not be recovered by the eligible
+28 utility through contributions of any money, services, or
+29 property that have been or will be provided at no cost to the
+30 eligible utility by any:
+31 (A) eligible partner with whom the eligible utility has
+32 entered into an eligible partnership under this chapter; or
+33 (B) governmental agency.
+34 Sec. 6. As used in this chapter, "eligible project site" means:
+35 (1) a location in Indiana; or
+36 (2) the site of a nuclear energy production or generating
+37 facility that supplies electricity to Indiana retail customers on
+38 July 1, 2011.
+39 Sec. 7. As used in this chapter, "eligible utility" means a utility
+40 listed in 170 IAC 4-7-2(a) and any successor in interest to that
+41 utility.
+42 Sec. 8. As used in this chapter, "program" refers to the small
+2025 IN 423—LS 7483/DI 101
+
+3
+1 modular nuclear reactor partnership pilot program established by
+2 section 12 of this chapter.
+3 Sec. 9. As used in this chapter, "project" refers to a project for
+4 the construction, purchase, or lease of one (1) or more SMRs at an
+5 eligible project site for the generation of electricity to be directly
+6 or indirectly used to furnish public utility service to Indiana
+7 customers.
+8 Sec. 10. As used in this chapter, "project development costs"
+9 means costs that have been incurred, or are reasonably estimated
+10 to be incurred, in the development of one (1) or more SMRs under
+11 the program, including:
+12 (1) evaluation, design, and engineering costs;
+13 (2) costs for federal approvals and licensing;
+14 (3) costs for environmental analyses and permitting;
+15 (4) early site permit (as defined in 10 CFR 52.1) costs;
+16 (5) equipment procurement costs; and
+17 (6) authorized carrying costs.
+18 Sec. 11. As used in this chapter, "small modular nuclear
+19 reactor", or "SMR", has the meaning set forth in
+20 IC 8-1-8.5-12.1(a).
+21 Sec. 12. (a) The small modular nuclear reactor partnership pilot
+22 program is established to:
+23 (1) facilitate the development of SMRs for the purpose of
+24 providing a reliable source of electricity to meet the growing
+25 demand for electric utility service necessary to:
+26 (A) ensure the welfare and enhance the quality of life of
+27 Indiana residents and businesses; and
+28 (B) attract and retain businesses and provide economic
+29 development opportunities for Indiana communities; and
+30 (2) reduce the costs that would otherwise be borne by eligible
+31 utilities and their ratepayers by enabling eligible utilities to
+32 partner with one (1) or more eligible partners to share the
+33 costs and risks associated with developing one (1) or more
+34 SMRs to be directly or indirectly used to furnish public utility
+35 service to Indiana customers.
+36 (b) The commission may consult with:
+37 (1) the United States Nuclear Regulatory Commission;
+38 (2) the department of environmental management; or
+39 (3) any other relevant state or federal regulatory agency with
+40 jurisdiction over the construction or operation of nuclear
+41 generating facilities;
+42 to the extent necessary to ensure the compliance of any eligible
+2025 IN 423—LS 7483/DI 101
+
+4
+1 utility or eligible partnership with all applicable federal and state
+2 laws and regulations, or as necessary to review or issue orders on
+3 petitions under sections 13 and 14 of this chapter.
+4 (c) The commission may approve a project at not more than two
+5 (2) eligible project sites under the program.
+6 Sec. 13. (a) An eligible utility that seeks to develop a project with
+7 one (1) or more eligible partners may petition the commission, in
+8 the form and manner prescribed by the commission, for approval
+9 to participate in the program. The eligible utility must file with the
+10 petition the eligible utility's case in chief, which must contain the
+11 information and supporting documentation regarding the factors
+12 the commission must consider under subsection (c). A petition must
+13 include, at the minimum, the following information:
+14 (1) A statement identifying each eligible partner participating
+15 in the eligible partnership, including the contact information
+16 for a representative of the eligible partner to whom the
+17 commission may direct all communications concerning the
+18 proposed project.
+19 (2) For each eligible partner identified under subdivision (1),
+20 a description of the funds, property, or services that the
+21 eligible partner plans to contribute to the project, including
+22 an estimate of the amount or value of the funds, property, or
+23 services to be provided.
+24 (3) For each eligible partner identified under subdivision (2)
+25 that plans to provide financing for or otherwise invest
+26 financially in the project, any information the commission
+27 may require in considering the creditworthiness of the eligible
+28 partner, including:
+29 (A) the eligible partner's investment grade rating;
+30 (B) guarantees of a parent company of the eligible partner
+31 that has an investment grade rating; or
+32 (C) a bank reference letter or bonding commitment on
+33 behalf of the eligible partner;
+34 as may be applicable.
+35 (4) For any eligible partner identified under subdivision (1)
+36 and described in section 3(2) of this chapter:
+37 (A) an estimate of the electricity that:
+38 (i) is to be generated by an SMR developed under
+39 project; and
+40 (ii) the eligible partner anticipates using; or
+41 (B) a description of the location and site characteristics of
+42 the eligible partner's premises on which an SMR developed
+2025 IN 423—LS 7483/DI 101
+
+5
+1 under the project is to be located;
+2 as applicable.
+3 (5) The address or geographic coordinates for, or a legal or
+4 other description that sufficiently identifies the location of, the
+5 proposed eligible project site.
+6 (6) For each SMR to be developed as part of the project,
+7 information as to the following, to the extent known at the
+8 time of the petition:
+9 (A) The capacity.
+10 (B) The manufacturer.
+11 (C) Any technical configurations or specifications that may
+12 be required by the commission.
+13 (D) The proposed location of the SMR on the proposed
+14 project site.
+15 (7) An anticipated timeline for the following:
+16 (A) Performing project development activities.
+17 (B) Incurring project development costs, including any
+18 eligible project development costs.
+19 (C) The anticipated date by which the eligible partnership
+20 will make a decision as to whether to seek a CPCN under
+21 IC 8-1-8.5.
+22 (8) Any efforts by the eligible utility or the eligible
+23 partnership to pursue funding opportunities from the United
+24 States Department of Energy to offset project development
+25 costs or construction costs in connection with the proposed
+26 project.
+27 (9) Any other information that the commission may require
+28 to enable the commission to conduct a review under
+29 subsection (c) or make the findings set forth in subsection (d).
+30 (b) If more than one (1) eligible utility is part of an eligible
+31 partnership that seeks to develop a project for approval to
+32 participate in the program, the eligible utilities shall jointly file the
+33 petition required under this section. However, each eligible utility
+34 that is part of the eligible partnership and that seeks approval to
+35 incur eligible project development costs under section 14 of this
+36 chapter must separately file a petition with the commission under
+37 section 14 of this chapter. In any case in which more than one (1)
+38 eligible utility files a joint petition under this section, a reference
+39 in this section to one (1) eligible utility is a reference to all eligible
+40 utilities filing the joint petition.
+41 (c) In reviewing a petition and supporting case in chief under
+42 this section, the commission shall consider the following:
+2025 IN 423—LS 7483/DI 101
+
+6
+1 (1) Whether the proposed project is consistent with:
+2 (A) the purposes set forth in section 12(a) of this chapter;
+3 and
+4 (B) any rules adopted by the commission under this
+5 chapter.
+6 (2) The factors set forth in IC 8-1-8.5-12.1(c)(1)(A) and
+7 IC 8-1-8.5-12.1(c)(1)(B) with respect to any SMR that is to be
+8 developed as part of the project, giving due regard to
+9 IC 8-1-8.5-12.1(c)(2) that applies in the context of a petition
+10 for a CPCN.
+11 (3) Whether the eligible utility has provided adequate
+12 assurances that if the eligible utility seeks a CPCN in
+13 connection with the project, the eligible utility will comply
+14 with all requirements set forth in IC 8-1-8.5 and in rules
+15 adopted under IC 8-1-8.5-12.1.
+16 (4) Whether the timeline set forth in the eligible utility's
+17 petition under subsection (a)(7) is reasonable and
+18 demonstrates a likelihood that the eligible utility will seek a
+19 CPCN under IC 8-1-8.5.
+20 (d) The commission shall issue a final order approving or
+21 denying a petition under this section not later than one hundred
+22 eighty (180) days after receiving the petition and complete case in
+23 chief. However, if the commission makes a docket entry extending
+24 the procedural schedule and the eligible utility does not object to
+25 the entered extension, the commission may extend the one hundred
+26 eighty (180) day time frame for issuing a final order under this
+27 subsection for the amount of time set forth in the docket entry. The
+28 commission shall approve a petition if the commission makes the
+29 following findings:
+30 (1) That the proposed project is consistent with:
+31 (A) the purposes set forth in section 12(a) of this chapter;
+32 and
+33 (B) any rules adopted by the commission under this
+34 chapter.
+35 (2) That if the eligible utility seeks a CPCN in connection with
+36 the project, the eligible utility will comply with all
+37 requirements set forth in IC 8-1-8.5 and in rules adopted
+38 under IC 8-1-8.5-12.1.
+39 (3) That the timeline set forth in the eligible utility's petition
+40 under subsection (a)(7) is reasonable and demonstrates a
+41 likelihood that the eligible utility will seek a CPCN under
+42 IC 8-1-8.5.
+2025 IN 423—LS 7483/DI 101
+
+7
+1 Sec. 14. (a) An eligible utility may:
+2 (1) simultaneously with filing a petition under section 13 of
+3 this chapter for approval to participate in the program; or
+4 (2) at any time after filing a petition under section 13 of this
+5 chapter for approval to participate in the program;
+6 file with the commission a petition for approval to incur, before
+7 obtaining a CPCN for the project to be developed under the
+8 program, eligible project development costs. The eligible utility
+9 must file with the petition the eligible utility's case in chief, which
+10 must contain the information and supporting documentation
+11 regarding the factors the commission must consider under
+12 subsection (b).
+13 (b) In reviewing a petition and the supporting case in chief
+14 under this section, the commission shall consider the following:
+15 (1) The timeline set forth by the eligible utility under section
+16 13(a)(7) of this chapter in the eligible utility's petition for
+17 approval to participate in the program.
+18 (2) The amount of eligible project development costs the
+19 eligible utility anticipates incurring.
+20 (c) The commission shall review a petition filed under this
+21 section and issue a final order approving or denying the petition
+22 not later than one hundred eighty (180) days after receiving the
+23 petition and complete case in chief. However, if the commission
+24 makes a docket entry extending the procedural schedule and the
+25 eligible utility does not object to the entered extension, the
+26 commission may extend the one hundred eighty (180) day time
+27 frame for issuing a final order under this subsection for the
+28 amount of time set forth in the docket entry. In an order approving
+29 a petition under this section, the commission must make a finding
+30 as to the best estimate and reasonableness of eligible project
+31 development costs based on the evidence of record. If the
+32 commission denies the eligible utility's petition under section 13 of
+33 this chapter for approval to participate in the program, the eligible
+34 utility's petition under this section is considered denied, regardless
+35 of when the eligible utility's petition under this section was filed.
+36 (d) If an eligible utility has received approval from the
+37 commission under subsection (c) to incur eligible project
+38 development costs, the eligible utility may, at any time before or
+39 during the development and execution of the project approved
+40 under the program, petition the commission for the approval of a
+41 rate schedule that periodically adjusts the eligible utility's rates
+42 and charges to provide for the timely recovery of eligible project
+2025 IN 423—LS 7483/DI 101
+
+8
+1 development costs.
+2 (e) If, after reviewing an eligible utility's proposed rate schedule
+3 in a petition filed under subsection (d), the commission determines
+4 that the eligible utility has incurred or will incur eligible project
+5 development costs that are:
+6 (1) reasonable in amount;
+7 (2) necessary to support the development of a project under
+8 the program; and
+9 (3) consistent with the commission's finding as to the best
+10 estimate of eligible project development costs in the
+11 commission's order of approval under subsection (c);
+12 the commission shall approve the recovery of the eligible project
+13 development costs, subject to subsections (f) and (g). However, an
+14 eligible utility may not file adjustments to a rate schedule to adjust
+15 for cost recovery approved under this subsection more than one (1)
+16 time every twelve (12) months.
+17 (f) An eligible utility that recovers eligible project development
+18 costs under subsection (e) shall recover eighty percent (80%) of the
+19 approved eligible project development costs under the rate
+20 schedule approved under subsection (e) and shall defer the
+21 remaining twenty percent (20%) of approved eligible project
+22 development costs, including, to the extent applicable, depreciation,
+23 allowance for funds used during construction, and post in service
+24 carrying costs, based on the overall cost of capital most recently
+25 approved by the commission, and shall recover those eligible
+26 project development costs as part of the next general rate case that
+27 the eligible utility files with the commission. Actual eligible project
+28 development costs that are incurred by an eligible utility and that
+29 exceed the eligible utility's approved eligible project development
+30 costs may not be included in rates unless shown by the eligible
+31 utility to be necessary and prudent in supporting the development
+32 of the project and approved by the commission.
+33 (g) The recovery of an eligible utility's eligible project
+34 development costs through a periodic rate adjustment mechanism
+35 approved by the commission under subsection (e) must occur over
+36 a period that is equal to:
+37 (1) the period over which the approved eligible project
+38 development costs are incurred; or
+39 (2) three (3) years;
+40 whichever is less.
+41 (h) Reasonable and necessary eligible project development costs
+42 that are consistent with the commission's finding as to the best
+2025 IN 423—LS 7483/DI 101
+
+9
+1 estimate of eligible project development costs in the commission's
+2 order of approval under subsection (c) shall be recovered by an
+3 eligible utility by inclusion in the eligible utility's rates and charges
+4 regardless of whether:
+5 (1) a CPCN is issued with respect to the project for which the
+6 eligible project development costs are incurred; or
+7 (2) the project is canceled or completed.
+8 If an eligible utility does not seek approval of, or cost recovery for,
+9 eligible project development costs under this section, the
+10 commission may approve the deferral and amortization of eligible
+11 project development costs in accordance with the procedures set
+12 forth in IC 8-1-8.5-6.5 with respect to construction costs.
+13 Sec. 15. This chapter shall not be construed to affect the
+14 authority of the United States Nuclear Regulatory Commission.
+15 Sec. 16. The commission may adopt rules under IC 4-22-2 to
+16 implement this chapter.
+17 Sec. 17. This chapter expires July 1, 2035.
+2025 IN 423—LS 7483/DI 101

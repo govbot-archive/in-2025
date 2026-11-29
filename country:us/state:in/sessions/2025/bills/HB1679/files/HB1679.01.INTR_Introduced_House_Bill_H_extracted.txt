@@ -1,0 +1,1234 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1679
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-5; IC 3-6; IC 3-7; IC 3-8; IC 3-9-5-4;
+IC 3-11; IC 3-13; IC 5-8-1; IC 34-30-2.1-572; IC 36-1.
+Synopsis: Various elections matters. Modifies the definition of
+"candidate". Provides that certain documents and material generated
+for or used by a political party caucus to select a person to fill a
+vacancy in an elected office are the property of the political party.
+Requires a local government office to remain closed on general
+election day, unless the operation of the office is necessary for purposes
+of public safety or election day operations. Prescribes fees to be
+charged by the election division for particular products and services.
+Specifies the term of a chairman of a county election board and the
+process following a vacancy in the office of chairman. Provides that a
+person must: (1) be at least 18 years of age at the next general,
+municipal, or special election; (2) be a United States citizen; and (3)
+reside in a precinct continuously before a general, municipal, or special
+election for at least 30 days; to register to vote in that precinct and may,
+upon making a proper application, register to vote in that precinct.
+Establishes default times for the provision of absentee activity reports
+and other election day reports. Requires the county voter registration
+official to take certain actions concerning potential nonresidential
+addresses not later than August 1 of each year. Provides that the spouse
+of a service member may elect to use the same residence as the
+member. Requires a county voter registration office to conduct a voter
+list maintenance program at least once every 30 days. Allows a county
+voter registration office to use, for purposes of voter list maintenance:
+(1) information received by the county voter registration office
+indicating that a voter has moved to another state; (2) the return of an
+absentee ballot sent by the county voter registration office to a voter
+(Continued next page)
+Effective: Upon passage; July 1, 2025.
+Wesco
+January 21, 2025, read first time and referred to Committee on Elections and
+Apportionment.
+2025 IN 1679—LS 7713/DI 144
+
+Digest Continued
+because of an unknown or insufficient address. Requires a county voter
+registration office that receives information indicating that a voter has
+moved to another state to mail a specified form to the voter. Specifies
+that a full-time employee of the department of homeland security who
+is prohibited from participating in political activities is disqualified
+from assuming or being a candidate for an elected office. Requires a
+write-in candidate for a school board office to file a declaration of
+intent to be a write-in candidate with the county election board.
+Provides, for purposes of stating a candidate's affiliation with a political
+party in a declaration of candidacy, that if a candidate cast a
+nonpartisan ballot at an election held at either of the two most recent
+primary elections in which the candidate voted, a certification by the
+county chairman is required. Provides that the county election board is
+not required to compile information concerning precinct committeemen
+or state convention delegates as part of information that must be
+published and filed before a primary election. Requires candidates for
+school board office and their candidate's committees to file required
+instruments with the county election board. Allows the county election
+board, by unanimous vote of the board's entire membership, to use a
+binder instead of a paper envelope or bag in certain circumstances.
+Requires a voter registration application or absentee ballot application
+requested through electronic mail by a voter with print disabilities to
+be provided by electronic mail. (Current law permits providing these
+documents by fax in certain circumstances.) Repeals a provision that
+prohibits a voter from: (1) taking a digital image or photograph of the
+voter's ballot while in a polling place, except in specified
+circumstances; and (2) distributing or sharing the image using social
+media or by any other means. Requires that a voter entitled to cast an
+absentee ballot before an absentee voter board mark the voter's political
+party ballot selection on the electronic poll book instead of
+communicating the selection to the poll clerks. Permits a vendor to
+dispose of a voting system unit or an electronic poll book unit by
+transferring possession of the unit to a state or county historical society
+in Indiana. Specifies, with regard to filling a candidate vacancy for a
+local office, that an authorization to fill vacancies given to a county
+chairman or a county committee does not expire unless the
+authorization specifies an expiration date or limits the authorization to
+a named individual as chairman. Provides that action to fill an early
+candidate vacancy must be taken not earlier than May 8 after the
+primary election if the vacancy exists on a general or municipal
+election ballot. Provides that if only one person seeks to fill a vacancy
+in a local office held by a major political party, a caucus vote is not
+required and the county chairman may select that person to fill the
+vacancy. Provides that certain state officers are liable to impeachment
+for crime, incapacity, or negligence in office. (Current law provides
+that these officers are liable to impeachment for any misdemeanor in
+office.) Specifies a process by which an individual who files as a
+candidate for nomination or election to an office on a primary or
+special election ballot may submit a request to restrict access to the
+individual's home address by means of a listing of candidates for
+nomination or election on a primary or special election ballot. Requires
+the election division or the office where a declaration of candidacy for
+the primary election is filed (office) to take certain actions concerning
+restricted address. Provides immunity in some circumstances to the
+office and the election division. Specifies, for purposes of nepotism
+provisions, that the performance of the certain duties of an absentee
+voter board is not considered employment by a unit.
+22002255 IINN 11667799——LLSS 77771133//DDII 114444
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1679
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-5-2-6, AS AMENDED BY P.L.153-2024,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 6. (a) Except as provided in subsections (b) and
+4 (c), "candidate" means an individual who:
+5 (1) has taken the action necessary to qualify under Indiana law for
+6 listing on the ballot at an election or to become a write-in
+7 candidate;
+8 (2) has publicly announced or declared candidacy for an elected
+9 office; or
+10 (3) otherwise seeks nomination for or election to an elected office,
+11 regardless of whether the individual wins election to the office.
+12 (b) As used in IC 3-9, an individual becomes a "candidate" when the
+13 individual, the candidate's committee, or a person acting with the
+14 consent of the individual:
+15 (1) receives more than one hundred dollars ($100) in
+2025 IN 1679—LS 7713/DI 144
+
+2
+1 contributions; or
+2 (2) makes more than one hundred dollars ($100) in expenditures;
+3 (3) is required to file a written instrument designating a
+4 principal committee under IC 3-9-1-5.5 or IC 3-9-5-1;
+5 (4) is subject to campaign contribution limits under
+6 IC 3-9-2-1;
+7 (5) is subject to campaign expense restrictions under
+8 IC 3-9-3-1; or
+9 (6) is subject to requirements for campaign communications
+10 including fabricated media under IC 3-9-8.
+11 (c) As used in IC 3-13-1 and IC 3-13-2, "candidate" includes an
+12 individual filling a general or municipal election ballot vacancy under
+13 IC 3-13-1 or IC 3-13-2 when a county or town election board, the
+14 Indiana election commission, or a court has determined that the
+15 required action of:
+16 (1) the individual; or
+17 (2) another person under IC 3-13-1 or IC 3-13-2;
+18 is void or invalid.
+19 (d) As used in IC 3-14-3-18, "candidate" includes an individual
+20 described in IC 3-14-3-18(a).
+21 SECTION 2. IC 3-5-4-10 IS AMENDED TO READ AS FOLLOWS
+22 [EFFECTIVE JULY 1, 2025]: Sec. 10. (a) This section applies to:
+23 (1) a convention required or permitted under this title that is
+24 conducted by a political party to nominate candidates; or
+25 (2) a caucus conducted by a political party under IC 3-13 to:
+26 (A) nominate candidates; or
+27 (B) select a person to fill a vacancy in an elected office.
+28 (b) The ballots, poll lists, and other documents or material generated
+29 for or used by the convention or caucus are the property of the political
+30 party. This property shall be retained and preserved in the manner
+31 specified by the rules of the political party.
+32 SECTION 3. IC 3-5-4-13 IS ADDED TO THE INDIANA CODE
+33 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+34 1, 2025]: Sec. 13. (a) For purposes of this section, "local
+35 government office" means an office of a county, city, town,
+36 township, or school.
+37 (b) Unless the operation of a local government office is
+38 necessary for purposes of public safety or election day operations,
+39 a local government office must remain closed on general election
+40 day.
+41 SECTION 4. IC 3-6-4.2-15 IS ADDED TO THE INDIANA CODE
+42 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+2025 IN 1679—LS 7713/DI 144
+
+3
+1 UPON PASSAGE]: Sec. 15. (a) The election division shall charge
+2 the following fees for providing products and services:
+3 (1) For attendance at a meeting called under section 14 of this
+4 chapter, four hundred dollars ($400), with a late fee of fifty
+5 dollars ($50) if the fee is paid after a date specified by the
+6 election division.
+7 (2) For a set of all election related publications provided at a
+8 meeting called under section 14 of this chapter, seventy
+9 dollars ($70).
+10 (3) For the election division's publication of the Indiana
+11 election code, related statutes, and legislative summaries,
+12 twenty dollars ($20), which includes any subsequent pocket
+13 part supplement to the Indiana election code.
+14 (4) For a map showing election districts or precincts produced
+15 by the election division, ten dollars ($10).
+16 (b) The election division may waive a fee imposed under this
+17 section.
+18 SECTION 5. IC 3-6-5-8 IS AMENDED TO READ AS FOLLOWS
+19 [EFFECTIVE JULY 1, 2025]: Sec. 8. (a) The members of a county
+20 election board shall select one (1) of the appointed members to serve
+21 as chairman. The individual selected as chairman serves a term
+22 ending when the individual:
+23 (1) resigns as chairman; or
+24 (2) is no longer a member of the board;
+25 subject to the limitation under Article 15, Section 2 of the
+26 Constitution of the State of Indiana.
+27 (b) If a vacancy occurs in the office of chairman, the circuit
+28 court clerk serves as acting chairman until the board elects as
+29 chairman a member nominated by the county chairman of the
+30 political party who nominated the former chairman.
+31 (c) The circuit court clerk shall serve serves as secretary of the
+32 board.
+33 SECTION 6. IC 3-7-13-1 IS AMENDED TO READ AS FOLLOWS
+34 [EFFECTIVE JULY 1, 2025]: Sec. 1. A person who: must:
+35 (1) will be at least eighteen (18) years of age at the next general,
+36 municipal, or special election;
+37 (2) is be a United States citizen; and
+38 (3) resides reside in a precinct continuously before a general,
+39 municipal, or special election for at least thirty (30) days;
+40 to register to vote in that precinct and may, upon making a proper
+41 application under this article, register to vote in that precinct.
+42 SECTION 7. IC 3-7-27-6.5 IS ADDED TO THE INDIANA CODE
+2025 IN 1679—LS 7713/DI 144
+
+4
+1 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+2 1, 2025]: Sec. 6.5. (a) Except as provided in subsection (b), absentee
+3 activity reports and other election day reports must be provided by
+4 10 a.m., noon, 2 p.m., and 4 p.m. on election day.
+5 (b) A county voter registration office may specify, in a policy
+6 adopted under section 6(c) of this chapter, times for the provision
+7 of absentee activity reports and other election day reports that
+8 differ from the times required under subsection (a).
+9 SECTION 8. IC 3-7-33-5.7, AS AMENDED BY P.L.65-2024,
+10 SECTION 14, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+11 JULY 1, 2025]: Sec. 5.7. (a) The statewide voter registration system
+12 must contain a feature that identifies:
+13 (1) potential nonresidential addresses submitted on voter
+14 registration applications; and
+15 (2) voter registrations in the statewide voter registration system
+16 that list a potential nonresidential address.
+17 (b) This subsection applies to an application with a residence
+18 address that the statewide voter registration system identifies as a
+19 potential nonresidential address. Before the county voter registration
+20 official makes a determination on the application under section 5 of
+21 this chapter, the official shall conduct research on the application to
+22 determine if:
+23 (1) an individual could reside at the address stated on the
+24 application; or
+25 (2) the applicant resides at a nontraditional address described in
+26 IC 3-5-5-18.
+27 (c) Not later than August 1 of each year, the county voter
+28 registration official shall identify:
+29 (1) potential nonresidential addresses submitted on voter
+30 registration applications; and
+31 (2) voter registrations in the statewide voter registration
+32 system that list a potential nonresidential address.
+33 SECTION 9. IC 3-7-36-15 IS ADDED TO THE INDIANA CODE
+34 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+35 1, 2025]: Sec. 15. Notwithstanding IC 3-7-13-1(3), as set forth in 50
+36 U.S.C. 4025, a spouse described in IC 3-5-2-1.5(4) may elect to use
+37 the same residence as the member described in IC 3-5-2-1.5(4),
+38 regardless of the date on which the marriage of the spouse and the
+39 member occurred.
+40 SECTION 10. IC 3-7-38.2-2, AS AMENDED BY P.L.65-2024,
+41 SECTION 15, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]: Sec. 2. (a) Except as provided in subsection (b) or (c),
+2025 IN 1679—LS 7713/DI 144
+
+5
+1 a voter list maintenance program conducted under this chapter must:
+2 (1) be uniform, nondiscriminatory, and in compliance with the
+3 Voting Rights Act of 1965 (52 U.S.C. 10101);
+4 (2) not result in the removal of the name of a person from the
+5 official list of voters solely due to the person's failure to vote; and
+6 (3) be completed not later than ninety (90) days before a primary
+7 or general election.
+8 (b) A voter list maintenance program conducted under this chapter
+9 in a year other than a year in which a general election is conducted
+10 must:
+11 (1) comply with the requirements set forth in subsection (a)(1)
+12 and (a)(2); and
+13 (2) be completed not later than twenty-nine (29) days before a
+14 municipal election or special election (other than for a federal
+15 office) is conducted.
+16 (c) If a special election is required for a vacancy in a federal office
+17 in a year in which a general election is not conducted, the voter list
+18 maintenance program conducted under this chapter must:
+19 (1) comply with the requirements of subsection (a)(1) and (a)(2);
+20 and
+21 (2) be completed not later than ninety (90) days before the date
+22 that the special election is conducted.
+23 A voter list maintenance program may also be conducted under this
+24 section in a calendar year following the date of the special election if
+25 the program is completed no later than the deadline set forth in
+26 subsection (a).
+27 (d) At least once every thirty (30) days, a county voter registration
+28 office may shall conduct a voter list maintenance program that
+29 complies with subsection (a). In conducting a voter list maintenance
+30 program, the county voter registration office shall mail a notice
+31 described in subsection (f) to each voter whose registration has not
+32 previously been canceled or designated as inactive under this chapter
+33 at the mailing address:
+34 (1) listed in the voter's registration record; and
+35 (2) determined by the county voter registration office not to be the
+36 voter's current residence address.
+37 (e) A county voter registration office may use information only from
+38 the following sources to make the determination under subsection
+39 (d)(2):
+40 (1) The United States Postal Service National Change of Address
+41 Service.
+42 (2) A court regarding jury duty notices returned because of an
+2025 IN 1679—LS 7713/DI 144
+
+6
+1 unknown or insufficient address.
+2 (3) The return of a mailing sent by the county voter registration
+3 office to all active voters (as defined in IC 3-11-18.1-2) in the
+4 county because of an unknown or insufficient address.
+5 (4) The bureau of motor vehicles concerning the surrender of a
+6 voter's Indiana license for the operation of a motor vehicle to
+7 another jurisdiction.
+8 (5) The return by the United States Postal Service after the
+9 expiration of the seven (7) day pending period of a notice
+10 regarding the disposition of a voter registration application under
+11 IC 3-7-33-5 because of an unknown or insufficient address.
+12 (6) The return of a mailing sent to voters of a precinct advising
+13 voters of a change of precinct boundary or the precinct polling
+14 place because of an unknown or insufficient address, if the county
+15 sends a similar mailing to the voters of each precinct when a
+16 boundary or polling place is changed.
+17 (7) Information received from the election division under section
+18 5 of this chapter or section 16 of this chapter.
+19 (8) A declination to register by the voter stating that the voter
+20 resides at an address different from the address on the voter's
+21 registration record.
+22 (9) Information received from the election division as a result of
+23 a comparison between:
+24 (A) a voter registration address; and
+25 (B) commercially available data, such as data from a credit
+26 agency.
+27 (10) Information received by the county voter registration
+28 office indicating that a voter has moved to another state.
+29 (11) The return of an absentee ballot sent by the county voter
+30 registration office to a voter because of an unknown or
+31 insufficient address.
+32 (f) The notice described in subsection (d) must:
+33 (1) be sent by first class United States mail, postage prepaid, by
+34 a method that requires the notice to be forwarded to the voter; and
+35 (2) include a postage prepaid return card that:
+36 (A) is addressed to the county voter registration office;
+37 (B) states a date (which must be at least thirty (30) days after
+38 the date the notice is mailed) by which the card must be
+39 returned or the voter's registration will become inactive until
+40 the information is provided to the county voter registration
+41 office; and
+42 (C) permits the voter to provide the voter's current residence
+2025 IN 1679—LS 7713/DI 144
+
+7
+1 address.
+2 (g) If a voter returns the card described in subsection (f)(2) and
+3 provides a current residence address that establishes that the voter
+4 resides:
+5 (1) in the county, the county voter registration office shall update
+6 the voter's registration record; or
+7 (2) outside the county, the county voter registration office shall
+8 cancel the voter's registration.
+9 (h) If a card is returned as undeliverable due to an unknown or
+10 insufficient address by the United States Postal Service after the date
+11 specified in subsection (f)(2)(B), the county voter registration office
+12 shall, when registration reopens after the next primary, general, or
+13 municipal election, determine whether the voter voted or appeared to
+14 vote from the address set forth in the registration record at any election
+15 occurring after the final day for completing voter list maintenance
+16 activities, and if not, then designate the voter as inactive.
+17 (i) If a voter does not return the card described in subsection (f)(2)
+18 by the date specified in subsection (f)(2)(B), the county voter
+19 registration office shall indicate in the voter's registration record that
+20 the voter's registration is inactive.
+21 (j) A voter's registration that becomes inactive under subsection (h)
+22 or (i) remains in inactive status from the date described in subsection
+23 (f)(2)(B) until the earlier of the following:
+24 (1) The date the county voter registration office updates or
+25 cancels the voter's registration under subsection (g) after the voter
+26 provides a current residence address.
+27 (2) The day after the second general election in which the voter
+28 has not voted or appeared to vote.
+29 (k) After the date described in subsection (j)(2), the county voter
+30 registration office shall remove the voter's registration from the voter
+31 registration records.
+32 SECTION 11. IC 3-7-38.2-2.4 IS ADDED TO THE INDIANA
+33 CODE AS A NEW SECTION TO READ AS FOLLOWS
+34 [EFFECTIVE JULY 1, 2025]: Sec. 2.4. A county voter registration
+35 office that receives information indicating that a voter has moved
+36 to another state shall mail to the voter the form prescribed by the
+37 election division under IC 3-7-43-2 at any other mailing address set
+38 forth in the information received under section 2(e)(10) of this
+39 chapter.
+40 SECTION 12. IC 3-8-1-5, AS AMENDED BY P.L.193-2021,
+41 SECTION 16, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]: Sec. 5. (a) This section does not apply to a candidate
+2025 IN 1679—LS 7713/DI 144
+
+8
+1 for federal office.
+2 (b) As used in this section, "felony" means a conviction for which
+3 the convicted person might have been imprisoned for more than one (1)
+4 year.
+5 (c) A person is not disqualified under this section for:
+6 (1) a felony conviction for which the person has been pardoned;
+7 (2) a felony conviction that has been:
+8 (A) reversed;
+9 (B) vacated;
+10 (C) set aside;
+11 (D) not entered because the trial court did not accept the
+12 person's guilty plea; or
+13 (E) expunged under IC 35-38-9; or
+14 (3) a person's plea of guilty or nolo contendere at a guilty plea
+15 hearing that is not accepted and entered by a trial court.
+16 (d) A person is disqualified from assuming or being a candidate for
+17 an elected office if:
+18 (1) the person gave or offered a bribe, threat, or reward to procure
+19 the person's election, as provided in Article 2, Section 6 of the
+20 Constitution of the State of Indiana;
+21 (2) the person does not comply with IC 5-8-3 because of a
+22 conviction for a violation of the federal laws listed in that statute;
+23 (3) in a:
+24 (A) jury trial, a jury publicly announces a verdict against the
+25 person for a felony;
+26 (B) bench trial, the court publicly announces a verdict against
+27 the person for a felony; or
+28 (C) guilty plea hearing, the person pleads guilty or nolo
+29 contendere to a felony;
+30 (4) the person has been removed from the office the candidate
+31 seeks under Article 7, Section 11 or Article 7, Section 13 of the
+32 Constitution of the State of Indiana;
+33 (5) the person is a member of the United States armed forces on
+34 active duty and prohibited by the United States Department of
+35 Defense from being a candidate;
+36 (6) the person is subject to:
+37 (A) 5 U.S.C. 1502 (the Little Hatch Act); or
+38 (B) 5 U.S.C. 7321-7326 (the Hatch Act);
+39 and would violate either federal statute by becoming or remaining
+40 the candidate of a political party for nomination or election to an
+41 elected office or a political party office; or
+42 (7) the person is a nonjudicial court employee who would violate
+2025 IN 1679—LS 7713/DI 144
+
+9
+1 Rule 4.6 of the Indiana Code of Judicial Conduct by being the
+2 candidate of a political party for nomination or election to an
+3 elected office or a political party office; or
+4 (8) the person is a full-time employee of the department of
+5 homeland security prohibited from participating in political
+6 activities under IC 10-14-3-26.
+7 (e) The subsequent reduction of a felony to a Class A misdemeanor
+8 under IC 35 after the:
+9 (1) jury has announced its verdict against the person for a felony;
+10 (2) court has announced its verdict against the person for a felony;
+11 or
+12 (3) person has pleaded guilty or nolo contendere to a felony;
+13 does not affect the operation of subsection (d).
+14 SECTION 13. IC 3-8-2-2.5, AS AMENDED BY P.L.227-2023,
+15 SECTION 37, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+16 JULY 1, 2025]: Sec. 2.5. (a) A person who desires to be a write-in
+17 candidate for a federal, state, legislative, or local office or school board
+18 office in a general, municipal, or school board election must file a
+19 declaration of intent to be a write-in candidate with the officer with
+20 whom declaration of candidacy must be filed under sections 5 and 6 of
+21 this chapter. A person who desires to be a write-in candidate for a
+22 school board office in a school board election must file a
+23 declaration of intent to be a write-in candidate with the county
+24 election board.
+25 (b) The declaration of intent to be a write-in candidate required
+26 under subsection (a) must be signed before a person authorized to
+27 administer oaths and must certify the following information:
+28 (1) The candidate's name must be printed or typewritten as:
+29 (A) the candidate wants the candidate's name to be certified;
+30 and
+31 (B) the candidate's name is permitted to appear under IC 3-5-7.
+32 A candidate must specify, by a designation described in
+33 IC 3-5-7-5, each designation that the candidate wants to use that
+34 is permitted by IC 3-5-7.
+35 (2) A statement that the candidate is a registered voter and the
+36 location of the candidate's precinct and township (or ward, if
+37 applicable, and city or town), county, and state.
+38 (3) The candidate's complete residence address, and if the
+39 candidate's mailing address is different from the residence
+40 address, the mailing address.
+41 (4) The candidate's party affiliation or a statement that the
+42 candidate is an independent candidate (not affiliated with any
+2025 IN 1679—LS 7713/DI 144
+
+10
+1 party). The candidate may not claim affiliation with any political
+2 party described by IC 3-8-4-1.
+3 (5) A statement of the candidate's intention to be a write-in
+4 candidate, the name of the office, including the district, and the
+5 date and type of election.
+6 (6) If the candidate is a candidate for the office of President or
+7 Vice President of the United States, a statement declaring the
+8 names of the individuals who have consented and are eligible to
+9 be the candidate's candidates for presidential electors and each
+10 candidate for alternate presidential elector for each presidential
+11 elector.
+12 (7) The following statements:
+13 (A) A statement that the candidate has attached either of the
+14 following to the declaration:
+15 (i) A copy of a statement of economic interests, file stamped
+16 by the office required to receive the statement of economic
+17 interests.
+18 (ii) A receipt or photocopy of a receipt showing that a
+19 statement of economic interests has been filed.
+20 This requirement does not apply to a candidate for a federal
+21 office.
+22 (B) A statement that the candidate understands that if the
+23 candidate is elected to the office, the candidate may be
+24 required to obtain and file an individual surety bond before
+25 serving in the office. This requirement does not apply to a
+26 candidate for a federal office or legislative office.
+27 (C) A statement that the candidate understands that if the
+28 candidate is elected to the office, the candidate may be
+29 required to successfully complete training or have attained
+30 certification related to service in an elected office. This
+31 requirement does not apply to a candidate for a federal office,
+32 state office, or legislative office.
+33 (D) A statement that the candidate:
+34 (i) is aware of the provisions of IC 3-9 regarding campaign
+35 finance and the reporting of campaign contributions and
+36 expenditures; and
+37 (ii) agrees to comply with the provisions of IC 3-9.
+38 This requirement does not apply to a candidate for a federal
+39 office.
+40 The candidate must separately initial each of the statements
+41 required by this subdivision.
+42 (8) A statement as to whether the candidate has:
+2025 IN 1679—LS 7713/DI 144
+
+11
+1 (A) been a candidate for state, legislative, or local office in a
+2 previous primary or general election; and
+3 (B) filed all reports required by IC 3-9-5-10 for all previous
+4 candidacies.
+5 (9) If the candidate is subject to IC 3-9-1-5, a statement that the
+6 candidate has filed a campaign finance statement of organization
+7 for the candidate's principal committee or is aware that the
+8 candidate may be required to file a campaign finance statement of
+9 organization not later than noon seven (7) days after the final date
+10 to file the declaration of intent to be a write-in candidate under
+11 section 4 of this chapter.
+12 (10) If the candidate is subject to IC 3-9-1-5.5, a statement that
+13 the candidate is required to file a campaign finance statement of
+14 organization under IC 3-9 after the first of either of the following
+15 occurs:
+16 (A) The candidate receives more than five hundred dollars
+17 ($500) in contributions.
+18 (B) The candidate makes more than five hundred dollars
+19 ($500) in expenditures.
+20 (11) A statement that the candidate complies with all
+21 requirements under the laws of Indiana to be a candidate for the
+22 above named office, including any applicable residency
+23 requirements, and that the candidate is not ineligible to be a
+24 candidate due to a criminal conviction that would prohibit the
+25 candidate from serving in the office.
+26 (12) The candidate's signature and telephone number.
+27 (c) At the time of filing the declaration of intent to be a write-in
+28 candidate, the write-in candidate is considered a candidate for all
+29 purposes.
+30 (d) A write-in candidate must comply with the requirements under
+31 IC 3-8-1 that apply to the office to which the write-in candidate seeks
+32 election.
+33 (e) A person may not be a write-in candidate in a contest for
+34 nomination or for election to a political party office.
+35 (f) A write-in candidate for the office of President or Vice President
+36 of the United States must list the following:
+37 (1) The names of the write-in candidate's candidates for
+38 presidential elector. A write-in candidate may not list more than
+39 the total number of presidential electors to be chosen in Indiana
+40 under this subdivision.
+41 (2) The name of the write-in candidate's candidate for each
+42 alternate presidential elector for each presidential elector.
+2025 IN 1679—LS 7713/DI 144
+
+12
+1 (g) The election division shall provide that the form of a declaration
+2 of intent to be a write-in candidate includes the following information:
+3 (1) The dates for filing campaign finance reports under IC 3-9.
+4 (2) The penalties for late filing of campaign finance reports under
+5 IC 3-9.
+6 (h) A declaration of intent to be a write-in candidate must include
+7 a statement that the candidate requests the name on the candidate's
+8 voter registration record be the same as the name the candidate uses on
+9 the declaration of intent to be a write-in candidate. If there is a
+10 difference between the name on the candidate's declaration of intent to
+11 be a write-in candidate and the name on the candidate's voter
+12 registration record, the officer with whom the declaration of intent to
+13 be a write-in candidate is filed shall forward the information to the
+14 voter registration officer of the appropriate county as required by
+15 IC 3-5-7-6(d). The voter registration officer of the appropriate county
+16 shall change the name on the candidate's voter registration record to be
+17 the same as the name on the candidate's declaration of intent to be a
+18 write-in candidate.
+19 SECTION 14. IC 3-8-2-7, AS AMENDED BY P.L.227-2023,
+20 SECTION 39, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2025]: Sec. 7. (a) The declaration of each candidate required
+22 by this chapter must be signed before a person authorized to administer
+23 oaths and contain the following information:
+24 (1) The candidate's name, printed or typewritten as:
+25 (A) the candidate wants the candidate's name to appear on the
+26 ballot; and
+27 (B) the candidate's name is permitted to appear on the ballot
+28 under IC 3-5-7.
+29 A candidate must specify, by a designation described in
+30 IC 3-5-7-5, each designation that the candidate wants to use that
+31 is permitted by IC 3-5-7.
+32 (2) A statement that the candidate is a registered voter and the
+33 location of the candidate's precinct and township (or ward, if
+34 applicable, and city or town), county, and state.
+35 (3) The candidate's complete residence address, and if the
+36 candidate's mailing address is different from the residence
+37 address, the mailing address.
+38 (4) A statement of the candidate's party affiliation. For purposes
+39 of this subdivision, a candidate is considered to be affiliated with
+40 a political party only if any of the following applies:
+41 (A) The two (2) most recent primary elections in Indiana in
+42 which the candidate voted were primary elections held by the
+2025 IN 1679—LS 7713/DI 144
+
+13
+1 party with which the candidate claims affiliation. If the
+2 candidate cast a nonpartisan ballot at an election held at either
+3 of the two (2) most recent primary election elections in which
+4 the candidate voted, a certification by the county chairman
+5 under clause (B) is required.
+6 (B) The county chairman of:
+7 (i) the political party with which the candidate claims
+8 affiliation; and
+9 (ii) the county in which the candidate resides;
+10 certifies that the candidate is a member of the political party.
+11 The declaration of candidacy must inform candidates how party
+12 affiliation is determined under this subdivision and permit the
+13 candidate to indicate on the declaration of candidacy which of
+14 clauses (A) or (B) applies to the candidate. If a candidate claims
+15 party affiliation under clause (B), the candidate must attach to the
+16 candidate's declaration of candidacy the written certification of
+17 the county chairman required by clause (B).
+18 (5) A statement that the candidate complies with all requirements
+19 under the laws of Indiana to be a candidate for the above named
+20 office, including any applicable residency requirements, and that
+21 the candidate is not ineligible to be a candidate due to a criminal
+22 conviction that would prohibit the candidate from serving in the
+23 office.
+24 (6) A request that the candidate's name be placed on the official
+25 primary ballot of that party to be voted on, the office for which the
+26 candidate is declaring, and the date of the primary election.
+27 (7) The following statements:
+28 (A) A statement that the candidate has attached either of the
+29 following to the declaration:
+30 (i) A copy of a statement of economic interests, file stamped
+31 by the office required to receive the statement of economic
+32 interests.
+33 (ii) A receipt or photocopy of a receipt showing that a
+34 statement of economic interests has been filed.
+35 This requirement does not apply to a candidate for a federal
+36 office.
+37 (B) A statement that the candidate understands that if the
+38 candidate is elected to the office, the candidate may be
+39 required to obtain and file an individual surety bond before
+40 serving in the office. This requirement does not apply to a
+41 candidate for a federal office or legislative office.
+42 (C) A statement that the candidate understands that if the
+2025 IN 1679—LS 7713/DI 144
+
+14
+1 candidate is elected to the office, the candidate may be
+2 required to successfully complete training or have attained
+3 certification related to service in an elected office. This
+4 requirement does not apply to a candidate for a federal office,
+5 state office, or legislative office.
+6 (D) A statement that the candidate:
+7 (i) is aware of the provisions of IC 3-9 regarding campaign
+8 finance and the reporting of campaign contributions and
+9 expenditures; and
+10 (ii) agrees to comply with the provisions of IC 3-9.
+11 This requirement does not apply to a candidate for a federal
+12 office.
+13 The candidate must separately initial each of the statements
+14 required by this subdivision.
+15 (8) A statement as to whether the candidate has been a candidate
+16 for state, legislative, or local office in a previous primary,
+17 municipal, special, or general election and whether the candidate
+18 has filed all reports required by IC 3-9-5-10 for all previous
+19 candidacies.
+20 (9) If the candidate is subject to IC 3-9-1-5, a statement that the
+21 candidate has filed a campaign finance statement of organization
+22 for the candidate's principal committee or is aware that the
+23 candidate may be required to file a campaign finance statement of
+24 organization not later than noon seven (7) days after the final date
+25 to file the declaration of candidacy under section 4 of this chapter.
+26 (10) The candidate's signature.
+27 (b) The election division shall provide that the form of a declaration
+28 of candidacy includes the following information:
+29 (1) The dates for filing campaign finance reports under IC 3-9.
+30 (2) The penalties for late filing of campaign finance reports under
+31 IC 3-9.
+32 (c) A declaration of candidacy must include a statement that the
+33 candidate requests the name on the candidate's voter registration record
+34 be the same as the name the candidate uses on the declaration of
+35 candidacy. If there is a difference between the name on the candidate's
+36 declaration of candidacy and the name on the candidate's voter
+37 registration record, the officer with whom the declaration of candidacy
+38 is filed shall forward the information to the voter registration officer of
+39 the appropriate county as required by IC 3-5-7-6(d). The voter
+40 registration officer of the appropriate county shall change the name on
+41 the candidate's voter registration record to be the same as the name on
+42 the candidate's declaration of candidacy.
+2025 IN 1679—LS 7713/DI 144
+
+15
+1 SECTION 15. IC 3-8-2-19, AS AMENDED BY P.L.109-2021,
+2 SECTION 9, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 19. (a) Except as provided in subsection (b),
+4 upon receipt of the certified list under section 17 of this chapter, a
+5 county election board shall immediately compile under the proper
+6 political party designation the following:
+7 (1) The title of each office.
+8 (2) The name of each individual who has filed a request to be
+9 placed on the presidential primary ballot.
+10 (3) The names and addresses of all persons for whom declarations
+11 of candidacy have been filed for nomination to an office on the
+12 primary election ballot, except for an individual with a restricted
+13 address under IC 36-1-8.5.
+14 (4) The text of any public question to be placed on the ballot.
+15 (5) The date of the primary election.
+16 (6) The hours during which the polls will be open.
+17 (7) The dates, times, and locations of voting at the circuit court
+18 clerk's office and at satellite offices under IC 3-11-10-26.
+19 (b) The county election board is not required to compile under
+20 subsection (a) information concerning precinct committeemen or
+21 state convention delegates.
+22 (b) (c) The county election board shall do the following:
+23 (1) Publish the information described in subsection (a) before the
+24 primary election in accordance with IC 5-3-1.
+25 (2) File a copy of the information described in subsection (a):
+26 (A) with the election division; and
+27 (B) in the minutes of the county election board.
+28 (c) (d) The county election board shall file the copies required under
+29 subsection (b)(2) (c)(2) not later than noon ten (10) days before
+30 election day.
+31 (d) (e) An election is not invalidated by the failure of the board to
+32 comply with this section.
+33 (e) (f) If the county election board receives an amendment from the
+34 election division under section 17 of this chapter after:
+35 (1) compilation of the information described in subsection (a) has
+36 occurred; or
+37 (2) the board determines that it is impractical to recompile
+38 completely revised information;
+39 the board is only required to file a copy of the amendment with the
+40 minutes of the board.
+41 SECTION 16. IC 3-9-5-4 IS AMENDED TO READ AS FOLLOWS
+42 [EFFECTIVE JULY 1, 2025]: Sec. 4. The following persons, whenever
+2025 IN 1679—LS 7713/DI 144
+
+16
+1 required to file a report, notice, or other instrument by this article, shall
+2 file it with the county election board of each county comprising part of
+3 the affected election district:
+4 (1) Candidates for local office and their candidate's committees.
+5 (2) Candidates for school board office and their candidate's
+6 committees.
+7 (2) (3) Regular party committees that are not required to file with
+8 the election division.
+9 (3) (4) Political action committees that are not required to file
+10 with the election division.
+11 SECTION 17. IC 3-11-3-12.5 IS ADDED TO THE INDIANA
+12 CODE AS A NEW SECTION TO READ AS FOLLOWS
+13 [EFFECTIVE JULY 1, 2025]: Sec. 12.5. This subsection applies
+14 when this title requires the use of a strong or stout paper envelope
+15 or bag. Notwithstanding any other law, the county election board
+16 may, by unanimous vote of the board's entire membership, use a
+17 binder instead of a strong or stout paper envelope or bag.
+18 However, the binder may not contain provisional ballot materials.
+19 SECTION 18. IC 3-11-4-5.8, AS ADDED BY P.L.109-2021,
+20 SECTION 21, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+21 JULY 1, 2025]: Sec. 5.8. (a) A voter with print disabilities may use
+22 electronic mail fax, or web publication to request:
+23 (1) a voter registration application; and
+24 (2) an absentee ballot application;
+25 from the election division, a county election board, a county board of
+26 elections and registration, or a county voter registration office.
+27 (b) The election division, county election board, county board of
+28 elections and registration, or county voter registration office that
+29 receives an electronic mail or fax from a voter with print disabilities
+30 requesting a voter registration application or absentee ballot application
+31 by electronic mail or fax shall provide the requested application to the
+32 voter by
+33 (1) electronic mail address or fax number if the electronic mail
+34 address or fax number permits the office to send the application
+35 not later than the end of the first business day after the office
+36 receives the request from the voter. or
+37 (2) United States Postal Service mail if the electronic mail address
+38 or fax number provided by the voter to the office does not permit
+39 the office to send the application in the time frame specified in
+40 subdivision (1).
+41 (c) The election division, county election board, county board of
+42 elections and registration, or county voter registration office shall
+2025 IN 1679—LS 7713/DI 144
+
+17
+1 ensure that the procedures used to receive a request for a voter
+2 registration application or an absentee ballot application under this
+3 section and transmission of the application to a voter with print
+4 disabilities protect:
+5 (1) the security and integrity of the application request processes;
+6 and
+7 (2) the voter's identity and other personal data.
+8 (d) The election division, county election board, county board of
+9 elections and registration, or county voter registration office shall
+10 include information concerning the use of electronic mail fax, and web
+11 publication with all informational and instructional materials that are
+12 sent with a voter registration application or an absentee ballot
+13 application to a voter with print disabilities.
+14 (e) The secretary of state, with the approval of the election division,
+15 shall develop a free access system that permits a voter with print
+16 disabilities to determine whether the voter's absentee ballot has been
+17 received by the appropriate county election board or board of elections
+18 and registration, regardless of the manner in which the absentee ballot
+19 was transmitted by the voter to the board. To the extent permitted by
+20 IC 3-7 and IC 5-14-3, the system must contain reasonable procedures
+21 to protect the security, confidentiality, and integrity of personal
+22 information collected, stored, or otherwise used on the system.
+23 (f) The secretary of state, with the approval of the election division,
+24 shall develop a system that complies with the Web Content Guidelines.
+25 SECTION 19. IC 3-11-8-17.5, AS ADDED BY P.L.169-2015,
+26 SECTION 112, IS AMENDED TO READ AS FOLLOWS
+27 [EFFECTIVE JULY 1, 2025]: Sec. 17.5. (a) Voters may use cellular
+28 telephones or other electronic devices in the polls as long as
+29 electioneering or loud or disruptive conversations do not occur.
+30 (b) A voter may not do the following:
+31 (1) Take a digital image or photograph of the voter's ballot while
+32 the voter is in a polling place, an office of the circuit court clerk
+33 (under IC 3-11-10-26), a satellite office established under
+34 IC 3-11-10-26.3, or a vote center established under
+35 IC 3-11-18.1-4, except to document and report to a precinct
+36 election officer, the county election board, or the election division
+37 a problem with the functioning of the voting system.
+38 (2) Distribute or share the image described in subdivision (1)
+39 using social media or by any other means.
+40 SECTION 20. IC 3-11-10-26, AS AMENDED BY P.L.115-2022,
+41 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+42 JULY 1, 2025]: Sec. 26. (a) This subsection applies to all counties,
+2025 IN 1679—LS 7713/DI 144
+
+18
+1 except for a county to which IC 3-6-5.2 or IC 3-6-5.6 applies. As an
+2 alternative to voting by mail, a voter is entitled to cast an absentee
+3 ballot before an absentee voter board at any of the following:
+4 (1) One (1) location of the office of the circuit court clerk
+5 designated by the circuit court clerk.
+6 (2) A satellite office established under section 26.3 of this
+7 chapter.
+8 (b) This subsection applies to a county to which IC 3-6-5.2 or
+9 IC 3-6-5.6 applies. As an alternative to voting by mail, a voter is
+10 entitled to cast an absentee ballot before an absentee voter board at any
+11 of the following:
+12 (1) The office of the board of elections and registration.
+13 (2) A satellite office established under section 26.3 of this
+14 chapter.
+15 (c) Except for a location designated under subsection (a)(1), a
+16 location of the office of the circuit court clerk must be established as
+17 a satellite office under section 26.3 of this chapter in order to be used
+18 as a location at which a voter is entitled to cast an absentee ballot
+19 before an absentee voter board under this section.
+20 (d) The voter must do the following before being permitted to vote:
+21 (1) This subdivision does not apply to a county that uses
+22 electronic poll books for voting under this section. Sign an
+23 application on the form prescribed by the election division under
+24 IC 3-11-4-5.1. The application must be received by the circuit
+25 court clerk not later than the time prescribed by IC 3-11-4-3.
+26 (2) This subdivision applies only to a county that uses electronic
+27 poll books for voting under this section and in which the ballot is
+28 cast on an electronic voting system. The voter must do the
+29 following:
+30 (A) If the county election board has prescribed an affidavit
+31 under subsection (e) that includes a unique identifier to
+32 comply with section 26.2(c)(3) of this chapter, make and
+33 subscribe to the affidavit.
+34 (B) Sign the electronic poll book.
+35 (C) Provide proof of identification.
+36 (3) This subdivision applies only to a county that uses electronic
+37 poll books for voting under this section and in which the ballot is
+38 cast on an optical scan voting system. The voter must do the
+39 following:
+40 (A) Sign the electronic poll book.
+41 (B) Provide proof of identification.
+42 (C) Sign the affidavit prescribed by section 29 of this chapter.
+2025 IN 1679—LS 7713/DI 144
+
+19
+1 (e) The county election board may:
+2 (1) prescribe an affidavit that includes a unique identifier; or
+3 (2) establish a procedure to produce a document, label, or
+4 electronic record that is associated with each voter and includes
+5 a unique identifier;
+6 to comply with section 26.2(c)(3) of this chapter. After the county
+7 election board approves an affidavit or procedure described in this
+8 subsection and before the affidavit or procedure is used in an election,
+9 the county election board shall file a copy of the affidavit or a brief
+10 description of the procedure with the election division to assist the state
+11 recount commission in conducting proceedings under IC 3-12-11.
+12 (f) The voter may vote before the board not more than twenty-eight
+13 (28) days nor later than noon on the day before election day. If the
+14 close of a voter registration period is transferred under IC 3-5-4-1.5
+15 from twenty-nine (29) days to a later date due to the Columbus Day
+16 holiday, the voter may vote before the board on the first day following
+17 the day on which the voter registration period closes.
+18 (g) An absent uniformed services voter who is eligible to vote by
+19 absentee ballot in the circuit court clerk's office under IC 3-7-36-14
+20 may vote before the board not earlier than twenty-eight (28) days
+21 before the election and not later than noon on election day. If the close
+22 of a voter registration period is transferred under IC 3-5-4-1.5 from
+23 twenty-nine (29) days to a later date due to the Columbus Day holiday,
+24 the voter may vote before the board on the first day following the day
+25 on which the voter registration period closes. If a voter described by
+26 this subsection wishes to cast an absentee ballot during the period
+27 beginning at noon on the day before election day and ending at noon on
+28 election day, the county election board or absentee voter board may
+29 receive and process the ballot at a location designated by resolution of
+30 the county election board.
+31 (h) The absentee voter board in the office of the circuit court clerk
+32 must permit voters to cast absentee ballots under this section for at
+33 least seven (7) hours on each of the two (2) Saturdays preceding
+34 election day. However, the county election board may adopt a
+35 resolution authorizing the circuit court clerk to:
+36 (1) use the office of the circuit court clerk designated in
+37 subsection (a)(1); or
+38 (2) establish a satellite office under section 26.3 of this chapter;
+39 to permit voters to cast absentee ballots under this section for at least
+40 four (4) hours on the third Saturday preceding election day.
+41 (i) Notwithstanding subsection (h), in a county with a population of
+42 less than twenty thousand (20,000), the absentee voter board in the
+2025 IN 1679—LS 7713/DI 144
+
+20
+1 office of the circuit court clerk, with the approval of the county election
+2 board, may reduce the number of hours available to cast absentee
+3 ballots under this section to a minimum of four (4) hours on each of the
+4 two (2) Saturdays preceding election day.
+5 (j) As provided by 52 U.S.C. 21081, a voter casting an absentee
+6 ballot under this section must be:
+7 (1) permitted to verify in a private and independent manner the
+8 votes selected by the voter before the ballot is cast and counted;
+9 (2) provided with the opportunity to change the ballot or correct
+10 any error in a private and independent manner before the ballot is
+11 cast and counted, including the opportunity to receive a
+12 replacement ballot if the voter is otherwise unable to change or
+13 correct the ballot; and
+14 (3) notified before the ballot is cast regarding the effect of casting
+15 multiple votes for the office and provided an opportunity to
+16 correct the ballot before the ballot is cast and counted.
+17 (k) As provided by 52 U.S.C. 21081, when an absentee ballot is
+18 provided under this section, the board must also provide the voter with:
+19 (1) information concerning the effect of casting multiple votes for
+20 an office; and
+21 (2) instructions on how to correct the ballot before the ballot is
+22 cast and counted, including the issuance of replacement ballots.
+23 (l) If:
+24 (1) the voter is unable or declines to present the proof of
+25 identification; or
+26 (2) a member of the board determines that the proof of
+27 identification provided by the voter does not qualify as proof of
+28 identification under IC 3-5-2-40.5;
+29 the voter shall be permitted to cast a provisional ballot.
+30 (m) This subsection applies to a voter who casts an absentee ballot
+31 that is treated as a provisional ballot under subsection (l). The board
+32 shall provide the voter, both orally and in writing, an explanation of
+33 what actions, if any, the voter must take in order to have the voter's
+34 ballot counted. The election division shall prescribe the form of the
+35 explanation required by this subsection.
+36 (n) A voter casting an absentee ballot under this section is entitled
+37 to cast the voter's ballot in accordance with IC 3-11-9.
+38 (o) The following apply in a primary election:
+39 (1) A voter entitled to cast an absentee ballot before an
+40 absentee voter board under this section shall mark the voter's
+41 political party ballot selection on the electronic poll book
+42 instead of communicating the selection to the poll clerks.
+2025 IN 1679—LS 7713/DI 144
+
+21
+1 (2) A voter casting an absentee ballot under this chapter may not
+2 change the voter's choice of the voter's political party after the
+3 voter has been mailed or otherwise provided with a primary ballot
+4 containing the candidates of that party.
+5 SECTION 21. IC 3-11-15-60, AS ADDED BY P.L.100-2018,
+6 SECTION 11, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+7 JULY 1, 2025]: Sec. 60. (a) This section applies to a voting system
+8 certified for use in Indiana elections.
+9 (b) Except as provided in subsection (c), a vendor may not sell,
+10 lease, or transfer possession of a voting system to a person except to:
+11 (1) an Indiana county;
+12 (2) the voting system technical oversight program (VSTOP)
+13 (established by IC 3-11-16-2);
+14 (3) a state or local government in the United States for the
+15 purpose of conducting elections in that jurisdiction; or
+16 (4) a political party in Indiana entitled to nominate candidates for
+17 the general election at:
+18 (A) a convention conducted under IC 3-8-4; or
+19 (B) a town convention conducted under IC 3-8-5;
+20 for the limited purpose of conducting the nomination of the
+21 candidates.
+22 (c) A vendor may dispose of a voting system unit or an
+23 electronic poll book unit by transferring possession of the unit to
+24 a state or county historical society in Indiana.
+25 SECTION 22. IC 3-13-1-6.5 IS ADDED TO THE INDIANA CODE
+26 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+27 1, 2025]: Sec. 6.5. An authorization given to a county chairman or
+28 a county committee under section 6 of this chapter does not expire
+29 unless the authorization specifies an expiration date or limits the
+30 authorization to a named individual as chairman.
+31 SECTION 23. IC 3-13-1-7, AS AMENDED BY P.L.153-2024,
+32 SECTION 22, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+33 JULY 1, 2025]: Sec. 7. (a) Except as provided in subsection (b), action
+34 to fill a candidate vacancy must be taken:
+35 (1) not:
+36 (A) earlier than May 8; and
+37 (B) later than noon July 3;
+38 after the primary election if the vacancy exists on a general or
+39 municipal election ballot; and
+40 (2) within thirty (30) days after the occurrence of the vacancy, if
+41 the vacancy exists on a special election ballot, subject to section
+42 2 of this chapter.
+2025 IN 1679—LS 7713/DI 144
+
+22
+1 (b) This subsection applies to a candidate vacancy that exists before
+2 the thirtieth day before a general, municipal, or special election and
+3 that is due to any of the following:
+4 (1) The death of a candidate.
+5 (2) The withdrawal of a candidate.
+6 (3) The disqualification of a candidate under IC 3-8-1-5.
+7 (4) A court order issued under IC 3-8-7-29(d).
+8 (5) The successful challenge of a candidate nominated by a state,
+9 county, or town convention of a political party.
+10 (6) The successful challenge of a candidate under IC 3-8-8.
+11 (7) The successful challenge of a candidate under section 16.5 or
+12 20.5 of this chapter.
+13 (8) The successful challenge of a candidate in a judicial
+14 proceeding.
+15 Action to fill a candidate vacancy under section 3, 4, 5, or 6 of this
+16 chapter for reasons permitted under this subsection must be taken
+17 within thirty (30) days after the occurrence of the vacancy.
+18 SECTION 24. IC 3-13-11-10, AS AMENDED BY P.L.74-2017,
+19 SECTION 68, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+20 JULY 1, 2025]: Sec. 10. (a) Except as provided in subsection (c), the
+21 members of a caucus held under this chapter shall select, by a majority
+22 vote of those casting a vote for a candidate, a person to fill the vacancy
+23 described in the written notice of the caucus.
+24 (b) If more than one (1) person seeks to fill the vacancy, the
+25 selection shall be conducted by secret ballot.
+26 (c) The following apply if only one (1) person seeks to fill the
+27 vacancy:
+28 (1) A vote under subsection (a) is not required.
+29 (2) The county chairman may select that person to fill the
+30 vacancy.
+31 SECTION 25. IC 5-8-1-1 IS AMENDED TO READ AS FOLLOWS
+32 [EFFECTIVE JULY 1, 2025]: Sec. 1. (a) Under Article 6, Sections 7
+33 and 8 of the Constitution of the State of Indiana, all state officers other
+34 than justices of the supreme court or judges of the court of appeals of
+35 Indiana or the Indiana tax court, all other judges, prosecuting attorneys,
+36 and all county, city, town, and township officers are liable to
+37 impeachment for any misdemeanor crime, incapacity, or negligence
+38 in office.
+39 (b) A justice of the supreme court or a judge of the court of appeals
+40 of Indiana or of the Indiana tax court is subject to removal from office
+41 under Article 7, Section 11 of the Constitution of the State of Indiana.
+42 SECTION 26. IC 5-8-1-3 IS AMENDED TO READ AS FOLLOWS
+2025 IN 1679—LS 7713/DI 144
+
+23
+1 [EFFECTIVE JULY 1, 2025]: Sec. 3. When an officer is impeached by
+2 the house of representatives for a misdemeanor crime, incapacity, or
+3 negligence in office, the articles of impeachment must be delivered to
+4 the president of the senate, saving and excepting only that in case the
+5 officer impeached be the governor, lieutenant-governor, or the acting
+6 president of the senate, such articles shall be delivered to the secretary
+7 of the senate.
+8 SECTION 27. IC 5-8-1-30 IS AMENDED TO READ AS
+9 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 30. The trial must be
+10 by a jury, and conducted in all respects in the same manner as the trial
+11 of an indictment for a misdemeanor. crime, incapacity, or negligence.
+12 SECTION 28. IC 34-30-2.1-572, AS ADDED BY P.L.105-2022,
+13 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+14 JULY 1, 2025]: Sec. 572. IC 36-1-8.5-12 (Concerning a unit that
+15 restricts restricting disclosure of certain addresses).
+16 SECTION 29. IC 36-1-8.5-4.5, AS ADDED BY P.L.191-2015,
+17 SECTION 15, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+18 JULY 1, 2025]: Sec. 4.5. As used in this chapter, "public official"
+19 means an individual who:
+20 (1) holds or formerly held office at any time during the preceding
+21 four (4) years in the executive or legislative branch of the state or
+22 federal government or a political subdivision of the state or
+23 federal government; or
+24 (2) files as a candidate for:
+25 (A) nomination to an office on a primary election ballot; or
+26 (B) election to an office at a special election.
+27 SECTION 30. IC 36-1-8.5-7, AS AMENDED BY P.L.159-2020,
+28 SECTION 72, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+29 JULY 1, 2025]: Sec. 7. (a) A covered person who wants to restrict
+30 access to the covered person's home address by means of a public
+31 property data base Internet web site website or a listing of candidates
+32 for nomination or election on a primary or special election ballot
+33 must submit a written request to the following:
+34 (1) If the person wants to restrict access to the person's home
+35 address by means of a public property data base website, to
+36 the unit that operates the public property data base Internet web
+37 site. website.
+38 (2) If the person wants to restrict access to the person's home
+39 address by means of a listing of candidates for nomination or
+40 election on a primary or special election ballot, to the office
+41 where a declaration of candidacy for the primary election is
+42 filed.
+2025 IN 1679—LS 7713/DI 144
+
+24
+1 (b) A unit that operates a public property data base Internet web site,
+2 website, directly or through a third party, shall establish a process to
+3 prevent a member of the general public from gaining access to the
+4 home address of a covered person by means of the public property data
+5 base Internet web site. website. (c) In establishing a process under
+6 subsection (b), this subsection, a unit shall do all of the following:
+7 (1) Determine which person or department of the unit will receive
+8 and process the request.
+9 (2) Provide a method under which a covered person is notified of
+10 the procedure to be used to restrict or allow disclosure of the
+11 home address of the covered person under this chapter.
+12 (d) A unit may charge a covered person a reasonable fee to make a
+13 written request under this section.
+14 (c) An office described in subsection (a)(2) or the election
+15 division shall establish a process to prevent a member of the
+16 general public from gaining access to the home address of a
+17 covered person by means of a listing of candidates for nomination
+18 or election on a primary or special election ballot. In establishing
+19 a process under this subsection, the office described in subsection
+20 (a)(2) or the election division shall do all of the following:
+21 (1) Determine which person or department of the office or the
+22 election division will receive and process the request.
+23 (2) Provide a method under which a covered person is notified
+24 of the procedure to be used to restrict or allow disclosure of
+25 the home address of the covered person under this chapter.
+26 SECTION 31. IC 36-1-8.5-9, AS AMENDED BY P.L.159-2020,
+27 SECTION 73, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+28 JULY 1, 2025]: Sec. 9. (a) This section applies to a covered person
+29 who has submitted a written request under section 7(a) of this chapter.
+30 (b) A unit shall restrict access to the home address of a covered
+31 person who submits a request under section 7(a)(1) of this chapter
+32 until the covered person submits a written request to the unit to allow
+33 public access to the person's home address on the public property data
+34 base web site. website. The unit shall take reasonable steps to verify
+35 the authenticity of the written request, including requiring the covered
+36 person to provide appropriate identification.
+37 (c) An office described in section 7(a)(2) of this chapter or the
+38 election division shall restrict access to the home address of a
+39 covered person who submits a request under section 7(a)(2) of this
+40 chapter until the covered person submits a written request to the
+41 office or the election division to allow public access to the person's
+42 home address by means of a listing of candidates for nomination or
+2025 IN 1679—LS 7713/DI 144
+
+25
+1 election on a primary or special election ballot. The office and the
+2 election division shall take reasonable steps to verify the
+3 authenticity of the written request, including requiring the covered
+4 person to provide appropriate identification.
+5 SECTION 32. IC 36-1-8.5-10, AS AMENDED BY P.L.156-2020,
+6 SECTION 135, IS AMENDED TO READ AS FOLLOWS
+7 [EFFECTIVE JULY 1, 2025]: Sec. 10. (a) This section applies to a
+8 covered person who:
+9 (1) after submitting a state address confidentiality form or written
+10 request under section 7(a) of this chapter, obtains a change of
+11 name under IC 34-28-2; and
+12 (2) notifies the:
+13 (A) unit, if the form or written request was submitted
+14 under section 7(a)(1) of this chapter; or
+15 (B) election division or the office described in section
+16 7(a)(2) of this chapter, if the form or written request was
+17 submitted under section 7(a)(2) of this chapter;
+18 in writing of the name change.
+19 (b) The A unit that receives written notice under subsection
+20 (a)(2)(A) shall prevent a search by the general public of the public
+21 property data base web site website from disclosing or otherwise
+22 associating the covered person's home address with the covered
+23 person's former name and new name. The unit may charge a reasonable
+24 fee to process a name change under this section.
+25 (c) The election division or an office described in section 7(a)(2)
+26 of this chapter that receives written notice under subsection
+27 (a)(2)(B) shall prevent a member of the general public from
+28 gaining access to the home address of a covered person by means
+29 of a listing of candidates for nomination or election on a primary
+30 or special election ballot that states the covered person's former
+31 name or new name.
+32 SECTION 33. IC 36-1-8.5-11, AS AMENDED BY P.L.159-2020,
+33 SECTION 74, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+34 JULY 1, 2025]: Sec. 11. A written request, notification of name
+35 change, or any other information submitted to:
+36 (1) the unit;
+37 (2) an office described in section 7(a)(2) of this chapter; or
+38 (3) the election division;
+39 by a covered person under this chapter is confidential under
+40 IC 5-14-3-4(a).
+41 SECTION 34. IC 36-1-8.5-12, AS ADDED BY P.L.106-2013,
+42 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2025 IN 1679—LS 7713/DI 144
+
+26
+1 JULY 1, 2025]: Sec. 12. A unit, an office described in section 7(a)(2)
+2 of this chapter, or the election division may not be held civilly liable
+3 for failure to timely restrict disclosure of an address under this chapter
+4 unless the unit's, office's, or election division's act or omission
+5 constitutes gross negligence or willful or wanton misconduct.
+6 SECTION 35. IC 36-1-20.2-3, AS ADDED BY P.L.135-2012,
+7 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+8 JULY 1, 2025]: Sec. 3. For purposes of this chapter, the performance
+9 of the duties of:
+10 (1) a precinct election officer (as defined in IC 3-5-2-40.1) or an
+11 absentee voter board that are imposed by IC 3; or
+12 (2) a volunteer firefighter;
+13 is not considered employment by a unit.
+14 SECTION 36. An emergency is declared for this act.
+2025 IN 1679—LS 7713/DI 144

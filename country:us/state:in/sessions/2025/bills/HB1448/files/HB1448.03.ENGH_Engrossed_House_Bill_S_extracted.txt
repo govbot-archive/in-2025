@@ -1,0 +1,219 @@
+Title: 
+Official Title: 
+Source: versions - Engrossed House Bill (S)
+Media Type: application/pdf
+
+================================================================================
+
+*HB1448.2*
+Reprinted
+February 20, 2025
+HOUSE BILL No. 1448
+_____
+DIGEST OF HB 1448 (Updated February 19, 2025 5:07 pm - DI 125)
+Citations Affected: IC 4-33.
+Synopsis: Supplemental payments to qualified cities. Changes the
+effective date of the supplemental payments to qualified cities statute.
+Requires the state comptroller to distribute annual supplemental
+payments to qualified cities, that were not previously paid, using
+money sourced from a combination of: (1) amounts to be deducted
+from the amount payable to Gary under the disposition of tax revenue
+statute; and (2) money appropriated by the general assembly.
+Effective: Upon passage.
+Slager
+January 21, 2025, read first time and referred to Committee on Ways and Means.
+February 17, 2025, reported — Do Pass.
+February 19, 2025, read second time, amended, ordered engrossed.
+HB 1448—LS 7667/DI 107
+
+Reprinted
+February 20, 2025
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1448
+A BILL FOR AN ACT to amend the Indiana Code concerning
+gaming and to make an appropriation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 4-33-13-5.3, AS AMENDED BY P.L.9-2024,
+2 SECTION 110, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE UPON PASSAGE]: Sec. 5.3. (a) This section applies to
+4 each of the first four (4) full state fiscal years beginning after a licensed
+5 owner begins gaming operations under IC 4-33-6-4.5. the state fiscal
+6 year beginning July 1, 2024.
+7 (b) As used in this section, "qualified city" refers to East Chicago,
+8 Hammond, or Michigan City.
+9 (c) The state comptroller shall determine the total amount of money
+10 paid by the state comptroller under section 5(a)(2) of this chapter to
+11 Gary, East Chicago, Hammond, and Michigan City during the state
+12 fiscal year ending on June 30, 2019. The amount determined under this
+13 subsection for each city is the city's base year revenue. The state
+14 comptroller shall certify the base year revenue determined under this
+15 subsection to each city.
+16 (d) Subject to subsection (g), A qualified city is entitled to eligible
+17 for a supplemental payment under this section if both of the following
+HB 1448—LS 7667/DI 107
+
+2
+1 occur in a particular the state fiscal year:
+2 (1) The total amount payable to Gary under section 5(a)(2) of this
+3 chapter in the state fiscal year is greater than the base year
+4 revenue determined for Gary under subsection (c).
+5 (2) The amount payable to the qualified city under section 5(a)(2)
+6 of this chapter in the state fiscal year is less than the base year
+7 revenue determined for the qualified city under subsection (c).
+8 (e) Subject to subsection (g), The state comptroller shall deduct
+9 determine the lesser of the following: from the amount otherwise
+10 payable to Gary to make a supplemental payment to a qualified city
+11 entitled to a payment under subsection (d):
+12 (1) The difference between the base year revenue determined for
+13 the qualified city under subsection (c) and the amount payable to
+14 the qualified city under section 5(a)(2) of this chapter.
+15 (2) The difference between the amount payable to Gary under
+16 section 5(a)(2) of this chapter and the base year revenue
+17 determined for Gary under subsection (c).
+18 (f) Subject to subsection (g), the state comptroller shall supplement
+19 the amount payable to the qualified city under section 5(a)(2) of this
+20 chapter with a payment equal to the amount deducted under subsection
+21 (e) for the qualified city.
+22 (g) The state comptroller may not deduct from the amounts payable
+23 under section 5(a)(2) of this chapter to Gary in a particular state fiscal
+24 year an amount greater than the difference between the amount payable
+25 to Gary under section 5(a)(2) of this chapter and the base year revenue
+26 determined for Gary under subsection (c). If the total amount of the
+27 supplemental payments determined for qualified cities exceeds the
+28 amount that may be deducted under this section, the amount paid to
+29 each qualified city entitled to a supplemental payment must be
+30 determined under STEP FOUR the following formula:
+31 STEP ONE: Determine the difference between the qualified city's
+32 base year revenue and the amount payable to the qualified city
+33 under section 5(a)(2) of this chapter for the particular state fiscal
+34 year.
+35 STEP TWO: Determine the sum of the STEP ONE results for all
+36 qualified cities entitled to a supplemental payment in the
+37 particular state fiscal year.
+38 STEP THREE: Determine for each qualified city entitled to a
+39 supplemental payment in the particular state fiscal year the
+40 quotient of:
+41 (A) the STEP ONE result for the qualified city; divided by
+42 (B) the STEP TWO result.
+HB 1448—LS 7667/DI 107
+
+3
+1 STEP FOUR: Determine for each qualified city entitled to a
+2 supplemental payment in the particular state fiscal year the
+3 product of:
+4 (A) the STEP THREE quotient; multiplied by
+5 (B) the maximum amount that may be deducted from the
+6 amounts payable under section 5(a)(2) of this chapter for Gary.
+7 (f) This section expires July 1, 2029.
+8 SECTION 2. IC 4-33-13-5.4 IS ADDED TO THE INDIANA CODE
+9 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE
+10 UPON PASSAGE]: Sec. 5.4. (a) This section applies to each state
+11 fiscal year beginning after June 30, 2025.
+12 (b) As used in this section, "qualified city" refers to East
+13 Chicago, Hammond, or Michigan City.
+14 (c) As used in this section, "supplemental payment statute"
+15 refers to IC 4-33-13-5.3, as in effect on January 1, 2025.
+16 (d) Subject to subsections (h) and (i), a qualified city is entitled
+17 to supplemental payments under this section for amounts not paid
+18 in state fiscal years 2022, 2023, 2024, and 2025 under the
+19 supplemental payment statute. The state comptroller shall
+20 determine the total amount of supplemental payments to which
+21 each qualified city is entitled as follows:
+22 (1) In the case of East Chicago, an amount equal to the sum of
+23 the following:
+24 (A) Six million four hundred seventy-four thousand two
+25 hundred seventy-four dollars ($6,474,274).
+26 (B) The amount, if any, for state fiscal year 2025 for which
+27 East Chicago is eligible under the supplemental payment
+28 statute.
+29 (2) In the case of Michigan City, an amount equal to the sum
+30 of the following:
+31 (A) Five million seven hundred fifty-two thousand one
+32 hundred twenty-five dollars ($5,752,125).
+33 (B) The amount, if any, for state fiscal year 2025 for which
+34 Michigan City is eligible under the supplemental payment
+35 statute.
+36 (3) In the case of Hammond, an amount equal to the amount,
+37 if any, for state fiscal year 2025 for which Hammond is
+38 eligible under the supplemental payment statute.
+39 (e) Subject to subsection (i), each month, the state comptroller
+40 shall deduct one hundred sixty-six thousand six hundred sixty-six
+41 dollars and sixty-seven cents ($166,666.67) from the amount
+42 otherwise payable to Gary under section 5(a)(2) of this chapter for
+HB 1448—LS 7667/DI 107
+
+4
+1 the purpose of making supplemental payments. If the amount
+2 otherwise payable to Gary under section 5(a)(2) of this chapter in
+3 a particular month is not enough to deduct the full amount, the
+4 state comptroller shall make adjustments in a subsequent month
+5 to make up the difference. However, the total amount deducted
+6 during a state fiscal year may not exceed two million dollars
+7 ($2,000,000).
+8 (f) Subject to subsections (h) and (i), the state comptroller shall
+9 annually distribute supplemental payments to each qualified city.
+10 Money for the supplemental payments is sourced from:
+11 (1) the total amount deducted under subsection (e) in the state
+12 fiscal year; plus
+13 (2) money appropriated by the general assembly for the state
+14 fiscal year for the purpose of making supplemental payments
+15 under this section.
+16 (g) The state comptroller shall make a supplemental payment in
+17 each state fiscal year to each qualified city in an amount
+18 determined under the last STEP of the following formula:
+19 STEP ONE: Divide the:
+20 (A) total amount determined under subsection (d) for the
+21 qualified city; by
+22 (B) aggregate amount of supplemental payments for all
+23 qualified cities determined under subsection (d).
+24 STEP TWO: Multiply the:
+25 (A) STEP ONE result; by
+26 (B) amount of money to be used for supplemental
+27 payments in the state fiscal year under subsection (f).
+28 (h) A qualified city may not receive a supplemental payment in
+29 excess of the amount determined under subsection (d) for the
+30 qualified city.
+31 (i) The total amount of supplemental payments made to
+32 qualified cities in all state fiscal years may not exceed the aggregate
+33 amount of supplemental payments determined under subsection
+34 (d).
+35 (j) There is appropriated from the state general fund to the state
+36 comptroller two million dollars ($2,000,000) in each state fiscal
+37 year beginning after June 30, 2025, which may only be used to
+38 make supplemental payments. Any amount not needed to make a
+39 supplemental payment in a state fiscal year reverts to the state
+40 general fund at the close of the state fiscal year and may not be
+41 used for any other purpose by the state comptroller.
+42 SECTION 3. An emergency is declared for this act.
+HB 1448—LS 7667/DI 107
+
+5
+COMMITTEE REPORT
+Mr. Speaker: Your Committee on Ways and Means, to which was
+referred House Bill 1448, has had the same under consideration and
+begs leave to report the same back to the House with the
+recommendation that said bill do pass.
+(Reference is to HB 1448 as introduced.)
+THOMPSON
+Committee Vote: Yeas 15, Nays 8
+_____
+HOUSE MOTION
+Mr. Speaker: I move that House Bill 1448 be amended to read as
+follows:
+Delete the title and insert the following:
+A BILL FOR AN ACT to amend the Indiana Code concerning
+gaming and to make an appropriation.
+Delete everything after the enacting clause and insert the following:
+(SEE TEXT OF BILL)
+(Reference is to HB 1448 as printed February 17, 2025.)
+SLAGER
+HB 1448—LS 7667/DI 107

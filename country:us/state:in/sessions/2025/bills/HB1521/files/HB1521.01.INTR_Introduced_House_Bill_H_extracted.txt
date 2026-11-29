@@ -1,0 +1,375 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1521
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 24-4-24.
+Synopsis: Consumer genetic testing providers. Requires a provider of
+consumer genetic testing services (provider) to disclose specified
+information to an individual who submits biological material to the
+provider for genetic testing. Prohibits a provider that performs, or
+causes to be performed, genetic testing on an individual's biological
+material from: (1) taking specified actions with regard to: (A) the
+biological material; or (B) data resulting from genetic testing
+performed on the biological material; unless the provider has solicited
+and received the individual's consent to the action; or (2) providing
+data, other than deidentified data, resulting from genetic testing
+performed on the individual's biological material to: (A) an insurer; (B)
+a business that provides information or data to insurers for the purposes
+of underwriting or rating of risks; or (C) the individual's employer.
+Imposes requirements on a provider with respect to: (1) controlling
+access to an individual's biological material and data; (2) complying
+with the individual's revocation of consent with regard to the
+individual's biological material and data; and (3) marketing or
+advertising sent to the individual as a result of the individual's
+solicitation and use of the provider's genetic testing services or use of
+a website or other remote or virtual service associated with the
+provider's genetic testing services. Provides that a provider may not
+charge a fee for the provision of biological material or data resulting
+from genetic testing performed on biological material: (1) to a law
+enforcement agency on the basis of a search warrant; or (2) as required
+by a court order; that is more than the provider's actual cost of
+providing the material or data. Provides for enforcement of the bill's
+provisions by the attorney general.
+Effective: July 1, 2025.
+Pierce K, Morris, Commons
+January 21, 2025, read first time and referred to Committee on Commerce, Small Business
+and Economic Development.
+2025 IN 1521—LS 7089/DI 119
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1521
+A BILL FOR AN ACT to amend the Indiana Code concerning trade
+regulation.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 24-4-24 IS ADDED TO THE INDIANA CODE AS
+2 A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE JULY
+3 1, 2025]:
+4 Chapter 24. Consumer Genetic Testing Providers
+5 Sec. 1. (a) As used in this chapter, "consumer genetic testing"
+6 means a service in which a person:
+7 (1) provides an individual with a means of submitting a
+8 sample of the individual's biological material directly to the
+9 person;
+10 (2) performs, or causes to be performed, genetic testing on the
+11 submitted biological material; and
+12 (3) returns the results of the genetic testing directly to the
+13 individual.
+14 (b) The term does not include genetic testing:
+15 (1) of biological material of a patient of a health care provider
+16 (as defined in IC 16-18-2-163(a)), the collection and testing of
+17 which is:
+2025 IN 1521—LS 7089/DI 119
+
+2
+1 (A) performed at the request or direction of the health care
+2 provider for the purpose of the diagnosis, cure, mitigation,
+3 treatment, or prevention of a physical or mental illness,
+4 injury, disease, disorder, or disability; and
+5 (B) subject to the Health Insurance Portability and
+6 Accountability Act (HIPAA) (P.L. 104-191);
+7 (2) performed as required by a court order;
+8 (3) performed for purposes of a law enforcement investigation
+9 at the request or direction of a law enforcement agency;
+10 (4) performed at the request or direction of a coroner or
+11 medical examiner for purposes of investigating the cause of an
+12 individual's death; or
+13 (5) performed for purposes of research (as defined in 45 CFR
+14 164.501) that is subject to:
+15 (A) 21 CFR 50 and 21 CFR 56; or
+16 (B) 45 CFR 46.
+17 Sec. 2. As used in this chapter, "consumer genetic testing
+18 provider" or "provider" means a person that, in the ordinary
+19 course of the person's business:
+20 (1) offers consumer genetic testing; or
+21 (2) collects, uses, or analyzes genetic data that:
+22 (A) results from a consumer genetic testing product or
+23 service; and
+24 (B) is provided to the person by a consumer;
+25 in exchange for consideration.
+26 Sec. 3. As used in this chapter, "deidentified data" means data
+27 that cannot reasonably be used to infer information about, or
+28 otherwise be linked to, an identifiable consumer and that:
+29 (1) is subject to:
+30 (A) administrative and technical measures to ensure that
+31 the data cannot be associated with a particular consumer;
+32 (B) public commitment by the holder of the data to:
+33 (i) maintain and use the data in deidentified form; and
+34 (ii) not attempt to reidentify the data; and
+35 (C) legally enforceable contractual obligations that
+36 prohibit any recipients of the data from attempting to
+37 reidentify the data; or
+38 (2) meets requirements for deidentification of the data set
+39 forth in 45 CFR 164.514.
+40 Sec. 4. As used in this chapter, "DNA" has the meaning set forth
+41 in IC 10-13-6-2.
+42 Sec. 5. As used in this chapter, "genetic data" means any data,
+2025 IN 1521—LS 7089/DI 119
+
+3
+1 regardless of format, that:
+2 (1) results from the analysis of an individual's biological
+3 material, including analysis of:
+4 (A) the complete DNA;
+5 (B) regions of the DNA;
+6 (C) chromosomes;
+7 (D) genes; or
+8 (E) gene products; and
+9 (2) concerns an individual's genetic characteristics.
+10 The term does not include deidentified data.
+11 Sec. 6. As used in this chapter, "genetic testing" means analysis
+12 of genetic data.
+13 Sec. 7. As used in this chapter, "insurer" has the meaning set
+14 forth in IC 27-1-2-3.
+15 Sec. 8. (a) A consumer genetic testing provider may not
+16 perform, or cause to be performed, genetic testing on an
+17 individual's biological material unless the provider has provided
+18 the individual with a written disclosure of the provider's privacy
+19 policy, including the provider's policies and procedures regarding
+20 the provider's collection, maintenance, security, retention, and use
+21 of both biological material sent to the provider and data resulting
+22 from genetic testing performed on the biological material.
+23 (b) The disclosure under subsection (a) must include complete
+24 information regarding the following:
+25 (1) The identity of any third party that may perform genetic
+26 testing on biological material sent to the third party by the
+27 provider.
+28 (2) The manner in which:
+29 (A) biological material sent to the provider; and
+30 (B) data resulting from genetic testing performed on
+31 biological material sent to the provider;
+32 is stored, transferred, and secured.
+33 (3) Any:
+34 (A) testing or analysis that the provider performs or causes
+35 to be performed on; or
+36 (B) other purpose for which the provider uses;
+37 biological material sent by an individual to the provider that
+38 is in addition to the genetic testing requested by the
+39 individual.
+40 (4) The:
+41 (A) identity of any third party to which the provider
+42 provides access to:
+2025 IN 1521—LS 7089/DI 119
+
+4
+1 (i) biological material sent to the provider; or
+2 (ii) data resulting from genetic testing performed on
+3 biological material sent to the provider; and
+4 (B) purpose for which the third party uses the biological
+5 material or data.
+6 (c) A consumer genetic testing provider shall:
+7 (1) publish the disclosure described in subsection (a) on the
+8 provider's website; and
+9 (2) include on the provider's website prominent directions and
+10 hyperlinks to the location of the disclosure on the provider's
+11 website.
+12 Sec. 9. (a) A consumer genetic testing provider that performs,
+13 or causes to be performed, genetic testing on an individual's
+14 biological material may not take any of the following actions unless
+15 the provider has solicited and received the individual's freely given,
+16 specific, informed, and unambiguous consent to the action:
+17 (1) Perform, or cause to be performed, any testing or analysis
+18 of the individual's biological material that is not requested by
+19 the individual except as required to comply with state and
+20 federal law.
+21 (2) Use the individual's biological material for any use other
+22 than the genetic testing requested by the individual.
+23 (3) Subject to section 10(b) of this chapter, provide access by
+24 a third party to:
+25 (A) the individual's biological material; or
+26 (B) data, other than deidentified data, resulting from
+27 genetic testing performed on the individual's biological
+28 material.
+29 (4) Retain the individual's biological material for more than
+30 thirty (30) days after the performance of the genetic testing
+31 requested by the individual, except as required to comply with
+32 state or federal law.
+33 (5) Retain data, other than deidentified data, resulting from
+34 genetic testing performed on the individual's biological
+35 material for more than thirty (30) days after the completion
+36 of the service except as required to comply with state and
+37 federal law.
+38 (6) Disseminate advertising or marketing communications to
+39 the individual based on the individual's genetic testing results.
+40 (7) Provide information regarding the individual's:
+41 (A) solicitation and use of the provider's genetic testing
+42 services; or
+2025 IN 1521—LS 7089/DI 119
+
+5
+1 (B) use of the provider's:
+2 (i) website; or
+3 (ii) other remote or virtual services;
+4 associated with the provider's genetic testing services;
+5 to a third party to enable the third party to disseminate
+6 advertising or marketing communications to the individual.
+7 (b) A provider's solicitation of an individual's consent to an
+8 action described in subsection (a) must:
+9 (1) describe the action in terms that are sufficiently clear and
+10 concise as to be reasonably understandable by a person of
+11 ordinary intelligence; and
+12 (2) solicit the individual's consent to the action separately
+13 from a solicitation of the individual's consent to any other
+14 action described in subsection (a).
+15 (c) Consent to an action under subsection (a) is not freely given,
+16 specific, informed, and unambiguous if the consent is provided by
+17 any of the following means:
+18 (1) The individual's inaction.
+19 (2) The individual's acceptance of:
+20 (A) general or broad terms of service; or
+21 (B) any other document requiring agreement by an
+22 individual using the provider's services;
+23 containing information unrelated to the action under
+24 subsection (a).
+25 (3) The individual closing, muting, pausing, or hovering a
+26 computer cursor over a piece of content.
+27 (4) The individual's communication of consent through an
+28 Internet user interface that is designed or manipulated with
+29 the substantial effect of subverting or impairing user
+30 autonomy, decision making, or choice.
+31 Sec. 10. (a) A consumer genetic testing provider that performs,
+32 or causes to be performed, genetic testing on an individual's
+33 biological material shall do the following:
+34 (1) Implement commercially reasonable security measures to
+35 protect:
+36 (A) the individual's biological material; and
+37 (B) data resulting from genetic testing performed on the
+38 individual's biological material;
+39 from unauthorized access, destruction, use, modification, or
+40 disclosure.
+41 (2) Allow the individual access to any data resulting from
+42 genetic testing performed on the individual's biological
+2025 IN 1521—LS 7089/DI 119
+
+6
+1 material.
+2 (3) Provide the following:
+3 (A) A procedure by which the individual can revoke any
+4 consent provided by the individual under section 9 of this
+5 chapter. The procedure must enable the individual to
+6 communicate the revocation:
+7 (i) directly to the provider; and
+8 (ii) through one (1) or more means, at least one (1) of
+9 which must be the primary means by which the provider
+10 communicates with the individual.
+11 (B) Both:
+12 (i) notice of the existence of; and
+13 (ii) instructions regarding the use of;
+14 the procedure under clause (A) that are sufficiently clear
+15 and concise as to be reasonably understandable by a
+16 person of ordinary intelligence.
+17 (4) Comply with a revocation of consent by the individual not
+18 later than thirty (30) days after the individual communicates
+19 the revocation to the provider, including by:
+20 (A) destroying the individual's biological material not later
+21 than thirty (30) days after the individual revokes the
+22 individual's consent to the provider's retention of the
+23 biological material under section 9(a)(4) of this chapter;
+24 and
+25 (B) destroying any data resulting from genetic testing
+26 performed on the individual's biological material not later
+27 than thirty (30) days after the individual revokes the
+28 individual's consent to the provider's retention of the data
+29 under section 9(a)(5) of this chapter.
+30 (5) Provide a third party with access to the individual's
+31 biological material, or to data resulting from genetic testing
+32 performed on the individual's biological material, only under
+33 contractual terms that prohibit the third party from:
+34 (A) using the biological material or data for any use to
+35 which the individual has not consented under section 9 of
+36 this chapter;
+37 (B) providing another party with access to the biological
+38 material or data; or
+39 (C) retaining the biological material or data longer than
+40 the provider is authorized to retain the biological material
+41 or data under this chapter.
+42 (6) Ensure that:
+2025 IN 1521—LS 7089/DI 119
+
+7
+1 (A) any advertising or marketing communications sent to
+2 the individual as a result of the individual's:
+3 (i) solicitation and use of the provider's services; or
+4 (ii) use of the provider's website or other remote or
+5 virtual services;
+6 are clearly and prominently denoted as advertising or
+7 marketing materials; and
+8 (B) advertising or marketing communications described in
+9 clause (A) that are sent by a third party clearly and
+10 prominently:
+11 (i) identify the third party; and
+12 (ii) notify the individual that any claims made in the
+13 advertising or marketing communications have not been
+14 evaluated by the provider.
+15 (b) A consumer genetic testing provider may not provide data,
+16 other than deidentified data, resulting from genetic testing
+17 performed on an individual's biological material to:
+18 (1) an insurer;
+19 (2) a person that, in the ordinary course of the person's
+20 business, provides information or data to insurers for the
+21 purposes of underwriting or rating of risks; or
+22 (3) a person that employs the individual;
+23 regardless of whether the individual has consented to the provider
+24 providing third parties with access to the data under section 9(a)(3)
+25 of this chapter.
+26 (c) A consumer genetic testing provider may not charge a fee for
+27 the provision of biological material or for the provision of data
+28 resulting from genetic testing performed on biological material:
+29 (1) to a law enforcement agency on the basis of a search
+30 warrant; or
+31 (2) as required by a court order;
+32 that is more than the actual cost, not including labor costs or
+33 overhead costs, to the consumer genetic testing provider of
+34 providing the material or data.
+35 Sec. 11. (a) The attorney general has exclusive authority to
+36 enforce the provisions of this chapter.
+37 (b) The attorney general may initiate an action in the name of
+38 the state and may seek an injunction to restrain any violations of
+39 this chapter and a civil penalty not to exceed seven thousand five
+40 hundred dollars ($7,500) for each violation under this chapter.
+41 (c) The attorney general may recover reasonable expenses
+42 incurred in investigating and preparing the case, including
+2025 IN 1521—LS 7089/DI 119
+
+8
+1 attorney's fees, in any action initiated under this section.
+2 (d) Before initiating an action under this section, the attorney
+3 general shall provide a provider thirty (30) days written notice
+4 identifying the specific provisions of this chapter that the attorney
+5 general alleges have been or are being violated. If, within the thirty
+6 (30) day period set forth in this subsection, the provider:
+7 (1) cures the alleged violation; and
+8 (2) provides the attorney general an express written statement
+9 that:
+10 (A) the alleged violation has been cured; and
+11 (B) actions have been taken to ensure no further such
+12 violations will occur;
+13 the attorney general shall not initiate an action against the
+14 provider.
+15 (e) If a provider:
+16 (1) continues an alleged violation following the thirty (30) day
+17 period set forth in subsection (d); or
+18 (2) breaches an express written statement provided to the
+19 attorney general under subsection (d)(2);
+20 the attorney general may initiate an action against the provider
+21 under subsection (b).
+22 (f) Nothing in this section may be construed as providing the
+23 basis for a private right of action for violations of this chapter or
+24 any other law.
+2025 IN 1521—LS 7089/DI 119

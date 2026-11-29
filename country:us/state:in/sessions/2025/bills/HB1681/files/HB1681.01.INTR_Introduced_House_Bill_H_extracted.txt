@@ -1,0 +1,3183 @@
+Title: 
+Official Title: 
+Source: versions - Introduced House Bill (H)
+Media Type: application/pdf
+
+================================================================================
+
+Introduced Version
+HOUSE BILL No. 1681
+_____
+DIGEST OF INTRODUCED BILL
+Citations Affected: IC 3-7-13-3; IC 3-8-2-19; IC 3-10;
+IC 3-11-13-7.5; IC 4-33-6-19; IC 6-1.1-20-3.6; IC 8-1.5; IC 8-22-3-2;
+IC 20-23; IC 20-46; IC 36-1.5-4-28; IC 36-2-1-2; IC 36-4; IC 36-5;
+IC 36-10; IC 36-12-7-7.
+Synopsis: Local public questions. Provides that a local public question
+or referendum may be placed on the ballot only at a general election.
+Provides that: (1) a state public question; or (2) an election of delegates
+to a convention to consider ratifying an amendment to the United States
+Constitution; may be placed on the ballot only at a general election.
+Effective: July 1, 2025.
+Wesco
+January 21, 2025, read first time and referred to Committee on Elections and
+Apportionment.
+2025 IN 1681—LS 7708/DI 144
+
+Introduced
+First Regular Session of the 124th General Assembly (2025)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2024 Regular Session of the General Assembly.
+HOUSE BILL No. 1681
+A BILL FOR AN ACT to amend the Indiana Code concerning
+elections.
+Be it enacted by the General Assembly of the State of Indiana:
+1 SECTION 1. IC 3-7-13-3, AS AMENDED BY P.L.6-2015,
+2 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+3 JULY 1, 2025]: Sec. 3. (a) This section applies to a person who:
+4 (1) on the day of the next general, municipal, or special election,
+5 will meet the age and residency requirements of section 1 of this
+6 chapter; and
+7 (2) does not meet the age or residency requirements on primary
+8 election day.
+9 (b) A person described in subsection (a) may not cast a ballot
+10 (1) for candidates for elected offices or
+11 (2) on public questions;
+12 to be voted on at the same time that the primary election is conducted.
+13 SECTION 2. IC 3-8-2-19, AS AMENDED BY P.L.109-2021,
+14 SECTION 9, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+15 JULY 1, 2025]: Sec. 19. (a) Upon receipt of the certified list under
+16 section 17 of this chapter, a county election board shall immediately
+17 compile under the proper political party designation the following:
+2025 IN 1681—LS 7708/DI 144
+
+2
+1 (1) The title of each office.
+2 (2) The name of each individual who has filed a request to be
+3 placed on the presidential primary ballot.
+4 (3) The names and addresses of all persons for whom declarations
+5 of candidacy have been filed for nomination to an office on the
+6 primary election ballot, except for an individual with a restricted
+7 address under IC 36-1-8.5.
+8 (4) The text of any public question to be placed on the ballot.
+9 (5) (4) The date of the primary election.
+10 (6) (5) The hours during which the polls will be open.
+11 (7) (6) The dates, times, and locations of voting at the circuit
+12 court clerk's office and at satellite offices under IC 3-11-10-26.
+13 (b) The county election board shall do the following:
+14 (1) Publish the information described in subsection (a) before the
+15 primary election in accordance with IC 5-3-1.
+16 (2) File a copy of the information described in subsection (a):
+17 (A) with the election division; and
+18 (B) in the minutes of the county election board.
+19 (c) The county election board shall file the copies required under
+20 subsection (b)(2) not later than noon ten (10) days before election day.
+21 (d) An election is not invalidated by the failure of the board to
+22 comply with this section.
+23 (e) If the county election board receives an amendment from the
+24 election division under section 17 of this chapter after:
+25 (1) compilation of the information described in subsection (a) has
+26 occurred; or
+27 (2) the board determines that it is impractical to recompile
+28 completely revised information;
+29 the board is only required to file a copy of the amendment with the
+30 minutes of the board.
+31 SECTION 3. IC 3-10-1-19, AS AMENDED BY P.L.227-2023,
+32 SECTION 58, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+33 JULY 1, 2025]: Sec. 19. (a) The ballot for a primary election shall be
+34 printed in substantially the form described in this section for all the
+35 offices for which candidates have qualified under IC 3-8.
+36 (b) The following shall be printed as the heading for the ballot for
+37 a political party:
+38 "OFFICIAL PRIMARY BALLOT
+39 _________________ Party (insert the name of the political party)".
+40 (c) The following shall be printed immediately below the heading
+41 required by subsection (b) or be posted in each voting booth as
+42 provided in IC 3-11-2-8(b):
+2025 IN 1681—LS 7708/DI 144
+
+3
+1 (1) For paper ballots, print: To vote for a person, make a voting
+2 mark (X or (cid:85)) on or in the box before the person's name in the
+3 proper column.
+4 (2) For optical scan ballots, print: To vote for a person, darken or
+5 shade in the circle, oval, or square (or draw a line to connect the
+6 arrow) that precedes the person's name in the proper column.
+7 (3) For optical scan ballots that do not contain a candidate's name,
+8 print: To vote for a person, darken or shade in the oval that
+9 precedes the number assigned to the person's name in the proper
+10 column.
+11 (4) For electronic voting systems, print: To vote for a person,
+12 touch the screen (or press the button) in the location indicated.
+13 (d) Local public questions shall be placed on the primary election
+14 ballot after the heading and the voting instructions described in
+15 subsection (c) (if the instructions are printed on the ballot) and before
+16 the offices described in subsection (g).
+17 (e) The local public questions described in subsection (d) shall be
+18 placed as follows:
+19 (1) In a separate column on the ballot if voting is by paper ballot.
+20 (2) After the heading and the voting instructions described in
+21 subsection (c) (if the instructions are printed on the ballot) and
+22 before the offices described in subsection (g), in the form
+23 specified in IC 3-11-13-11 if voting is by ballot card.
+24 (3) As provided by either of the following if voting is by an
+25 electronic voting system:
+26 (A) On a separate screen for a public question.
+27 (B) After the heading and the voting instructions described in
+28 subsection (c) (if the instructions are printed on the ballot) and
+29 before the offices described in subsection (g), in the form
+30 specified in IC 3-11-14-3.5.
+31 (f) A public question shall be placed on the primary election ballot
+32 in the following form:
+33 (The explanatory text for the public question,
+34 if required by law.)
+35 "Shall (insert public question)?"
+36 [] YES
+37 [] NO
+38 (g) (d) The offices with candidates for nomination shall be placed
+39 on the primary election ballot in the following order:
+40 (1) Federal and state offices:
+41 (A) President of the United States.
+42 (B) United States Senator.
+2025 IN 1681—LS 7708/DI 144
+
+4
+1 (C) Governor.
+2 (D) United States Representative.
+3 (2) Legislative offices:
+4 (A) State senator.
+5 (B) State representative.
+6 (3) Circuit offices and county judicial offices:
+7 (A) Judge of the circuit court, and unless otherwise specified
+8 under IC 33, with each division separate if there is more than
+9 one (1) judge of the circuit court.
+10 (B) Judge of the superior court, and unless otherwise specified
+11 under IC 33, with each division separate if there is more than
+12 one (1) judge of the superior court.
+13 (C) Judge of the probate court.
+14 (D) Prosecuting attorney.
+15 (E) Circuit court clerk.
+16 (4) County offices:
+17 (A) County auditor.
+18 (B) County recorder.
+19 (C) County treasurer.
+20 (D) County sheriff.
+21 (E) County coroner.
+22 (F) County surveyor.
+23 (G) County assessor.
+24 (H) County commissioner.
+25 (I) County council member.
+26 (5) Township offices:
+27 (A) Township assessor (only in a township referred to in
+28 IC 36-6-5-1(d)).
+29 (B) Township trustee.
+30 (C) Township board member.
+31 (D) Judge of the small claims court.
+32 (E) Constable of the small claims court.
+33 (6) City offices:
+34 (A) Mayor.
+35 (B) Clerk or clerk-treasurer.
+36 (C) Judge of the city court.
+37 (D) City-county council member or common council member.
+38 (7) Town offices:
+39 (A) Clerk-treasurer.
+40 (B) Judge of the town court.
+41 (C) Town council member.
+42 (h) (e) The political party offices with candidates for election shall
+2025 IN 1681—LS 7708/DI 144
+
+5
+1 be placed on the primary election ballot in the following order after the
+2 offices described in subsection (g): (d):
+3 (1) Precinct committeeman.
+4 (2) State convention delegate.
+5 (i) (f) The local offices to be elected at the primary election shall be
+6 placed on the primary election ballot after the offices described in
+7 subsection (h). (e).
+8 (j) (g) The offices described in subsection (i) (f) shall be placed as
+9 follows:
+10 (1) In a separate column on the ballot if voting is by paper ballot.
+11 (2) After the offices described in subsection (h) (e) in the form
+12 specified in IC 3-11-13-11 if voting is by ballot card.
+13 (3) Either:
+14 (A) on a separate screen for each office; or public question; or
+15 (B) after the offices described in subsection (h) (e) in the form
+16 specified in IC 3-11-14-3.5;
+17 if voting is by an electronic voting system.
+18 (k) (h) If no candidate has filed to run for an office on the primary
+19 ballot then the county election board may print "NO CANDIDATE
+20 FILED" in the place on the ballot where a candidate's name would have
+21 been printed.
+22 SECTION 4. IC 3-10-1-19.5, AS AMENDED BY P.L.21-2016,
+23 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+24 JULY 1, 2025]: Sec. 19.5. Notwithstanding section 19 of this chapter,
+25 the county election board may alter the prescribed ballot order to place
+26 the names of the candidates for the following offices before the names
+27 of the candidates for county judicial offices:
+28 (1) Prosecuting attorney.
+29 (2) Clerk of the circuit court.
+30 (3) The county offices listed in section 19(g)(4) 19(d)(4) of this
+31 chapter.
+32 SECTION 5. IC 3-10-1-29 IS AMENDED TO READ AS
+33 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 29. The canvass of
+34 votes cast in a primary election shall, as far as applicable, be made in
+35 the same manner and by the same officers as the canvass at a general
+36 election. The tally sheet upon which the count has been entered shall
+37 be included in the returns of the election. Each precinct election board
+38 shall, on blanks provided for that purpose, make full and accurate
+39 returns of the votes cast for each candidate and on each public question
+40 unless votes were cast on a ballot card voting system that is not
+41 designed to allow the counting and tabulation of votes by the precinct
+42 election board. The board shall set forth in the return, opposite the
+2025 IN 1681—LS 7708/DI 144
+
+6
+1 name of each candidate, and public question, the number of votes cast
+2 for the candidate. and for or against each public question. The tabular
+3 statement must contain the following information, with the names of
+4 candidates and public questions arranged in the order in which they
+5 appear upon the official ballot:
+6 (1) The name of the precinct.
+7 (2) The name of the township (or ward).
+8 (3) The name of the county.
+9 (4) The name of the party of the candidates for Representative in
+10 Congress.
+11 SECTION 6. IC 3-10-1-31.3, AS AMENDED BY P.L.74-2017,
+12 SECTION 34, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2025]: Sec. 31.3. (a) This subsection applies to a primary
+14 election within an election district in which more than one (1) political
+15 party chooses the party's nominees or in which a nonpartisan ballot is
+16 available for a voter to vote for an office. or on a public question. A
+17 voter whose political party is not recorded on the poll list as required
+18 under section 24 of this chapter shall be shown on the voter's
+19 registration record as having cast an unknown ballot in that primary.
+20 (b) This subsection applies to a primary election within an election
+21 district in which only one (1) political party chooses its nominees and
+22 a nonpartisan ballot is not available. A voter:
+23 (1) whose political party recorded on the poll list is not the
+24 political party conducting a primary within the election district;
+25 (2) who is indicated on the poll list as having requested a
+26 nonpartisan ballot; or
+27 (3) whose political party is not recorded on the poll list as
+28 required under section 24 of this chapter;
+29 shall be shown on the voter's registration record as having cast a ballot
+30 for the political party choosing that political party's nominees in that
+31 primary election.
+32 SECTION 7. IC 3-10-1-32, AS AMENDED BY P.L.179-2011,
+33 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+34 JULY 1, 2025]: Sec. 32. Primary election returns must contain the
+35 whole number of votes cast for each of the following:
+36 (1) Each candidate of each political party.
+37 (2) Each public question voted on at the primary election.
+38 (3) (2) Each candidate for election to a political party office.
+39 SECTION 8. IC 3-10-3-1, AS AMENDED BY P.L.225-2011,
+40 SECTION 46, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+41 JULY 1, 2025]: Sec. 1. (a) Whenever a proposed state constitutional
+42 amendment or other public question is submitted by the general
+2025 IN 1681—LS 7708/DI 144
+
+7
+1 assembly under Article 16 of the Constitution of the State of Indiana to
+2 the electorate of the state for a popular vote, the election division shall
+3 certify the public question to the county election board of each county.
+4 (b) If the vote is to occur at a general election, the election division
+5 shall certify by noon on the date specified under IC 3-8-7-16 for the
+6 election division to certify candidates and other public questions for the
+7 general election ballot. If a special election is to be held, the election
+8 division shall certify at least thirty (30) days before the election. Each
+9 county election board shall publish notice of the public question in
+10 accordance with IC 5-3-1.
+11 SECTION 9. IC 3-10-3-1.5 IS ADDED TO THE INDIANA CODE
+12 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+13 1, 2025]: Sec. 1.5. A public question under this chapter may be
+14 placed on the ballot only at a general election.
+15 SECTION 10. IC 3-10-5-1 IS AMENDED TO READ AS
+16 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 1. Whenever the
+17 Congress of the United States proposes an amendment to the
+18 Constitution of the United States and proposes that it be ratified by
+19 conventions in the several states, the governor shall fix, by
+20 proclamation, the date of an election to elect the delegates to the
+21 convention in this state. The election shall be held within sixty (60)
+22 days after the date of the proclamation and within four (4) months after
+23 the date of the receipt of the proposed amendment by the appropriate
+24 official from the Secretary of State of the United States. If a general
+25 election occurs within this period, the special election shall be held at
+26 the same time and by the same election officers who conduct the
+27 general election. at the next election permitted under section 1.5 of
+28 this chapter.
+29 SECTION 11. IC 3-10-5-1.5 IS ADDED TO THE INDIANA CODE
+30 AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+31 1, 2025]: Sec. 1.5. An election of delegates under this chapter may
+32 be placed on the ballot only at a general election.
+33 SECTION 12. IC 3-10-8-6, AS AMENDED BY P.L.230-2005,
+34 SECTION 46, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+35 JULY 1, 2025]: Sec. 6. (a) Except as provided in subsection (b) or (c),
+36 if a special election is held at a time other than the time of a general
+37 election, the election shall be held in accordance with this title. Each
+38 county election board and other local public official who is required to
+39 perform any duties in connection with a general election shall perform
+40 the same duties for the special election, subject to the same provisions
+41 and penalties as for a general election.
+42 (b) If a special election is held
+2025 IN 1681—LS 7708/DI 144
+
+8
+1 (1) under a court order under IC 3-12-8, or
+2 (2) for a local public question;
+3 the county election board may provide that several precincts may vote
+4 in the special election at the same polling place, if the county election
+5 board finds by unanimous vote of the entire membership of the board
+6 that the consolidation of polling places will not result in undue
+7 inconvenience to voters.
+8 (c) If a special election is held
+9 (1) under a court order under IC 3-12-8 for a school board office,
+10 or
+11 (2) for a local public question;
+12 the county election board may by unanimous vote of the entire
+13 membership of the board adopt a resolution to provide that each
+14 precinct election board will include only one (1) inspector and one (1)
+15 judge, and that only one (1) sheriff and one (1) poll clerk may be
+16 nominated as precinct election officers. If the board has adopted a
+17 resolution under subsection (b), a resolution adopted under this
+18 subsection may also provide for more than one (1) precinct to be served
+19 by the same precinct election board. A resolution adopted under this
+20 subsection may not be rescinded by the county election board and
+21 expires the day after the special election is conducted.
+22 (d) The following procedures apply if a county election board adopts
+23 a resolution under subsection (c):
+24 (1) The inspector shall be nominated by the county chairman
+25 entitled to nominate an inspector under IC 3-6-6-8.
+26 (2) The judge shall act as a clerk whenever this title requires that
+27 two (2) clerks perform a duty.
+28 (3) The poll clerk shall act as a judge whenever this title requires
+29 that two (2) judges perform a duty.
+30 (4) If a precinct election board administers more than one (1)
+31 precinct, the board shall keep the ballots cast in each precinct
+32 separate from ballots cast in any other precinct, so that the votes
+33 cast for each candidate and on each public question in each of the
+34 precincts administered by the board may be determined.
+35 SECTION 13. IC 3-10-9-3, AS AMENDED BY P.L.225-2011,
+36 SECTION 49, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+37 JULY 1, 2025]: Sec. 3. (a) A referendum or local public question
+38 may be placed on the ballot only at a general election.
+39 (b) If a local public question must be certified to an election board
+40 by law, that certification must occur no not later than noon
+41 (1) seventy-four (74) days before a primary election if the public
+42 question is to be placed on the primary or municipal primary
+2025 IN 1681—LS 7708/DI 144
+
+9
+1 election ballot; or
+2 (2) August 1. if the public question is to be placed on the general
+3 or municipal election ballot.
+4 SECTION 14. IC 3-11-13-7.5, AS ADDED BY P.L.109-2021,
+5 SECTION 44, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 7.5. (a) This section applies to a marking device
+7 used in a voting system that:
+8 (1) contains features of both a ballot card voting system and an
+9 electronic voting system; and
+10 (2) produces a ballot card with the voter's choices as selected by
+11 the voter and marked on the card by the device.
+12 (b) The interface of the marking device used with an optical scan
+13 voting system must include all of the following:
+14 (1) The information required by IC 3-11-14-3.5.
+15 (2) The instructions required by IC 3-11-2-8.
+16 (3) The information and instructions required by IC 3-11-2-10.
+17 (c) A marking device must comply with the same disability access
+18 standards as an electronic voting system under IC 3-11-15-13.6.
+19 (d) Notwithstanding any other provision of this title, a ballot card
+20 used with a marking device must have either preprinted or printed by
+21 the marking device the following:
+22 (1) When the marking device is used for absentee voting under
+23 IC 3-11-10-26, the circuit court clerk's signature and seal required
+24 by IC 3-11-10-27.
+25 (2) When the marking device is used by a voter to cast a
+26 provisional ballot, the circuit court clerk's signature and seal
+27 required by IC 3-11.7-1-7.
+28 (3) A line or box for each poll clerk's initial as required by section
+29 19 of this chapter.
+30 (4) When the marking device is used during a primary election,
+31 the name of the political party whose primary the voter is
+32 participating in. or the word "nonpartisan" if the voter is voting a
+33 ballot that contains only a public question certified by the county
+34 election board under IC 3-10-9.
+35 (e) If the voting system produces a ballot card, the ballot card must
+36 contain a summary ballot scan of the voter's ballot that includes all of
+37 the following:
+38 (1) The name or designation of each office on the voter's ballot.
+39 (2) The name of the candidate and the candidate's political party
+40 selected by the voter.
+41 (3) If the voter selects a straight party ticket, the name of the
+42 political party ticket the voter selected.
+2025 IN 1681—LS 7708/DI 144
+
+10
+1 (4) A description of the text of any public question or judicial
+2 retention question on the voter's ballot that the county election
+3 board determines reasonably conveys the content of the public
+4 question or judicial retention question and the response the voter
+5 selected for each question.
+6 The ballot card may contain additional information described in
+7 subsection (b).
+8 (f) Notwithstanding any other provision of this chapter, a ballot card
+9 used with the marking device may be a different dimension or size than
+10 other ballot cards:
+11 (1) approved by the county election board for use in an election;
+12 and
+13 (2) that are not designed to be marked by the marking device.
+14 (g) A voter verifiable paper audit trail is not a marking device.
+15 SECTION 15. IC 4-33-6-19 IS AMENDED TO READ AS
+16 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 19. (a) This section
+17 applies to:
+18 (1) a county contiguous to the Ohio River;
+19 (2) a county containing a historic hotel district; and
+20 (3) a county contiguous to Lake Michigan that has a population
+21 of less than four hundred thousand (400,000).
+22 (b) Notwithstanding any other provision of this article, the
+23 commission may not:
+24 (1) issue a license under this article to allow a riverboat to operate
+25 in the county; or
+26 (2) enter into a contract with an operating agent under
+27 IC 4-33-6.5;
+28 unless the voters of the county have approved the conducting of
+29 gambling games on riverboats in the county.
+30 (c) If the docking of a riverboat in the county is approved by an
+31 ordinance adopted under section 18 of this chapter, or if at least the
+32 number of the registered voters of the county required under IC 3-8-6-3
+33 for a petition to place a candidate on the ballot sign a petition submitted
+34 to the circuit court clerk requesting that a local public question
+35 concerning riverboat gaming be placed on the ballot, the county
+36 election board shall place the following question on the ballot in the
+37 county during at the next primary or general election permitted under
+38 IC 3-10-9-3:
+39 "Shall riverboat gambling be permitted in ____ County?".
+40 (d) A public question under this section shall be placed on the ballot
+41 in accordance with IC 3-10-9 and must be certified in accordance with
+42 IC 3-10-9-3.
+2025 IN 1681—LS 7708/DI 144
+
+11
+1 (e) The clerk of the circuit court clerk of a county holding an
+2 election under this chapter shall certify the results determined under
+3 IC 3-12-4-9 to the commission and the department of state revenue.
+4 (f) If a public question under this section is placed on the ballot in
+5 a county and the voters of the county do not vote in favor of permitting
+6 riverboat gambling under this article, a second public question under
+7 this section may not be held in that county for at least two (2) years. If
+8 the voters of the county vote to reject riverboat gambling a second time,
+9 a third or subsequent public question under this section may not be
+10 held in that county until the general election held during the tenth year
+11 following the year that the previous public question was placed on the
+12 ballot.
+13 SECTION 16. IC 6-1.1-20-3.6, AS AMENDED BY P.L.136-2024,
+14 SECTION 25, AND AS AMENDED BY P.L.156-2024, SECTION 17,
+15 AND AS AMENDED BY THE TECHNICAL CORRECTIONS BILL
+16 OF THE 2025 GENERAL ASSEMBLY, IS CORRECTED AND
+17 AMENDED TO READ AS FOLLOWS [EFFECTIVE JULY 1, 2025]:
+18 Sec. 3.6. (a) Except as provided in sections 3.7 and 3.8 of this chapter,
+19 this section applies only to a controlled project described in section
+20 3.5(a) of this chapter.
+21 (b) In the case of a controlled project:
+22 (1) described in section 3.5(a)(1)(A) through 3.5(a)(1)(C) of this
+23 chapter, if a sufficient petition requesting the application of the
+24 local public question process has been filed as set forth in section
+25 3.5 of this chapter; or
+26 (2) described in section 3.5(a)(1)(D) 3.5(a)(1)(E) of this chapter
+27 (before its expiration);
+28 a political subdivision may not impose property taxes to pay debt
+29 service on bonds or lease rentals on a lease for a controlled project
+30 unless the political subdivision's proposed debt service or lease rental
+31 is approved in an election on a local public question held under this
+32 section.
+33 (c) Except as provided in subsection (k), the following question
+34 shall be submitted to the eligible voters at the election conducted under
+35 this section:
+36 "Shall ________ (insert the name of the political subdivision)
+37 increase property taxes paid to the _______ (insert the type of
+38 taxing unit) by homeowners and businesses? If this public
+39 question is approved by the voters, the average property tax paid
+40 to the _______ (insert the type of taxing unit) per year on a
+41 residence would increase by ______% (insert the estimated
+42 average percentage of property tax increase paid to the political
+2025 IN 1681—LS 7708/DI 144
+
+12
+1 subdivision on a residence within the political subdivision as
+2 determined under subsection (n)) and the average property tax
+3 paid to the _____ (insert the type of taxing unit) per year on a
+4 business property would increase by ______% (insert the
+5 estimated average percentage of property tax increase paid to the
+6 political subdivision on a business property within the political
+7 subdivision as determined under subsection (o)). The political
+8 subdivision may issue bonds or enter into a lease to ________
+9 (insert a brief description of the controlled project), which is
+10 estimated to cost _______ (insert the total cost of the project)
+11 over ______ (insert number of years to bond maturity or
+12 termination of lease) years. The most recent property tax
+13 referendum within the boundaries of the political subdivision for
+14 which this public question is being considered was proposed by
+15 ________ (insert name of political subdivision) in ______ (insert
+16 year of most recent property tax referendum) and ________
+17 (insert whether the measure passed or failed).".
+18 The public question must appear on the ballot in the form approved by
+19 the county election board. If the political subdivision proposing to issue
+20 bonds or enter into a lease is located in more than one (1) county, the
+21 county election board of each county shall jointly approve the form of
+22 the public question that will appear on the ballot in each county. The
+23 form approved by the county election board may differ from the
+24 language certified to the county election board by the county auditor.
+25 If the county election board approves the language of a public question
+26 under this subsection, the county election board shall submit the
+27 language and the certification of the county auditor described in
+28 subsection (p) to the department of local government finance for
+29 review.
+30 (d) The department of local government finance shall review the
+31 language of the public question to evaluate whether the description of
+32 the controlled project is accurate and is not biased against either a vote
+33 in favor of the controlled project or a vote against the controlled
+34 project. The department of local government finance shall post the
+35 estimated average percentage of property tax increases to be paid to a
+36 political subdivision on a residence and business property that are
+37 certified by the county auditor under subsection (p) on the department's
+38 Internet web site. website. The department of local government finance
+39 may either approve the ballot language as submitted or recommend that
+40 the ballot language be modified as necessary to ensure that the
+41 description of the controlled project is accurate and is not biased. The
+42 department of local government finance shall certify its approval or
+2025 IN 1681—LS 7708/DI 144
+
+13
+1 recommendations to the county auditor and the county election board
+2 not more than ten (10) days after both the certification of the county
+3 auditor described in subsection (p) and the language of the public
+4 question is are submitted to the department for review. If the
+5 department of local government finance recommends a modification to
+6 the ballot language, the county election board shall, after reviewing the
+7 recommendations of the department of local government finance,
+8 submit modified ballot language to the department for the department's
+9 approval or recommendation of any additional modifications. The
+10 public question may not be certified by the county auditor under
+11 subsection (e) unless the department of local government finance has
+12 first certified the department's final approval of the ballot language for
+13 the public question.
+14 (e) The county auditor shall certify the finally approved public
+15 question under IC 3-10-9-3 to the county election board of each county
+16 in which the political subdivision is located. The certification must
+17 occur not later than noon
+18 (1) seventy-four (74) days before a primary election if the public
+19 question is to be placed on the primary or municipal primary
+20 election ballot; or
+21 (2) August 1. if the public question is to be placed on the general
+22 or municipal election ballot.
+23 Subject to the certification requirements and deadlines under this
+24 subsection and except as provided in subsection (j), the public question
+25 shall be placed on the ballot at the next primary election, general
+26 election, or municipal election permitted under IC 3-10-9-3 in which
+27 all voters of the political subdivision are entitled to vote. However, if
+28 a primary election, general election, or municipal election will not be
+29 held during the first year in which the public question is eligible to be
+30 placed on the ballot under this section and if the political subdivision
+31 requests the public question to be placed on the ballot at a special
+32 election, the public question shall be placed on the ballot at a special
+33 election to be held on the first Tuesday after the first Monday in May
+34 or November of the year. The certification must occur not later than
+35 noon seventy-four (74) days before a special election to be held in May
+36 (if the special election is to be held in May) or noon on August 1 (if the
+37 special election is to be held in November). The fiscal body of the
+38 political subdivision that requests the special election shall pay the
+39 costs of holding the special election. The county election board shall
+40 give notice under IC 5-3-1 of a special election conducted under this
+41 subsection. A special election conducted under this subsection is under
+42 the direction of the county election board. The county election board
+2025 IN 1681—LS 7708/DI 144
+
+14
+1 shall take all steps necessary to carry out the special election.
+2 (f) The circuit court clerk shall certify the results of the public
+3 question to the following:
+4 (1) The county auditor of each county in which the political
+5 subdivision is located.
+6 (2) The department of local government finance.
+7 (g) Subject to the requirements of IC 6-1.1-18.5-8, the political
+8 subdivision may issue the proposed bonds or enter into the proposed
+9 lease rental if a majority of the eligible voters voting on the public
+10 question vote in favor of the public question.
+11 (h) If a majority of the eligible voters voting on the public question
+12 vote in opposition to the public question, both of the following apply:
+13 (1) The political subdivision may not issue the proposed bonds or
+14 enter into the proposed lease rental.
+15 (2) Another public question under this section on the same or a
+16 substantially similar project may not be submitted to the voters
+17 earlier than:
+18 (A) except as provided in clause (B), seven hundred (700)
+19 days after the date of the public question; or
+20 (B) three hundred fifty (350) days after the date of the election,
+21 if a petition that meets the requirements of subsection (m) is
+22 submitted to the county auditor.
+23 (i) IC 3, to the extent not inconsistent with this section, applies to an
+24 election held under this section.
+25 (j) A political subdivision may not divide a controlled project in
+26 order to avoid the requirements of this section and section 3.5 of this
+27 chapter. A person that owns property within a political subdivision or
+28 a person that is a registered voter residing within a political subdivision
+29 may file a petition with the department of local government finance
+30 objecting that the political subdivision has divided a controlled project
+31 into two (2) or more capital projects in order to avoid the requirements
+32 of this section and section 3.5 of this chapter. The petition must be filed
+33 not more than ten (10) days after the political subdivision gives notice
+34 of the political subdivision's decision under section 3.5 of this chapter
+35 or a determination under section 5 of this chapter to issue bonds or
+36 enter into leases for a capital project that the person believes is the
+37 result of a division of a controlled project that is prohibited by this
+38 subsection. If the department of local government finance receives a
+39 petition under this subsection, the department shall not later than thirty
+40 (30) days after receiving the petition make a final determination on the
+41 issue of whether the political subdivision divided a controlled project
+42 in order to avoid the requirements of this section and section 3.5 of this
+2025 IN 1681—LS 7708/DI 144
+
+15
+1 chapter. If the department of local government finance determines that
+2 a political subdivision divided a controlled project in order to avoid the
+3 requirements of this section and section 3.5 of this chapter and the
+4 political subdivision continues to desire to proceed with the project, the
+5 political subdivision may appeal the determination of the department
+6 of local government finance to the Indiana board of tax review. A
+7 political subdivision shall be considered to have divided a capital
+8 project in order to avoid the requirements of this section and section
+9 3.5 of this chapter if the result of one (1) or more of the subprojects
+10 cannot reasonably be considered an independently desirable end in
+11 itself without reference to another capital project. This subsection does
+12 not prohibit a political subdivision from undertaking a series of capital
+13 projects in which the result of each capital project can reasonably be
+14 considered an independently desirable end in itself without reference
+15 to another capital project.
+16 (k) This subsection applies to a political subdivision for which a
+17 petition requesting a public question has been submitted under section
+18 3.5 of this chapter. The legislative body (as defined in IC 36-1-2-9) of
+19 the political subdivision may adopt a resolution to withdraw a
+20 controlled project from consideration in a public question. If the
+21 legislative body provides a certified copy of the resolution to the county
+22 auditor and the county election board not later than sixty-three (63)
+23 days before the election at which the public question would be on the
+24 ballot, the public question on the controlled project shall not be placed
+25 on the ballot and the public question on the controlled project shall not
+26 be held, regardless of whether the county auditor has certified the
+27 public question to the county election board. If the withdrawal of a
+28 public question under this subsection requires the county election
+29 board to reprint ballots, the political subdivision withdrawing the
+30 public question shall pay the costs of reprinting the ballots. If a political
+31 subdivision withdraws a public question under this subsection that
+32 would have been held at a special election and the county election
+33 board has printed the ballots before the legislative body of the political
+34 subdivision provides a certified copy of the withdrawal resolution to
+35 the county auditor and the county election board, the political
+36 subdivision withdrawing the public question shall pay the costs
+37 incurred by the county in printing the ballots. If a public question on a
+38 controlled project is withdrawn under this subsection, a public question
+39 under this section on the same controlled project or a substantially
+40 similar controlled project may not be submitted to the voters earlier
+41 than three hundred fifty (350) days after the date the resolution
+42 withdrawing the public question is adopted.
+2025 IN 1681—LS 7708/DI 144
+
+16
+1 (l) If a public question regarding a controlled project is placed on
+2 the ballot to be voted on at an election under this section, the political
+3 subdivision shall submit to the department of local government finance,
+4 at least thirty (30) days before the election, the following information
+5 regarding the proposed controlled project for posting on the
+6 department's Internet web site: website:
+7 (1) The cost per square foot of any buildings being constructed as
+8 part of the controlled project.
+9 (2) The effect that approval of the controlled project would have
+10 on the political subdivision's property tax rate.
+11 (3) The maximum term of the bonds or lease.
+12 (4) The maximum principal amount of the bonds or the maximum
+13 lease rental for the lease.
+14 (5) The estimated interest rates that will be paid and the total
+15 interest costs associated with the bonds or lease.
+16 (6) The purpose of the bonds or lease.
+17 (7) In the case of a controlled project proposed by a school
+18 corporation:
+19 (A) the current and proposed square footage of school building
+20 space per student;
+21 (B) enrollment patterns within the school corporation; and
+22 (C) the age and condition of the current school facilities.
+23 (m) If a majority of the eligible voters voting on the public question
+24 vote in opposition to the public question, a petition may be submitted
+25 to the county auditor to request that the limit under subsection
+26 (h)(2)(B) apply to the holding of a subsequent public question by the
+27 political subdivision. If such a petition is submitted to the county
+28 auditor and is signed by the lesser of:
+29 (1) five hundred (500) persons who are either owners of property
+30 within the political subdivision or registered voters residing
+31 within the political subdivision; or
+32 (2) five percent (5%) of the registered voters residing within the
+33 political subdivision;
+34 the limit under subsection (h)(2)(B) applies to the holding of a second
+35 public question by the political subdivision and the limit under
+36 subsection (h)(2)(A) does not apply to the holding of a second public
+37 question by the political subdivision.
+38 (n) At the request of a political subdivision that proposes to impose
+39 property taxes to pay debt service on bonds or lease rentals on a lease
+40 for a controlled project, the county auditor of a county in which the
+41 political subdivision is located shall determine the estimated average
+42 percentage of property tax increase on a homestead to be paid to the
+2025 IN 1681—LS 7708/DI 144
+
+17
+1 political subdivision that must be included in the public question under
+2 subsection (c) as follows:
+3 STEP ONE: Determine the average assessed value of a homestead
+4 located within the political subdivision.
+5 STEP TWO: For purposes of determining the net assessed value
+6 of the average homestead located within the political subdivision,
+7 subtract:
+8 (A) an amount for the homestead standard deduction under
+9 IC 6-1.1-12-37 as if the homestead described in STEP ONE
+10 was eligible for the deduction; and
+11 (B) an amount for the supplemental homestead deduction
+12 under IC 6-1.1-12-37.5 as if the homestead described in STEP
+13 ONE was eligible for the deduction;
+14 from the result of STEP ONE.
+15 STEP THREE: Divide the result of STEP TWO by one hundred
+16 (100).
+17 STEP FOUR: Determine the overall average tax rate per one
+18 hundred dollars ($100) of assessed valuation for the current year
+19 imposed on property located within the political subdivision.
+20 STEP FIVE: For purposes of determining net property tax liability
+21 of the average homestead located within the political subdivision:
+22 (A) multiply the result of STEP THREE by the result of STEP
+23 FOUR; and
+24 (B) as appropriate, apply any currently applicable county
+25 property tax credit rates and the credit for excessive property
+26 taxes under IC 6-1.1-20.6-7.5(a)(1).
+27 STEP SIX: Determine the amount of the political subdivision's
+28 part of the result determined in STEP FIVE.
+29 STEP SEVEN: Determine the estimated tax rate that will be
+30 imposed if the public question is approved by the voters.
+31 STEP EIGHT: Multiply the result of STEP SEVEN by the result
+32 of STEP THREE.
+33 STEP NINE: Divide the result of STEP EIGHT by the result of
+34 STEP SIX, expressed as a percentage.
+35 (o) At the request of a political subdivision that proposes to impose
+36 property taxes to pay debt service on bonds or lease rentals on a lease
+37 for a controlled project, the county auditor of a county in which the
+38 political subdivision is located shall determine the estimated average
+39 percentage of property tax increase on a business property to be paid
+40 to the political subdivision that must be included in the public question
+41 under subsection (c) as follows:
+42 STEP ONE: Determine the average assessed value of business
+2025 IN 1681—LS 7708/DI 144
+
+18
+1 property located within the political subdivision.
+2 STEP TWO: Divide the result of STEP ONE by one hundred
+3 (100).
+4 STEP THREE: Determine the overall average tax rate per one
+5 hundred dollars ($100) of assessed valuation for the current year
+6 imposed on property located within the political subdivision.
+7 STEP FOUR: For purposes of determining net property tax
+8 liability of the average business property located within the
+9 political subdivision:
+10 (A) multiply the result of STEP TWO by the result of STEP
+11 THREE; and
+12 (B) as appropriate, apply any currently applicable county
+13 property tax credit rates and the credit for excessive property
+14 taxes under IC 6-1.1-20.6-7.5 as if the applicable percentage
+15 was three percent (3%).
+16 STEP FIVE: Determine the amount of the political subdivision's
+17 part of the result determined in STEP FOUR.
+18 STEP SIX: Determine the estimated tax rate that will be imposed
+19 if the public question is approved by the voters.
+20 STEP SEVEN: Multiply the result of STEP TWO by the result of
+21 STEP SIX.
+22 STEP EIGHT: Divide the result of STEP SEVEN by the result of
+23 STEP FIVE, expressed as a percentage.
+24 (p) The county auditor shall certify the estimated average
+25 percentage of property tax increase on a homestead to be paid to the
+26 political subdivision determined under subsection (n), and the
+27 estimated average percentage of property tax increase on a business
+28 property to be paid to the political subdivision determined under
+29 subsection (o), in a manner prescribed by the department of local
+30 government finance, and provide the certification to the political
+31 subdivision that proposes to impose property taxes. The political
+32 subdivision shall provide the certification to the county election board
+33 and include the estimated average percentages in the language of the
+34 public question at the time the language of the public question is
+35 submitted to the county election board for approval as described in
+36 subsection (c).
+37 SECTION 17. IC 8-1.5-2-5, AS AMENDED BY P.L.229-2019,
+38 SECTION 8, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+39 JULY 1, 2025]: Sec. 5. (a) Each appraiser appointed as provided by
+40 section 4 of this chapter must:
+41 (1) by education and experience, have such expert and technical
+42 knowledge and qualifications as to make a proper appraisal and
+2025 IN 1681—LS 7708/DI 144
+
+19
+1 valuation of the property of the type and nature involved in the
+2 sale;
+3 (2) be a disinterested person; and
+4 (3) not be a resident or taxpayer of the municipality.
+5 (b) The appraisers shall:
+6 (1) be sworn to make a just and true valuation of the property; and
+7 (2) return their appraisal, in writing, to the:
+8 (A) municipal legislative body; or
+9 (B) municipal executive;
+10 that appointed them within the time fixed in the writing
+11 appointing them under section 4 of this chapter.
+12 (c) If all three (3) appraisers cannot agree as to the appraised value,
+13 the appraisal, when signed by two (2) of the appraisers, constitutes a
+14 good and valid appraisal.
+15 (d) If, after the return of the appraisal by the appraisers, the
+16 legislative body and the municipal executive decide to proceed with the
+17 sale or disposition of the nonsurplus municipally owned utility
+18 property, the legislative body shall, not earlier than the thirty (30) day
+19 period described in subsection (e) and not later than one hundred
+20 eighty (180) days after the return of the appraisal, hold a public hearing
+21 to do the following:
+22 (1) Review and explain the appraisal.
+23 (2) Receive public comment on the proposed sale or disposition
+24 of the nonsurplus municipally owned utility property.
+25 Not less than thirty (30) days or more than sixty (60) days after the date
+26 of a hearing under this section, the legislative body may adopt an
+27 ordinance providing for the sale or disposition of the nonsurplus
+28 municipally owned utility property, subject to subsections (f) and (g)
+29 and, in the case of an ordinance adopted under this subsection after
+30 March 28, 2016, subject to section 6.1 of this chapter. The legislative
+31 body is not required to adopt an ordinance providing for the sale or
+32 disposition of the nonsurplus municipally owned utility property if,
+33 after the hearing, the legislative body determines it is not in the interest
+34 of the municipality to proceed with the sale or disposition. Notice of a
+35 hearing under this section shall be published in the manner prescribed
+36 by IC 5-3-1.
+37 (e) The hearing on the proposed sale or disposition of the
+38 nonsurplus municipally owned utility property may not be held less
+39 than thirty (30) days after notice of the hearing is given as required by
+40 subsection (d).
+41 (f) Subject to subsection (j), an ordinance adopted under subsection
+42 (d) does not take effect until the latest of the following:
+2025 IN 1681—LS 7708/DI 144
+
+20
+1 (1) The expiration of the thirty (30) day period described in
+2 subsection (g), if the question as to whether the sale or disposition
+3 should be made is not submitted to the voters of the municipality
+4 under subsection (g).
+5 (2) If:
+6 (A) the question as to whether the sale or disposition shall be
+7 made is submitted to the voters of the municipality under
+8 subsection (g); and
+9 (B) a majority of the voters voting on the question vote for the
+10 sale or disposition;
+11 at such time that the vote is determined to be final.
+12 (3) The effective date specified by the legislative body in the
+13 ordinance.
+14 (g) Subject to subsection (m) and to section 6.1 of this chapter in the
+15 case of an ordinance adopted under subsection (d) after March 28,
+16 2016, if:
+17 (1) the legislative body adopts an ordinance under subsection (d);
+18 and
+19 (2) not later than thirty (30) days after the date the ordinance is
+20 adopted at least the number of the registered voters of the
+21 municipality set forth in subsection (h) sign and present a petition
+22 to the legislative body opposing the sale or disposition;
+23 the legislative body shall submit the question as to whether the sale or
+24 disposition shall be made to the voters of the municipality at a special
+25 or general an election permitted under IC 3-10-9-3. In submitting the
+26 public question to the voters, the legislative body shall certify within
+27 the time set forth in IC 3-10-9-3, if applicable, the question to the
+28 county election board of the county containing the greatest percentage
+29 of population of the municipality. The county election board shall
+30 adopt a resolution setting forth the text of the public question and shall
+31 submit the question as to whether the sale or disposition shall be made
+32 to the voters of the municipality at a special or general an election
+33 permitted under IC 3-10-9-3 on a date specified by the municipal
+34 legislative body. Pending the results of an election under this
+35 subsection, the municipality may not take further action to sell or
+36 dispose of the property as provided in the ordinance.
+37 (h) Subject to subsection (m) and to section 6.1 of this chapter in the
+38 case of an ordinance adopted under subsection (d) after March 28,
+39 2016, the number of signatures required on a petition opposing the sale
+40 or disposition under subsection (g) is as follows:
+41 (1) In a municipality with not more than one thousand (1,000)
+42 registered voters, thirty percent (30%) of the registered voters.
+2025 IN 1681—LS 7708/DI 144
+
+21
+1 (2) In a municipality with at least one thousand one (1,001)
+2 registered voters and not more than five thousand (5,000)
+3 registered voters, fifteen percent (15%) of the registered voters.
+4 (3) In a municipality with at least five thousand one (5,001)
+5 registered voters and not more than twenty-five thousand (25,000)
+6 registered voters, ten percent (10%) of the registered voters.
+7 (4) In a municipality with at least twenty-five thousand one
+8 (25,001) registered voters, five percent (5%) of the registered
+9 voters.
+10 (i) If a majority of the voters voting on the question vote for the sale
+11 or disposition, the legislative body shall proceed to sell or dispose of
+12 the property as provided in the ordinance, subject to subsection (m) and
+13 to section 6.1 of this chapter in the case of an ordinance adopted under
+14 subsection (d) after March 28, 2016.
+15 (j) If a majority of the voters voting on the question vote against the
+16 sale or disposition, the ordinance adopted under subsection (d) does not
+17 take effect and the sale or disposition may not be made, subject to
+18 subsection (m) and to section 6.1 of this chapter in the case of an
+19 ordinance adopted under subsection (d) after March 28, 2016.
+20 (k) If:
+21 (1) the legislative body adopts an ordinance under subsection (d);
+22 and
+23 (2) after the expiration of the thirty (30) day period described in
+24 subsection (g), a petition is not filed;
+25 the municipal legislative body may proceed to sell the property as
+26 provided in the ordinance, subject to subsection (m) and to section 6.1
+27 of this chapter in the case of an ordinance adopted under subsection (d)
+28 after March 28, 2016.
+29 (l) Notwithstanding the procedures set forth in this section, if:
+30 (1) before July 1, 2015, a municipality adopts an ordinance under
+31 this section for the sale or disposition of nonsurplus municipally
+32 owned utility property in accordance with the procedures set forth
+33 in this section before its amendment on July 1, 2015; and
+34 (2) the ordinance adopted takes effect before July 1, 2015, in
+35 accordance with the procedures set forth in this section before its
+36 amendment on July 1, 2015;
+37 the ordinance is not subject to challenge under subsection (g) after June
+38 30, 2015, regardless of whether the thirty (30) day period described in
+39 subsection (g) expires after June 30, 2015. An ordinance described in
+40 this subsection is effective for all purposes and is legalized and
+41 validated.
+42 (m) Subsections (g) through (k) do not apply to an ordinance
+2025 IN 1681—LS 7708/DI 144
+
+22
+1 adopted under subsection (d) after March 28, 2016, if the commission
+2 determines, in reviewing the proposed sale or disposition under section
+3 6.1(h) of this chapter, that the factors set forth in IC 8-1-30.3-5(d) are
+4 satisfied as applied to the proposed sale or disposition.
+5 SECTION 18. IC 8-1.5-2-6.1, AS AMENDED BY P.L.61-2022,
+6 SECTION 12, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+7 JULY 1, 2025]: Sec. 6.1. (a) This section applies to a municipality that
+8 adopts an ordinance under section 5(d) of this chapter after March 28,
+9 2016.
+10 (b) Before a municipality may proceed to sell or otherwise dispose
+11 of all or part of its nonsurplus utility property under an ordinance
+12 adopted under section 5(d) of this chapter, the municipality and the
+13 prospective purchaser must obtain the approval of the commission
+14 under this section.
+15 (c) As part of the sale or disposition of the property, the
+16 municipality and the prospective purchaser may include terms and
+17 conditions that the municipality and the prospective purchaser consider
+18 to be equitable to the existing utility customers of:
+19 (1) the municipality's municipally owned utility; and
+20 (2) the prospective purchaser;
+21 as applicable.
+22 (d) The commission shall approve the sale or disposition of the
+23 property according to the terms and conditions proposed by the
+24 municipality and the prospective purchaser if the commission finds that
+25 the sale or disposition according to the terms and conditions proposed
+26 is in the public interest. For purposes of this section, the purchase price
+27 of the municipality's nonsurplus utility property shall be considered
+28 reasonable if it does not exceed the appraised value set forth in the
+29 appraisal required under section 5 of this chapter.
+30 (e) The following apply to the commission's determination under
+31 subsection (d) as to whether the proposed sale or disposition according
+32 to the proposed terms and conditions is in the public interest:
+33 (1) If:
+34 (A) the prospective purchaser petitions the commission under
+35 IC 8-1-30.3-5(d); and
+36 (B) the commission approves the prospective purchaser's
+37 petition;
+38 the proposed sale or disposition is considered to be in the public
+39 interest.
+40 (2) If subdivision (1) does not apply and subject to subsection (h),
+41 the commission shall consider the extent to which the proposed
+42 terms and conditions of the proposed sale or disposition would
+2025 IN 1681—LS 7708/DI 144
+
+23
+1 require the existing utility customers of either the prospective
+2 purchaser or the municipality's municipally owned utility, as
+3 applicable, to pay rates that would subsidize utility service to the
+4 other party's existing customers. For purposes of this subdivision,
+5 the proposed terms and conditions will not result in rates that
+6 would subsidize service to other customers if the amount to be
+7 recorded as net original cost under subsection (f) is not greater
+8 than two percent (2%) of the prospective purchaser's net original
+9 cost rate base as determined in the prospective purchaser's most
+10 recent general rate case, plus any adjustments to the rate base
+11 under IC 8-1-31 and IC 8-1-31.7 that have occurred after the rate
+12 case. If the amount to be recorded is greater than two percent
+13 (2%), the commission shall proceed to determine whether:
+14 (A) the proposed terms and conditions would result in a
+15 subsidy described in this subdivision; and
+16 (B) the subsidy would cause the proposed terms and
+17 conditions of the proposed sale or disposition not to be in the
+18 public interest.
+19 The commission shall calculate the amount of the subsidy that
+20 would result and shall set forth in an order under this section such
+21 changes to the proposed terms and conditions as the commission
+22 considers appropriate to address the subsidy. The prospective
+23 purchaser and the municipality shall each have thirty (30) days
+24 from the date of the commission's order setting forth the
+25 commission's changes to either accept or reject the changes. If
+26 either party rejects the commission's changes, the proposed sale
+27 or disposition is considered not to be in the public interest.
+28 (3) In reviewing the proposed terms and conditions of the
+29 proposed sale or disposition under either subdivision (1) or (2),
+30 the commission shall consider the financial, managerial, and
+31 technical ability of the prospective purchaser to provide the utility
+32 service required after the proposed sale or disposition.
+33 (4) In reviewing the proposed terms and conditions of the
+34 proposed sale or disposition under either subdivision (1) or (2),
+35 the commission shall accept as reasonable the valuation of the
+36 nonsurplus utility property determined through an appraisal and
+37 review under section 5 of this chapter.
+38 (f) As part of an order approving a sale or disposition of property
+39 under this section, the commission shall, without regard to amounts
+40 that may be recorded on the books and records of the municipality and
+41 without regard to any grants or contributions previously received by the
+42 municipality, provide that for ratemaking purposes, the prospective
+2025 IN 1681—LS 7708/DI 144
+
+24
+1 purchaser shall record as the net original cost rate base an amount
+2 equal to:
+3 (1) the full purchase price;
+4 (2) incidental expenses; and
+5 (3) other costs of acquisition;
+6 allocated in a reasonable manner among appropriate utility plant in
+7 service accounts.
+8 (g) The commission shall issue a final order under this section not
+9 later than two hundred ten (210) days after the filing of the parties' case
+10 in chief.
+11 (h) In reviewing a proposed sale or disposition under subsection (e),
+12 the commission shall determine whether the factors set forth in
+13 IC 8-1-30.3-5(d) are satisfied as applied to the proposed sale or
+14 disposition of the municipality's nonsurplus municipally owned utility
+15 property for purposes of section 5(m) of this chapter. If the commission
+16 determines that the factors set forth in IC 8-1-30.3-5(d):
+17 (1) are satisfied as applied to the proposed sale or disposition,
+18 section 5(g) through 5(k) of this chapter does not apply to the
+19 municipality's ordinance adopted under section 5(d) of this
+20 chapter; or
+21 (2) are not satisfied as applied to the proposed sale or disposition:
+22 (A) section 5(g) through 5(k) of this chapter applies to the
+23 municipality's ordinance adopted under section 5(d) of this
+24 chapter; and
+25 (B) the question as to whether the sale or disposition should be
+26 made must be submitted to the voters of the municipality at a
+27 special or general the next election permitted under
+28 IC 3-10-9-3 if at least the number of the registered voters of
+29 the municipality set forth in section 5(h) of this chapter sign
+30 and present a petition to the legislative body opposing the sale
+31 or disposition, in accordance with section 5(g) through 5(k) of
+32 this chapter.
+33 However, notwithstanding this subsection, in reviewing a proposed sale
+34 or disposition under subsection (e)(2), the commission may not
+35 condition its approval of the proposed sale or disposition on whether
+36 the factors set forth in IC 8-1-30.3-5(d) are satisfied or on any other
+37 factors except those provided for in subsection (e)(2), (e)(3), and (e)(4).
+38 SECTION 19. IC 8-1.5-3-3, AS AMENDED BY P.L.164-2019,
+39 SECTION 3, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+40 JULY 1, 2025]: Sec. 3. (a) The legislative body of a municipality may,
+41 by ordinance, provide for the control of any or all of its municipally
+42 owned utilities by:
+2025 IN 1681—LS 7708/DI 144
+
+25
+1 (1) the municipal works board;
+2 (2) a board consisting of the members of the municipal legislative
+3 body;
+4 (3) a utility service board established under subsection (f) or
+5 established before January 1, 1983, under IC 8-1-2-100
+6 (repealed); or
+7 (4) the board of directors of a department of waterworks
+8 established under IC 8-1.5-4.
+9 The legislative body of a third class city also may adopt an ordinance
+10 under this subsection to provide for the control of any or all of its storm
+11 water facilities by a board described in subdivisions (1) through (4). An
+12 ordinance granting control of any or all of a third class city's storm
+13 water facilities to a board described in this subsection may be separate
+14 from or combined with an ordinance granting control of the third class
+15 city's municipally owned utilities to a board described in this
+16 subsection.
+17 (b) If, at the time an ordinance is adopted under subsection (a) to
+18 grant control of any or all of a third class city's storm water facilities to
+19 a board described in subsection (a) the third class city has a department
+20 of storm water management under IC 8-1.5-5, the ordinance must
+21 specify a procedure for the transition of control of the affected storm
+22 water facilities from the board of directors of the department of storm
+23 water management to the board described in subsection (a).
+24 (c) The registered voters of a municipality may file a petition
+25 addressed to the legislative body requesting that the question of the
+26 creation of a utility service board be submitted to a referendum. public
+27 question. The petition must be signed by at least the number of the
+28 registered voters of the municipality required under IC 3-8-6-3 to place
+29 a candidate on the ballot.
+30 (d) Within thirty (30) days after a petition is filed, the municipal
+31 clerk shall certify to the legislative body and to the county election
+32 board that a sufficient petition has been filed.
+33 (e) Following certification, the legislative body shall submit the
+34 question of the creation of a utility service board to a referendum
+35 public question at the next election permitted under IC 3-10-9-3.
+36 The question shall be submitted to the registered voters of the
+37 municipality by placement on the ballot in the form prescribed by
+38 IC 3-10-9-4 and must state:
+39 "Shall the legislative body of the municipality of _____________
+40 adopt an ordinance providing for the appointment of a utility service
+41 board to operate ____________ (Insert name of utility here)?".
+42 (f) If a majority of the voters voting on the question vote for the
+2025 IN 1681—LS 7708/DI 144
+
+26
+1 creation of a utility service board, the legislative body shall, by
+2 ordinance, establish a utility service board consisting of not less than
+3 three (3) nor more than seven (7) members. All members must be
+4 residents of the area served by the board. The ordinance must provide
+5 for:
+6 (1) a majority of the members to be appointed by the executive
+7 and a minority of the members to be appointed by the legislative
+8 body;
+9 (2) the terms of the members, which may not exceed four (4)
+10 years, with initial terms prescribed so that the members' terms will
+11 be staggered;
+12 (3) the salaries, if any, to be paid to the members; and
+13 (4) the selection by the board of a chairman, who shall not be
+14 considered the head of a department for purposes of IC 36-4-9-2.
+15 (g) The registered voters of the municipality may also file a petition
+16 requesting that the question of the abolition of the utility service board
+17 be submitted to a referendum. public question. The procedure for
+18 filing of the petition and the referendum public question is the same
+19 as that prescribed by subsections (c) through (e).
+20 SECTION 20. IC 8-1.5-3-9 IS AMENDED TO READ AS
+21 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 9. (a) This subsection
+22 applies to a municipally owned utility that before June 1, 1987, was
+23 taken out of the jurisdiction of the commission for the approval of rates
+24 and charges. A utility to which this subsection applies is removed from
+25 the jurisdiction of the commission for approval of the issuance of
+26 stocks, bonds, notes, or other evidence of indebtedness.
+27 (b) Except as provided in subsection (a), a municipal legislative
+28 body that wants to be taken out of the jurisdiction of the commission
+29 for approval of rates and charges and of the issuance of stocks, bonds,
+30 notes, or other evidence of indebtedness may submit the following
+31 public question to the registered voters of the municipality at the next
+32 election permitted under IC 3-10-9-3 in the form prescribed by
+33 IC 3-10-9-4:
+34 "Shall the municipally owned utility be taken out of the
+35 jurisdiction of the utility regulatory commission for approval of
+36 rates and charges and of the issuance of stocks, bonds, notes, or
+37 other evidence of indebtedness?".
+38 (c) A municipal legislative body shall certify the public question to
+39 the county election board of the county that contains the greatest
+40 percentage of population of the municipality under IC 3-10-9-3 and
+41 submit the question under subsection (b) if it receives a petition that:
+42 (1) is signed by at least the number of the registered voters of the
+2025 IN 1681—LS 7708/DI 144
+
+27
+1 municipality required under IC 3-8-6-3 to place a candidate on the
+2 ballot; and
+3 (2) requests that the municipally owned utility be removed from
+4 the jurisdiction of the commission for approval of rates and
+5 charges and of the issuance of stocks, bonds, notes, or other
+6 evidence of indebtedness.
+7 (d) If a majority of those voting favor taking the municipally owned
+8 utility out of the jurisdiction of the commission, the utility:
+9 (1) is removed from the jurisdiction of the commission for
+10 approval of rates and charges and of the issuance of stocks, bonds,
+11 notes, or other evidence of indebtedness; and
+12 (2) shall mail written notice of the withdrawal from commission
+13 jurisdiction to the commission within thirty (30) days after the
+14 utility's withdrawal.
+15 SECTION 21. IC 8-1.5-3-9.1, AS AMENDED BY P.L.163-2013,
+16 SECTION 2, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+17 JULY 1, 2025]: Sec. 9.1. (a) This section applies to the following:
+18 (1) Water utilities that are owned or operated by second class
+19 cities.
+20 (2) Third class cities.
+21 (3) Towns.
+22 (b) In addition to section 9 of this chapter, a municipally owned
+23 utility to which this section applies may be removed from the
+24 jurisdiction of the commission for the approval of rates and charges and
+25 of the issuance of stocks, bonds, notes, or other evidence of
+26 indebtedness, if the municipal legislative body adopts an ordinance
+27 removing the utility from commission jurisdiction. The municipal
+28 legislative body shall, at least thirty (30) days before the final vote on
+29 the ordinance, mail written notice of the meeting to all ratepayers of the
+30 utility and to the commission. For a second class city the municipal
+31 legislative body must hold two (2) public meetings before the final vote
+32 on an ordinance removing the utility from commission jurisdiction may
+33 be adopted. An explanation of the removal process must be provided
+34 at each public meeting under this section. Each public meeting must be
+35 held in a different location.
+36 (c) The ordinance described in subsection (b) takes effect sixty (60)
+37 days after adoption by the municipal legislative body.
+38 (d) The question of removal from commission jurisdiction shall be
+39 submitted to the registered voters of the municipality if, within the sixty
+40 (60) day period described in subsection (c), the legislative body
+41 receives a petition:
+42 (1) that is signed by at least the number of the registered voters of
+2025 IN 1681—LS 7708/DI 144
+
+28
+1 the municipality required under IC 3-8-6-3 to place a candidate on
+2 the ballot; and
+3 (2) that requests the legislative body to submit the question of
+4 removal from commission jurisdiction to the registered voters of
+5 the municipality at the next election permitted under
+6 IC 3-10-9-3.
+7 The municipal legislative body shall certify the public question in
+8 subsection (e) to the county election board of the county that contains
+9 the greatest percentage of population of the municipality under
+10 IC 3-10-9-3.
+11 (e) If the legislative body receives a petition described in subsection
+12 (d) in the proper form, the legislative body shall submit the following
+13 public question to the registered voters of the municipality at the next
+14 election permitted under IC 3-10-9-3 in the form prescribed by
+15 IC 3-10-9-4:
+16 "Shall the municipally owned utility be taken out of the
+17 jurisdiction of the Indiana utility regulatory commission for the
+18 approval of rates and charges and of the issuance of stocks, bonds,
+19 notes, or other evidence of indebtedness?".
+20 The legislative body shall mail written notice of the referendum public
+21 question to the commission at least ten (10) days before the date of the
+22 election.
+23 (f) If a majority of those voting on the question described in
+24 subsection (e) favor taking the municipally owned utility out of the
+25 jurisdiction of the commission, the utility is removed from the
+26 jurisdiction of the commission for approval of rates and charges and of
+27 the issuance of stocks, bonds, notes, or other evidences of
+28 indebtedness.
+29 (g) If the legislative body receives a petition in proper form under
+30 subsection (d), the ordinance does not take effect until after removal is
+31 approved by a majority of those voting. If a majority of those voting
+32 vote against removal, the utility remains under the jurisdiction of the
+33 commission and the ordinance does not take effect.
+34 (h) In addition to the notice required by subsection (b), if the
+35 municipal legislative body adopts the ordinance, described in
+36 subsection (b), the municipal legislative body shall mail written notice
+37 of the withdrawal from commission jurisdiction to the commission
+38 within thirty (30) days after the ordinance becomes effective.
+39 (i) Notwithstanding this section or section 9 of this chapter, the
+40 commission may require a municipally owned utility that generates
+41 electric power to provide information to the permanent forecasting
+42 group under IC 8-1-8.5-3.5.
+2025 IN 1681—LS 7708/DI 144
+
+29
+1 (j) This section does not affect the obligations of a municipally
+2 owned utility under IC 8-1-2.3, IC 8-1-8.5, IC 8-1-22.5, or
+3 IC 8-1.5-3-14.
+4 (k) Notwithstanding subsection (a) and the procedure set forth in
+5 section 9 of this chapter, if a city adopts an ordinance under this section
+6 before January 1, 2013, to remove the city's municipally owned electric
+7 utility from the jurisdiction of the commission for the approval of rates
+8 and charges and of the issuance of stocks, bonds, notes, or other
+9 evidence of indebtedness, the removal of the city's municipally owned
+10 electric utility from the commission's jurisdiction for the approval of
+11 rates and charges and of the issuance of stocks, bonds, notes, or other
+12 evidence of indebtedness is effective for all purposes and is legalized
+13 and validated.
+14 SECTION 22. IC 8-1.5-3-9.5 IS AMENDED TO READ AS
+15 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 9.5. (a) This section
+16 applies to municipally owned utilities that are withdrawn from
+17 commission jurisdiction under section 9 of this chapter, including a
+18 municipally owned utility described in section 9(a) of this chapter.
+19 (b) A municipal legislative body that wants to return a municipally
+20 owned utility to the jurisdiction of the commission for approval of rates
+21 and charges and of the issuance of stocks, bonds, notes, or other
+22 evidence of indebtedness may submit the following public question to
+23 the registered voters of the municipality at the next election permitted
+24 under IC 3-10-9-3 in the form prescribed by IC 3-10-9-4:
+25 "Shall the municipally owned utility be returned to the jurisdiction
+26 of the utility regulatory commission for approval of rates and
+27 charges and of the issuance of stocks, bonds, notes, or other
+28 evidence of indebtedness?".
+29 (c) A municipal legislative body shall certify the public question to
+30 the county election board of the county that contains the greatest
+31 percentage of population of the municipality under IC 3-10-9-3. The
+32 county election board shall submit the question under subsection (b) if
+33 it receives a petition that:
+34 (1) is signed by at least the number of the registered voters of the
+35 municipality required under IC 3-8-6-3 to place a candidate on the
+36 ballot; and
+37 (2) requests that the municipally owned utility be returned to the
+38 jurisdiction of the commission for approval of rates and charges
+39 and of the issuance of stocks, bonds, notes, or other evidence of
+40 indebtedness.
+41 (d) If a majority of those voting favor returning the municipally
+42 owned utility to the jurisdiction of the commission, the utility is
+2025 IN 1681—LS 7708/DI 144
+
+30
+1 returned to the jurisdiction of the commission for approval of rates and
+2 charges and of the issuance of stocks, bonds, notes, or other evidence
+3 of indebtedness. If a majority of those voting disapprove of returning
+4 the municipally owned utility to the jurisdiction of the commission, an
+5 election may not be conducted on the public question of returning to
+6 the jurisdiction of the commission for four (4) years from the date of
+7 the last election on that public question.
+8 (e) The public question of returning to the jurisdiction of the
+9 commission may not be submitted to the registered voters of the
+10 municipality at an election conducted within four (4) years after the
+11 date the municipally owned utility was last withdrawn from
+12 commission jurisdiction.
+13 (f) If a municipally owned utility is returned to the jurisdiction of the
+14 commission under this section, the municipal legislative body shall
+15 mail written notice to the commission.
+16 SECTION 23. IC 8-1.5-3-9.6 IS AMENDED TO READ AS
+17 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 9.6. (a) This section
+18 applies to municipally owned utilities that are withdrawn from
+19 commission jurisdiction under section 9.1 of this chapter.
+20 (b) The municipal legislative body may adopt an ordinance
+21 returning the municipally owned utility to the jurisdiction of the
+22 commission for the approval of rates and charges and of the issuance
+23 of stocks, bonds, notes, or other evidence of indebtedness if it receives
+24 a petition:
+25 (1) that is signed by at least the number of the registered voters of
+26 the municipality required under IC 3-8-6-3 to place a candidate on
+27 the ballot; and
+28 (2) that requests the legislative body to adopt an ordinance
+29 returning the municipally owned utility to the jurisdiction of the
+30 commission.
+31 If the municipal legislative body fails to adopt an ordinance under this
+32 subsection within ninety (90) days after receipt of the petition, a
+33 petition requesting the adoption of an ordinance to return to
+34 commission jurisdiction may not be submitted for four (4) years from
+35 the date the last petition was submitted under this subsection.
+36 (c) If the municipal legislative body fails to adopt the ordinance
+37 described in subsection (b) within ninety (90) days after receipt of the
+38 petition, the public question of the return to commission jurisdiction
+39 shall be submitted to the registered voters of the municipality if the
+40 legislative body receives a second petition:
+41 (1) that is signed by at least the number of the registered voters of
+42 the municipality required under IC 3-8-6-3 to place a candidate on
+2025 IN 1681—LS 7708/DI 144
+
+31
+1 the ballot;
+2 (2) that requests the legislative body to submit the question of the
+3 return to commission jurisdiction to the registered voters of the
+4 municipality at the next election permitted under IC 3-10-9-3;
+5 and
+6 (3) that is submitted to the legislative body after the expiration of
+7 the ninety (90) day period described in this subsection.
+8 The municipal legislative body shall certify the public question
+9 described in subsection (d) to the county election board of the county
+10 that contains the greatest percentage of population of the municipality
+11 under IC 3-10-9-3.
+12 (d) If the legislative body receives a petition described in subsection
+13 (c) in the proper form, the legislative body shall submit the following
+14 public question to the registered voters of the municipality at the next
+15 election permitted under IC 3-10-9-3 in the form prescribed by
+16 IC 3-10-9-4:
+17 "Shall the municipally owned utility be returned to the jurisdiction
+18 of the utility regulatory commission for the approval of rates and
+19 charges and of the issuance of stocks, bonds, notes, or other
+20 evidence of indebtedness?".
+21 The legislative body shall mail written notice of the referendum public
+22 question to the commission at least ten (10) days before the date of the
+23 election.
+24 (e) If a majority of those voting on the question described in
+25 subsection (d) favor returning the municipally owned utility to the
+26 jurisdiction of the commission, the utility is returned to the jurisdiction
+27 of the commission for approval of rates and charges and of the issuance
+28 of stocks, bonds, notes, or other evidence of indebtedness. If a majority
+29 of those voting disapprove of returning the municipally owned utility
+30 to the jurisdiction of the commission, an election may not be conducted
+31 on the public question of returning to the jurisdiction of the
+32 commission for four (4) years from the date of the last election on that
+33 public question.
+34 (f) The public question of returning to the jurisdiction of the
+35 commission may not be submitted to the registered voters of the
+36 municipality at an election conducted within four (4) years after the
+37 date the municipally owned utility was last withdrawn from
+38 commission jurisdiction. In addition, a petition requesting the adoption
+39 of an ordinance under subsection (b) may not be submitted within four
+40 (4) years after the date the municipally owned utility was last
+41 withdrawn from commission jurisdiction.
+42 (g) If a municipally owned utility is returned to commission
+2025 IN 1681—LS 7708/DI 144
+
+32
+1 jurisdiction under this section, the municipal legislative body shall mail
+2 written notice to the commission.
+3 SECTION 24. IC 8-22-3-2 IS AMENDED TO READ AS
+4 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 2. (a) A remonstrance
+5 against the establishment of an authority may be made by petition of
+6 the registered voters of the district. The petition must be in writing,
+7 must bear the signature, date, and address of residence of the
+8 remonstrator, and must be filed in the office of the circuit court clerk
+9 of the county containing the greatest percentage of population of the
+10 district not later than thirty (30) days following the adoption of the
+11 ordinance. If at least the number of the registered voters of the district
+12 required under IC 3-8-6-3 to place a candidate on the ballot, as certified
+13 by the clerk, remonstrate, the clerk shall certify the question under
+14 IC 3-10-9 to the county election board of each county in which the
+15 district is located. The question of the establishment of an authority
+16 shall be submitted to the voters of the district at the next primary or
+17 general election at which the question can be placed on the ballot under
+18 IC 3-10-9-3. The question shall be placed on the ballot in the form
+19 prescribed by IC 3-10-9-4 and must state: "Shall the airport authority
+20 be established?".
+21 (b) Upon certification by the clerk that a remonstrance was not filed
+22 by the required number of registered voters and in the time and manner
+23 provided, or that the question was submitted to the voters and received
+24 the affirmative vote of a majority of those voting upon the question, the
+25 authority is established effective as of the next January 1 or July 1
+26 following the certification, whichever date is earlier. The certification
+27 by the clerk shall be submitted to the fiscal body of each entity
+28 adopting the ordinance or resolution under section 1 of this chapter.
+29 SECTION 25. IC 20-23-4-21, AS AMENDED BY P.L.244-2017,
+30 SECTION 22, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2025]: Sec. 21. (a) If the chairperson of the county committee
+32 does not receive the certification or combined certifications under
+33 section 20(f) of this chapter not later than ninety (90) days after the
+34 receipt by the county committee of the plan referred to in section 20(a)
+35 of this chapter, the judge of the circuit court of the county from which
+36 the county committee submitting the plan was appointed shall:
+37 (1) certify the public question under IC 3-10-9-3; and
+38 (2) order the county election board to conduct a special election
+39 in which place the public question on the ballot at the next
+40 election permitted under IC 3-10-9-3 at which registered voters
+41 residing in the proposed community school corporation may vote
+42 to determine whether the corporation will be created.
+2025 IN 1681—LS 7708/DI 144
+
+33
+1 (b) If:
+2 (1) a primary election at which county officials are nominated; or
+3 (2) a general election at which county officials are elected;
+4 and for which the question can be certified in compliance with
+5 IC 3-10-9-3 is to be held not later than six (6) months after the receipt
+6 by the chairperson of the county committee of the plan referred to in
+7 section 20(a) of this chapter, regardless of whether the ninety (90) day
+8 period referred to in subsection (a) has expired, the judge shall order
+9 the county election board to conduct the special election to be held in
+10 conjunction with the primary or general election.
+11 (c) If a primary or general election will not be held in the six (6)
+12 month period referred to in subsection (b), the special election shall be
+13 held:
+14 (1) not earlier than sixty (60) days; and
+15 (2) not later than one hundred twenty (120) days;
+16 after the expiration of the ninety (90) day period referred to in
+17 subsection (a).
+18 (d) (b) The county election board shall give notice under IC 5-3-1
+19 of the special election a public question referred to in subsection (a).
+20 (e) (c) The notice referred to in subsection (d) (b) of a special
+21 election public question must:
+22 (1) clearly state that the election is called to afford the registered
+23 voters an opportunity to approve or reject a proposal for the
+24 formation of a community school corporation;
+25 (2) contain:
+26 (A) a general description of the boundaries of the community
+27 school corporation as set out in the plan;
+28 (B) a statement of the terms of adjustment of:
+29 (i) property;
+30 (ii) assets;
+31 (iii) debts; and
+32 (iv) liabilities;
+33 of an existing school corporation that is to be divided in the
+34 creation of the community school corporation;
+35 (C) the name of the community school corporation;
+36 (D) the number of members comprising the board of school
+37 trustees; and
+38 (E) the method of selecting the board of school trustees of the
+39 community school corporation; and
+40 (3) designate the date, time, and voting place or places at which
+41 the election will be held.
+42 (f) A special (d) An election referred to in at which a public
+2025 IN 1681—LS 7708/DI 144
+
+34
+1 question is submitted to the voters under subsection (a) is under the
+2 direction of the county election board in the county. The election board
+3 shall take all steps necessary to carry out the special election. If the
+4 special election is not conducted at a primary or general election, the
+5 cost of conducting the election is:
+6 (1) charged to each component school corporation embraced in
+7 the community school corporation in the same proportion as the
+8 component school corporation's assessed valuation is to the total
+9 assessed valuation of the community school corporation; and
+10 (2) paid:
+11 (A) from the school corporation's operations fund not
+12 otherwise appropriated of; and
+13 (B) without appropriation by;
+14 each component school corporation.
+15 If a component school corporation is to be divided and its territory
+16 assigned to two (2) or more community corporations, the component
+17 school corporation's cost of the special election is in proportion to the
+18 corporation's assessed valuation included in the community school
+19 corporation.
+20 (g) (e) The county election board shall place the public question on
+21 the ballot in the form prescribed by IC 3-10-9-4. The public question
+22 must state "Shall the (here insert name) community school corporation
+23 be formed as provided in the Reorganization Plan of the County
+24 Committee for the Reorganization of School Corporations?". Except as
+25 otherwise provided in this chapter, the election is governed by IC 3.
+26 (h) (f) If a majority of the votes cast at a special election referred to
+27 in subsection (a) on the public question are in favor of the formation of
+28 the corporation, a community school corporation is created and takes
+29 effect on the earlier of:
+30 (1) the July 1; or
+31 (2) the January 1
+32 that next follows the date of publication of the notice referred to in
+33 subsection (d). following the election.
+34 (i) (g) If a public official fails to perform a duty required of the
+35 official under this section within the time prescribed in this section, the
+36 omission does not invalidate the proceedings taken under this section.
+37 (j) (h) An action:
+38 (1) to contest the validity of the formation or creation of a
+39 community school corporation under this section;
+40 (2) to declare that a community school corporation:
+41 (A) has not been validly formed or created; or
+42 (B) is not validly existing; or
+2025 IN 1681—LS 7708/DI 144
+
+35
+1 (3) to enjoin the operation of a community school corporation;
+2 may not be instituted later than thirty (30) days after the date of the
+3 special election referred to in subsection (a).
+4 SECTION 26. IC 20-23-4-23, AS ADDED BY P.L.1-2005,
+5 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+6 JULY 1, 2025]: Sec. 23. (a) If a proposal for the formation of a
+7 community school corporation is rejected by the voters at the special
+8 election provided for in this chapter, the county committee shall:
+9 (1) subject to subsection (b), devise a new plan of reorganization
+10 considered more acceptable to the electors of the territory
+11 affected; or
+12 (2) subject to subsection (c), direct the county election board or
+13 boards to resubmit the same plan rejected by the voters.
+14 (b) The county committee shall submit a new plan devised under
+15 subsection (a)(1) to the state board for the state board's approval not
+16 later than six (6) months after the date of the special election at which
+17 the proposal was rejected, subject to the same conditions and
+18 requirements concerning extensions of time and other matters provided
+19 in this chapter. If the new plan is approved by the state board, the
+20 procedures of this chapter for the creation of a community school
+21 corporation must be followed.
+22 (c) The county committee may direct the county election board or
+23 boards to resubmit the plan referred to in subsection (a)(2) at a special
+24 election to be held not later than six (6) months after the special
+25 election at which the proposal was rejected. If a primary or general
+26 election for state offices is to be held not later than six (6) months after
+27 the special election at which the proposal was rejected, the special
+28 election must be held in conjunction with the primary or general
+29 election. the next election at which a public question may be placed
+30 on the ballot under IC 3-10-9-3. The judge of the circuit court shall
+31 give notice by publication of the special election on request of the
+32 county committee. The special election is held in the same manner
+33 required for the holding of a special an election under section 21 of this
+34 chapter. Officials concerned shall take all actions necessary to conduct
+35 the special election as required under section 21 of this chapter.
+36 SECTION 27. IC 20-23-6-5, AS AMENDED BY P.L.152-2021,
+37 SECTION 28, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+38 JULY 1, 2025]: Sec. 5. (a) If a petition is filed in one (1) or more of the
+39 school corporations protesting consolidation as provided in this chapter
+40 by the legal voters of any school corporation the governing body of
+41 which proposes to consolidate, the governing body in each school
+42 corporation in which a protest petition is filed shall certify the public
+2025 IN 1681—LS 7708/DI 144
+
+36
+1 question to each county election board of the county in which the
+2 school corporation is located. The county election board shall call an
+3 election of place a public question on the ballot at the next election
+4 permitted under IC 3-10-9-3 asking the voters of the school
+5 corporation to determine if a majority of the legal voters of the
+6 corporation is in favor of consolidating the school corporations.
+7 (b) If a protest is filed in more than one (1) school corporation, the
+8 elections shall be held on the same day. Each county election board
+9 shall give notice by publication once each week for two (2) consecutive
+10 weeks:
+11 (1) with each notice by publication in a newspaper of general
+12 circulation in the school corporation, or, if a newspaper is not
+13 published in the:
+14 (A) township;
+15 (B) town; or
+16 (C) city;
+17 the notice shall be published in the nearest newspaper published
+18 in the county or counties; or
+19 (2) with the first publication of notice in the newspaper or
+20 newspapers as provided in subdivision (1) and the second
+21 publication of notice:
+22 (A) in accordance with IC 5-3-5; and
+23 (B) on the official web site of the school corporation.
+24 Each notice shall state that on a day and at an hour to be named in the
+25 notice, the polls will be open at the usual voting places in the various
+26 precincts in the corporation for taking the vote of the legal a public
+27 question will be on the ballot asking the voters upon whether the
+28 school corporation shall be consolidated with the other school
+29 corporations joining in the resolution.
+30 (c) The public question shall be placed on the ballot in the form
+31 provided by IC 3-10-9-4 and must state: "Shall (insert name of school
+32 corporation) be consolidated with (insert names of other school
+33 corporations)?".
+34 (d) (c) Notice shall be given not later than thirty (30) days after the
+35 petition is filed. The election shall be held not less than ten (10) days
+36 or more than twenty (20) days after the last publication of the notice.
+37 before the date of the election.
+38 (e) (d) The governing body of each school corporation in which an
+39 election is held is bound by the majority vote of those voting. However,
+40 if the election falls within a period of not more than six (6) months
+41 before a primary or general election, the election shall be held
+42 concurrently with the primary or general election if the public question
+2025 IN 1681—LS 7708/DI 144
+
+37
+1 is certified to the county election board not later than the deadline set
+2 forth in IC 3-10-9-3.
+3 (f) (e) If a majority of those voting in any one (1) school corporation
+4 votes against the plan of consolidation, the plan fails. However, the
+5 failure does not prevent any or all the school corporations from taking
+6 further initial action for the consolidation of school corporations under
+7 this chapter.
+8 SECTION 28. IC 20-23-6-6, AS AMENDED BY P.L.43-2021,
+9 SECTION 61, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+10 JULY 1, 2025]: Sec. 6. (a) On the day and hour named in the notice
+11 filed under section 5 of this chapter, polls shall be opened and the votes
+12 of the registered voters shall be taken upon the public question of
+13 consolidating school corporations. The election at which the public
+14 question is placed on the ballot under section 5 of this chapter shall
+15 be governed by IC 3, except as provided in this chapter.
+16 (b) The county election board shall conduct the election. The public
+17 question shall be placed on the ballot in the form prescribed by
+18 IC 3-10-9-4 and must state "Shall (here insert the names of the school
+19 corporations that the resolution proposes to consolidate) be
+20 consolidated into a consolidated school corporation?".
+21 (c) A brief statement of the provisions in the resolution for
+22 appointment or election of a governing body may be placed on the
+23 ballot in the form prescribed by IC 3-10-9-4. A certificate of the votes
+24 cast for and against the consolidation of the school corporations shall
+25 be filed with:
+26 (1) the governing body of the school corporations subject to the
+27 election;
+28 (2) the secretary of education; and
+29 (3) the county recorder of each county in which a consolidated
+30 school corporation is located;
+31 together with a copy of the resolution.
+32 (d) If a majority of the votes cast at each of the elections is in favor
+33 of the consolidation of two (2) or more school corporations, the trustees
+34 of the school corporations shall proceed to consolidate the schools and
+35 provide the necessary buildings and equipment. In any school
+36 corporation where a petition was not filed and an election was not held,
+37 the failure on the part of the voters to file a petition for an election shall
+38 be considered to give the consent of the voters of the school
+39 corporation to the consolidation as set out in the resolution.
+40 (e) If the special election is not conducted at a primary or general
+41 election, the expense of the election shall be borne by the school
+42 corporation or each of the school corporations subject to the election
+2025 IN 1681—LS 7708/DI 144
+
+38
+1 and shall be paid out of the school corporation's operations fund.
+2 SECTION 29. IC 20-23-7-2, AS AMENDED BY P.L.244-2017,
+3 SECTION 26, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+4 JULY 1, 2025]: Sec. 2. (a) In any county or adjoining counties at least
+5 two (2) school corporations, including school towns, school cities,
+6 consolidated school corporations, joint schools, metropolitan school
+7 districts, township school districts, or community school corporations,
+8 regardless of whether the consolidating school corporations are of the
+9 same or of a different character, may consolidate into one (1)
+10 metropolitan school district. Subject to subsection (h), the
+11 consolidation must be initiated by following either of the following
+12 procedures:
+13 (1) The board of school trustees, board of education, or other
+14 governing body (the board or other governing body is referred to
+15 elsewhere in this section as the "governing body") of each school
+16 corporation to be consolidated shall:
+17 (A) adopt substantially identical resolutions providing for the
+18 consolidation; and
+19 (B) publish a notice setting out the text of the resolution one
+20 (1) time under IC 5-3-1.
+21 The resolution must set forth any provision for staggering the
+22 terms of the board members of the metropolitan school district
+23 elected under this chapter. If, not more than thirty (30) days after
+24 publication of the resolution, a petition of protest, signed by at
+25 least twenty percent (20%) of the registered voters residing in the
+26 school corporation is filed with the clerk of the circuit court of
+27 each county where the voters who are eligible to sign the petition
+28 reside, a referendum election shall be held as provided in
+29 subsection (c).
+30 (2) Instead of the adoption of substantially identical resolutions in
+31 each of the proposed consolidating school corporations under
+32 subdivision (1), a referendum election under subsection (c) shall
+33 be held on the occurrence of all of the following:
+34 (A) At least twenty percent (20%) of the registered voters
+35 residing in a particular school corporation sign a petition
+36 requesting that the school corporation consolidate with another
+37 school corporation (referred to in this subsection as "the
+38 responding school corporation").
+39 (B) The petition described in clause (A) is filed with the clerk
+40 of the circuit court of each county where the voters who are
+41 eligible to sign the petition reside.
+42 (C) Not more than thirty (30) days after the service of the
+2025 IN 1681—LS 7708/DI 144
+
+39
+1 petition by the clerk of the circuit court to the governing body
+2 of the responding school corporation under subsection (b) and
+3 the certification of signatures on the petition occurs under
+4 subsection (b), the governing body of the responding school
+5 corporation adopts a resolution approving the petition and
+6 providing for the consolidation.
+7 (D) An approving resolution has the same effect as the
+8 substantially identical resolutions adopted by the governing
+9 bodies under subdivision (1), and the governing bodies shall
+10 publish the notice provided under subdivision (1) not more
+11 than fifteen (15) days after the approving resolution is adopted.
+12 However, if a governing body that is a party to the
+13 consolidation fails to publish notice within the required fifteen
+14 (15) day time period, a referendum election still must be held
+15 as provided in subsection (c).
+16 If the governing body of the responding school corporation does
+17 not act on the petition within the thirty (30) day period described
+18 in clause (C), the governing body's inaction constitutes a
+19 disapproval of the petition request. If the governing body of the
+20 responding school corporation adopts a resolution disapproving
+21 the petition or fails to act within the thirty (30) day period, a
+22 referendum election as described in subsection (c) may not be
+23 held and the petition requesting the consolidation is defeated.
+24 (b) Any petition of protest under subsection (a)(1) or a petition
+25 requesting consolidation under subsection (a)(2) must show in the
+26 petition the date on which each person has signed the petition and the
+27 person's residence on that date. The petition may be executed in several
+28 counterparts, the total of which constitutes the petition. Each
+29 counterpart must contain the names of voters residing within a single
+30 county and shall be filed with the clerk of the circuit court of the
+31 county. Each counterpart must have attached to it the affidavit of the
+32 person circulating the counterpart that each signature appearing on the
+33 counterpart was affixed in that person's presence and is the true and
+34 lawful signature of each person who made the signature. Any signer
+35 may file the petition or any counterpart of the petition. Each signer on
+36 the petition may before and may not after the filing with the clerk
+37 withdraw the signer's name from the petition. A name may not be
+38 added to the petition after the petition has been filed with the clerk.
+39 After the receipt of any counterpart of the petition, each circuit court
+40 clerk shall certify:
+41 (1) the number of persons signing the counterpart;
+42 (2) the number of persons who are registered voters residing
+2025 IN 1681—LS 7708/DI 144
+
+40
+1 within that part of the school corporation located within the
+2 clerk's county, as disclosed by the voter registration records in the
+3 office of the clerk or the board of registration of the county, or
+4 wherever registration records may be kept;
+5 (3) the total number of registered voters residing within the
+6 boundaries of that part of the school corporation located within
+7 the county, as disclosed in the voter registration records; and
+8 (4) the date of the filing of the petition.
+9 Certification shall be made by each clerk of the circuit court not more
+10 than thirty (30) days after the filing of the petition, excluding from the
+11 calculation of the period any time during which the registration records
+12 are unavailable to the clerk, or within any additional time as is
+13 reasonably necessary to permit the clerk to make the certification. In
+14 certifying the number of registered voters, the clerk of the circuit court
+15 shall disregard any signature on the petition not made within the ninety
+16 (90) days immediately before the filing of the petition with the clerk as
+17 shown by the dates set out in the petition. The clerk of the circuit court
+18 shall establish a record of the certification in the clerk's office and shall
+19 serve the original petition and a copy of the certification on the county
+20 election board under IC 3-10-9-3 and the governing bodies of each
+21 affected school corporation. Service shall be made by mail or manual
+22 delivery to the governing bodies, to any officer of the governing bodies,
+23 or to the administrative office of the governing bodies, if any, and shall
+24 be made for all purposes of this section on the day of the mailing or the
+25 date of the manual delivery.
+26 (c) The county election board in each county where the proposed
+27 metropolitan school district is located, acting jointly where the
+28 proposed metropolitan school district is created and where it is located
+29 in more than one (1) county, shall cause any referendum an election
+30 required under either subsection (a)(1) or (a)(2) to be held in the entire
+31 proposed metropolitan district at a special the next election permitted
+32 under IC 3-10-9-3. The special election shall be not less than sixty
+33 (60) days and not more than ninety (90) days after the service of the
+34 petition of protest and certification by each clerk of the circuit court
+35 under subsection (a)(1) or (a)(2) or after the occurrence of the first
+36 action requiring a referendum under subsection (a)(2). However, if a
+37 primary or general election at which county officials are to be
+38 nominated or elected, or at which city or town officials are to be elected
+39 in those areas of the proposed metropolitan school district that are
+40 within the city or town, is to be held after the sixty (60) days and not
+41 more than six (6) months after the service or the occurrence of the first
+42 action, each election board may hold the referendum election with the
+2025 IN 1681—LS 7708/DI 144
+
+41
+1 primary or general election.
+2 (d) Notice of the special election shall be given by each election
+3 board by publication under IC 5-3-1.
+4 (e) Except where it conflicts with this section or cannot be
+5 practicably applied, IC 3 applies to the conduct of the referendum
+6 election. If the referendum election is not conducted at a primary or
+7 general election, the cost of conducting the election shall be charged to
+8 each component school corporation included in the proposed
+9 metropolitan school district in the same proportion as its assessed
+10 valuation bears to the total assessed valuation of the proposed
+11 metropolitan school district and shall be paid from the operations fund
+12 of each component school corporation not otherwise appropriated,
+13 without appropriation.
+14 (f) The question in the referendum election shall be placed on the
+15 ballot in the form prescribed by IC 3-10-9-4 and must state "Shall the
+16 school corporations of _________ be formed into one (1) metropolitan
+17 school district under IC 20-23-7?" (in which blanks the respective
+18 name of the school districts concerned will be inserted).
+19 (g) If:
+20 (1) a protest petition with the required signatures is not filed after
+21 the adoption of substantially identical resolutions of the governing
+22 bodies providing for or approving the consolidation as described
+23 in subsection (a)(1); or
+24 (2) a referendum election occurs in the entire proposed
+25 metropolitan district and a majority of the voters in each proposed
+26 consolidating school corporation vote in the affirmative;
+27 a metropolitan school district is created and comes into existence in the
+28 territory subject to the provisions and under the conditions described
+29 in this chapter. The boundaries include all of the territory within the
+30 school corporations, and it shall be known as "Metropolitan School
+31 District of _______, Indiana" (the name of the district concerned will
+32 be inserted in the blank). The name of the district shall be decided by
+33 a majority vote of the metropolitan governing board of the metropolitan
+34 school district at the first meeting. The metropolitan governing board
+35 of the new metropolitan school district shall be composed and elected
+36 under this chapter. The failure of any public official or body to perform
+37 any duty within the time provided in this chapter does not invalidate
+38 any proceedings taken by that official or body, but this provision shall
+39 not be construed to authorize a delay in the holding of a referendum
+40 election under this chapter.
+41 (h) If the governing body of a school corporation is involved in a
+42 consolidation proposal under subsection (a)(1) or (a)(2) that fails to
+2025 IN 1681—LS 7708/DI 144
+
+42
+1 result in a consolidation, the:
+2 (1) governing body of the school corporation may not initiate a
+3 subsequent consolidation with another school corporation under
+4 subsection (a)(1); and
+5 (2) residents of the school corporation may not file a petition
+6 requesting a consolidation with another school corporation under
+7 subsection (a)(2);
+8 for one (1) year after the date on which the prior consolidation proposal
+9 failed.
+10 SECTION 30. IC 20-23-8-14, AS ADDED BY P.L.1-2005,
+11 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+12 JULY 1, 2025]: Sec. 14. (a) Not more than ten (10) days after a
+13 governing body has:
+14 (1) initiated;
+15 (2) approved; or
+16 (3) disapproved;
+17 a plan initiated by the petition filed with it, the governing body shall
+18 publish a notice one (1) time in a newspaper of general circulation in
+19 the county of the school corporation. If a newspaper of general
+20 circulation is not published in the county of the school corporation, the
+21 governing body shall publish a notice one (1) time in a newspaper of
+22 general circulation published in a county adjoining the county of the
+23 school corporation.
+24 (b) The notice must set out the text of a plan initiated by the
+25 governing body or another plan filed with the governing body before
+26 the preparation of the notice. The notice must also state the right of a
+27 voter, as provided in this section, to file a petition for alternative plans
+28 or a petition protesting the adoption of a plan or plans to which the
+29 notice relates.
+30 (c) If the governing body fails to publish a notice required by this
+31 section, the governing body shall, not more than five (5) days after the
+32 expiration of the ten (10) day period for publication of notice under this
+33 section, submit the petition that has been filed with the clerk to the
+34 state board, whether or not the plan contained in the petition or the
+35 petition meets the requirements of this chapter.
+36 (d) Not later than one hundred twenty (120) days after the
+37 publication of the notice, voters of the school corporation may file with
+38 the clerk a petition protesting a plan initiated or approved by the
+39 governing body or a petition submitting an alternative plan as follows:
+40 (1) A petition protesting a plan shall be signed by at least twenty
+41 percent (20%) of the voters of the school corporation or five
+42 hundred (500) voters of the school corporation, whichever is less.
+2025 IN 1681—LS 7708/DI 144
+
+43
+1 (2) A petition submitting an alternative plan shall be signed by at
+2 least twenty percent (20%) of the voters of the school corporation.
+3 A petition filed under this subsection shall be certified by the clerk and
+4 shall be filed with the governing body in the same manner as is
+5 provided for a petition in section 11 of this chapter.
+6 (e) The governing body or the voters may not initiate or file
+7 additional plans until the plans that were published in the notice or
+8 submitted as alternative plans not later than one hundred twenty (120)
+9 days after the publication of the notice have been disposed of by:
+10 (1) adoption;
+11 (2) defeat at a special an election held under section 16 of this
+12 chapter; or
+13 (3) combination with another plan by the state board under
+14 section 15 of this chapter.
+15 SECTION 31. IC 20-23-8-16, AS ADDED BY P.L.1-2005,
+16 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+17 JULY 1, 2025]: Sec. 16. (a) If:
+18 (1) the governing body has disapproved a plan submitted;
+19 (2) an alternative plan has been filed; or
+20 (3) a petition of protest has been filed;
+21 the county election board shall hold a special an election at a on the
+22 next date permitted under IC 3-10-9-3. to be determined by the
+23 county election board not more than ninety (90) days after the receipt
+24 of the determination of the state board on a plan in the form certified
+25 by the state board.
+26 (b) If a special election under subsection (a) can be held not more
+27 than six (6) months after the receipt of the determination from the state
+28 board in conjunction with a primary or general election at which:
+29 (1) county officials are to be elected or nominated; or
+30 (2) city or town officials are to be elected in those areas of the
+31 school corporations that are within the city or town;
+32 the county election board may delay the special election until the date
+33 of the regular election.
+34 (c) (b) If a school corporation is located in more than one (1)
+35 county, the county election board of the county containing the greatest
+36 percentage of population of the school corporation shall determine the
+37 date of an election held under this section.
+38 SECTION 32. IC 20-23-8-18, AS AMENDED BY P.L.244-2017,
+39 SECTION 27, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+40 JULY 1, 2025]: Sec. 18. (a) The county election board shall give notice
+41 of an election under section 16 of this chapter after receiving the form
+42 of notice and ballot from the clerk. The county election board shall
+2025 IN 1681—LS 7708/DI 144
+
+44
+1 publish notice one (1) time in two (2) newspapers of general circulation
+2 in the school corporation, or if only one (1) newspaper is of general
+3 circulation, then in that newspaper. The publication may not be made
+4 less than ten (10) days nor more than forty-five (45) days before the
+5 election. Any other notice of the election or requirement for the time of
+6 printing ballots, whether prescribed by IC 3 or otherwise, is not
+7 required to be given or observed. A person may not vote at the special
+8 election unless the person is then qualified as a registered voter.
+9 (b) IC 3 applies to the conduct of an election under this chapter,
+10 except if the provisions of this chapter are in conflict with provisions
+11 of IC 3 or if IC 3 cannot be practicably applied.
+12 (c) If the special election is not conducted at a primary or general
+13 election, the school corporation shall pay the cost of conducting the
+14 election from the school corporation's operations fund not otherwise
+15 appropriated without appropriation.
+16 SECTION 33. IC 20-23-8-19, AS ADDED BY P.L.1-2005,
+17 SECTION 7, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+18 JULY 1, 2025]: Sec. 19. (a) A plan shall be adopted in the following
+19 circumstances:
+20 (1) At the expiration of one hundred twenty (120) days after the
+21 publication of notice by the governing body if:
+22 (A) the governing body has initiated or approved the plan;
+23 (B) a petition has not been filed either protesting the plan or
+24 setting forth an alternative plan; and
+25 (C) the state board has reviewed and certified the plan.
+26 (2) If only one (1) plan is on the ballot and it receives more
+27 affirmative than negative votes, the plan is adopted at the
+28 expiration of thirty (30) days following the special election.
+29 (3) If more than one (1) plan is on the ballot, the plan receiving
+30 the most votes is adopted at the expiration of thirty (30) days after
+31 the special election.
+32 (b) The plan is effective:
+33 (1) at the time provided in the plan; or
+34 (2) if a time is not provided or if the time provided is inapplicable
+35 due to the lapse of time of the proceedings under this chapter,
+36 either on the January 1 or July 1 following the time of adoption of
+37 the plan.
+38 SECTION 34. IC 20-23-8-25 IS REPEALED [EFFECTIVE JULY
+39 1, 2025]. Sec. 25. (a) In implementing a plan adopted under this
+40 chapter, requiring the holding of a special election, the county election
+41 board, or county election boards in the case of a multicounty school
+42 corporation, shall hold, manage, and supervise a special election.
+2025 IN 1681—LS 7708/DI 144
+
+45
+1 (b) The county election board shall pay the costs of a special
+2 election.
+3 (c) A school corporation shall reimburse the county election board
+4 from the school corporation's operations fund money not otherwise
+5 appropriated, without appropriation, if a special election occurs under
+6 this chapter.
+7 SECTION 35. IC 20-46-1-8, AS AMENDED BY P.L.162-2024,
+8 SECTION 25, AND AS AMENDED BY P.L.36-2024, SECTION 10,
+9 AND AS AMENDED BY P.L.104-2024, SECTION 51, AND AS
+10 AMENDED BY THE TECHNICAL CORRECTIONS BILL OF THE
+11 2025 GENERAL ASSEMBLY, IS CORRECTED AND AMENDED
+12 TO READ AS FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 8. (a)
+13 Subject to subsections (e), (f), and (g) and this chapter, the governing
+14 body of a school corporation may adopt a resolution to place a
+15 referendum under this chapter on the ballot for any of the following
+16 purposes:
+17 (1) The governing body of the school corporation determines that
+18 it cannot, in a calendar year, carry out its public educational duty
+19 unless it imposes a referendum tax levy under this chapter.
+20 (2) The governing body of the school corporation determines that
+21 a referendum tax levy under this chapter should be imposed to
+22 replace property tax revenue that the school corporation will not
+23 receive because of the application of the credit under
+24 IC 6-1.1-20.6.
+25 (3) Except for resolutions described in subsection (b), the
+26 governing body makes the determination required under
+27 subdivision (1) or (2) and determines to share a portion of the
+28 referendum proceeds with a charter school, excluding a virtual
+29 charter school, in the manner prescribed in subsection (e).
+30 (b) A resolution for a referendum for a county described in section
+31 21 of this chapter that is adopted after May 10, 2023, shall specify that
+32 a portion of the proceeds collected from the proposed levy will be
+33 distributed to applicable charter schools in the manner described under
+34 section 21 of this chapter.
+35 (c) The governing body of the school corporation shall certify a
+36 copy of the resolution to place a referendum on the ballot to the
+37 following:
+38 (1) The department of local government finance, including:
+39 (A) the language for the question required by section 10 of this
+40 chapter, or in the case of a resolution to extend a referendum
+41 levy certified to the department of local government finance
+42 after March 15, 2016, section 10.1 of this chapter; and
+2025 IN 1681—LS 7708/DI 144
+
+46
+1 (B) a copy of the revenue spending plan adopted under
+2 subsection (g).
+3 The language of the public question must include the estimated
+4 average percentage increases certified by the county auditor under
+5 section 10(e) or 10.1(f) of this chapter, as applicable. The
+6 governing body of the school corporation shall also provide the
+7 county auditor's certification described in section 10(e) or 10.1(f)
+8 of this chapter, as applicable. The department of local government
+9 finance shall post the values certified by the county auditor to the
+10 department's website. The department shall review the language
+11 for compliance with section 10 or 10.1 of this chapter, whichever
+12 is applicable, and either approve or reject the language. The
+13 department shall send its decision to the governing body of the
+14 school corporation not more than ten (10) days after both the
+15 certification of the county auditor described in section 10(e) or
+16 10.1(f) of this chapter, as applicable, and the resolution is are
+17 submitted to the department. If the language is approved, the
+18 governing body of the school corporation shall certify a copy of
+19 the resolution, including the language for the question and the
+20 department's approval.
+21 (2) The county fiscal body of each county in which the school
+22 corporation is located (for informational purposes only).
+23 (3) The circuit court clerk of each county in which the school
+24 corporation is located.
+25 (d) If a school safety referendum tax levy under IC 20-46-9 has been
+26 approved by the voters in a school corporation at any time in the
+27 previous three (3) years, the school corporation may not:
+28 (1) adopt a resolution to place a referendum under this chapter on
+29 the ballot; or
+30 (2) otherwise place a referendum under this chapter on the ballot.
+31 (e) Except as provided in section 21 of this chapter, the resolution
+32 described in subsection (a) must indicate whether proceeds in the
+33 school corporation's education fund collected from a tax levy under this
+34 chapter will be used to provide a distribution to a charter school or
+35 charter schools, excluding a virtual charter school, under IC 20-40-3-5
+36 as well as the amount that will be distributed to the particular charter
+37 school or charter schools. A school corporation may request from the
+38 designated charter school or charter schools any financial
+39 documentation necessary to demonstrate the financial need of the
+40 charter school or charter schools. Distribution to a charter school of
+41 proceeds from a referendum held before May 10, 2023, does not
+42 provide exemption from this chapter.
+2025 IN 1681—LS 7708/DI 144
+
+47
+1 (f) This subsection applies to a resolution described in subsection
+2 (a) for a county described in section 21(a) of this chapter that is
+3 adopted after May 10, 2023. The resolution described in subsection (a)
+4 shall include a projection of the amount that the school corporation
+5 expects to be distributed to a particular charter school, excluding
+6 virtual charter schools or adult high schools, under section 21 of this
+7 chapter if the charter school voluntarily elects to participate in the
+8 referendum in the manner described in subsection (i). At least sixty
+9 (60) days before the resolution described in subsection (a) is voted on
+10 by the governing body, the school corporation shall contact the
+11 department to determine the number of students in kindergarten
+12 through grade 12 who have legal settlement in the school corporation
+13 but attend a charter school, excluding virtual charter schools or adult
+14 high schools, and who receive not more than fifty percent (50%) virtual
+15 instruction. The department shall provide the school corporation with
+16 the number of students with legal settlement in the school corporation
+17 who attend a charter school and who receive not more than fifty percent
+18 (50%) virtual instruction, which shall be disaggregated for each
+19 particular charter school, excluding a virtual charter school or adult
+20 high school. The projection may include an expected increase in
+21 charter schools during the term the levy is imposed under this chapter.
+22 The department of local government finance shall prescribe the manner
+23 in which the projection shall be calculated. The governing body shall
+24 take into consideration the projection when adopting the revenue
+25 spending plan under subsection (g).
+26 (g) As part of the resolution described in subsection (a), the
+27 governing body of the school corporation shall adopt a revenue
+28 spending plan for the proposed referendum tax levy that includes:
+29 (1) an estimate of the amount of annual revenue expected to be
+30 collected if a levy is imposed under this chapter;
+31 (2) the specific purposes for which the revenue collected from a
+32 levy imposed under this chapter will be used;
+33 (3) an estimate of the annual dollar amounts that will be expended
+34 for each purpose described in subdivision (2); and
+35 (4) for a resolution for a referendum that is adopted after May 10,
+36 2023, for a county described in section 21(a) of this chapter, the
+37 projected revenue that shall be distributed to charter schools as
+38 provided in subsections (f) and (i). The revenue spending plan
+39 shall also take into consideration deviations in the proposed
+40 revenue spending plan if the actual charter school distributions
+41 exceed or are lower than the projected charter school distributions
+42 described in subsection (f). The resolution shall include for each
+2025 IN 1681—LS 7708/DI 144
+
+48
+1 charter school that elects to participate under subsection (i)
+2 information described in subdivisions (1) through (3).
+3 (h) A school corporation shall specify in its proposed budget the
+4 school corporation's revenue spending plan adopted under subsection
+5 (g) and annually present the revenue spending plan at its public hearing
+6 on the proposed budget under IC 6-1.1-17-3.
+7 (i) This subsection applies to a resolution described in subsection
+8 (a) for a county described in section 21(a) of this chapter that is
+9 adopted after May 10, 2023. At least forty-five (45) days before the
+10 resolution described in subsection (a) is voted on by the governing
+11 body, the school corporation shall contact each charter school,
+12 excluding virtual charter schools or adult high schools, disclosed by the
+13 department to the school corporation under subsection (f) to determine
+14 whether the charter school will participate in the referendum. The
+15 notice must include the total amount of the school corporation's
+16 expected need, the corresponding estimate for that amount divided by
+17 the number of students enrolled in the school corporation, and the date
+18 on which the governing body of the school corporation will vote on the
+19 resolution. The charter school must respond in writing to the school
+20 corporation, which may be by electronic mail addressed to the
+21 superintendent of the school corporation, at least fifteen (15) days
+22 prior to the date that the resolution described in subsection (a) is to be
+23 voted on by the governing body. If the charter school elects to not
+24 participate in the referendum, the school corporation may exclude
+25 distributions to the charter school under section 21 of this chapter and
+26 from the projection described in subsection (f). If the charter school
+27 elects to participate in the referendum, the charter school may receive
+28 distributions under section 21 of this chapter and must be included in
+29 the projection described in subsection (f). In addition, a charter school
+30 that elects to participate in the referendum under this subsection shall
+31 contribute a proportionate share of the cost to conduct the referendum
+32 based on the total combined ADM of the school corporation and any
+33 participating charter schools.
+34 (j) This subsection applies to a resolution described in subsection
+35 (a) for a county described in section 21(a) of this chapter that is
+36 adopted after May 10, 2023. At least thirty (30) days before the
+37 resolution described in subsection (a) referendum submitted to the
+38 voters under this chapter is voted on by the governing body, public in
+39 a primary or general election, the school corporation that is pursuing
+40 the resolution referendum and any charter school that has elected to
+41 participate under subsection (i) shall post a referendum disclosure
+42 statement on each school's respective website that contains the
+2025 IN 1681—LS 7708/DI 144
+
+49
+1 following information:
+2 (1) The salaries of all employees employed by position within the
+3 school corporation or charter school listed from highest salary to
+4 lowest salary and a link to Gateway Indiana for access to
+5 individual salaries.
+6 (2) An acknowledgment that the school corporation or charter
+7 school is not committing any crime described in IC 35-44.1-1.
+8 (3) A link to the school corporation's or charter school's most
+9 recent state board of accounts audit on the state board of accounts'
+10 website.
+11 (4) The current enrollment of the school corporation or charter
+12 school disaggregated by student group and race.
+13 (5) The school corporation's or charter school's high school
+14 graduation rate.
+15 (6) The school corporation's or charter school's annual retention
+16 rate for teachers for the previous five (5) years.
+17 SECTION 36. IC 20-46-1-14, AS AMENDED BY P.L.227-2023,
+18 SECTION 135, IS AMENDED TO READ AS FOLLOWS
+19 [EFFECTIVE JULY 1, 2025]: Sec. 14. (a) The referendum shall be
+20 held in at the next primary election, general election, or municipal
+21 election permitted under IC 3-10-9-3 in which all the registered
+22 voters who are residents of the appellant school corporation are entitled
+23 to vote after certification of the question under IC 3-10-9-3. The
+24 certification of the question must occur not later than noon
+25 (1) seventy-four (74) days before a primary election if the
+26 question is to be placed on the primary or municipal primary
+27 election ballot; or
+28 (2) August 1. if the question is to be placed on the general or
+29 municipal election ballot.
+30 (b) However, if a primary election, general election, or municipal
+31 election will not be held during the first year in which the public
+32 question is eligible to be placed on the ballot under this chapter and if
+33 the appellant school corporation requests the public question to be
+34 placed on the ballot at a special election, the public question shall be
+35 placed on the ballot at a special election to be held on the first Tuesday
+36 after the first Monday in May or November of the year. The
+37 certification must occur not later than noon:
+38 (1) seventy-four (74) days before a special election to be held in
+39 May (if the special election is to be held in May); or
+40 (2) on August 1 (if the special election is to be held in
+41 November).
+42 (c) If the referendum is not conducted at a primary election, general
+2025 IN 1681—LS 7708/DI 144
+
+50
+1 election, or municipal election, the appellant school corporation in
+2 which the referendum is to be held shall pay all the costs of holding the
+3 referendum.
+4 SECTION 37. IC 20-46-9-6, AS AMENDED BY P.L.162-2024,
+5 SECTION 26, AND AS AMENDED BY P.L.156-2024, SECTION 30,
+6 AND AS AMENDED BY THE TECHNICAL CORRECTIONS BILL
+7 OF THE 2025 GENERAL ASSEMBLY, IS CORRECTED AND
+8 AMENDED TO READ AS FOLLOWS [EFFECTIVE JULY 1, 2025]:
+9 Sec. 6. (a) Subject to this chapter, the governing body of a school
+10 corporation may adopt a resolution to place a referendum under this
+11 chapter on the ballot if the governing body of the school corporation
+12 determines that a referendum levy should be imposed for measures to
+13 improve school safety as described in IC 20-40-20-6(a) or
+14 IC 20-40-20-6(b).
+15 (b) Except as provided in section 22 of this chapter, a school
+16 corporation may, with the approval of the majority of members of the
+17 governing body, distribute a portion of the proceeds of a tax levy
+18 collected under this chapter that is deposited in the fund to a charter
+19 school, excluding a virtual charter school, that is located within the
+20 attendance area of the school corporation, to be used by the charter
+21 school for the purposes described in IC 20-40-20-6(a).
+22 (c) This subsection applies to a resolution described in subsection
+23 (a) that is adopted after May 10, 2023, in a county described in section
+24 22(a) of this chapter. A resolution shall specify that a portion of the
+25 proceeds of the proposed levy will be distributed to applicable charter
+26 schools in the manner described under section 22 of this chapter if the
+27 charter school voluntarily elects to participate in the referendum in the
+28 manner described in subsection (i).
+29 (d) This subsection applies to a resolution described in subsection
+30 (a) that is adopted after May 10, 2023, in a county described in section
+31 22(a) of this chapter. The resolution described in subsection (a) shall
+32 include a projection of the amount that the school corporation expects
+33 to be distributed to a particular charter school, excluding virtual charter
+34 schools or adult high schools, under section 22 of this chapter that
+35 elects to participate in the referendum under subsection (i). At least
+36 sixty (60) days before the resolution described in subsection (a) is
+37 voted on by the governing body, the school corporation shall contact
+38 the department to determine the number of students in kindergarten
+39 through grade 12 who have legal settlement in the school corporation
+40 but attend a charter school, excluding virtual charter schools or adult
+41 high schools, and who receive not more than fifty percent (50%) virtual
+42 instruction. The department shall provide the school corporation with
+2025 IN 1681—LS 7708/DI 144
+
+51
+1 the number of students with legal settlement in the school corporation
+2 who attend a charter school, which shall be disaggregated for each
+3 particular charter school, excluding a virtual charter school or adult
+4 high school. The projection may include an expected increase in
+5 charter schools during the term the levy is imposed. The department of
+6 local government finance shall prescribe the manner in which the
+7 projection shall be calculated. The governing body shall take into
+8 consideration the projection when adopting the revenue spending plan
+9 under subsection (g).
+10 (e) The governing body of the school corporation shall certify a
+11 copy of the resolution to the following:
+12 (1) The department of local government finance, including:
+13 (A) the language for the question required by section 9 of this
+14 chapter, or in the case of a resolution to extend a referendum
+15 levy certified to the department of local government finance,
+16 section 10 of this chapter; and
+17 (B) a copy of the revenue spending plan adopted under
+18 subsection (g).
+19 The language of the public question must include the estimated
+20 average percentage increases certified by the county auditor under
+21 section 9(d) or 10(f) of this chapter, as applicable. The governing
+22 body of the school corporation shall also provide the county
+23 auditor's certification described in section 9(d) or 10(f) of this
+24 chapter, as applicable. The department of local government
+25 finance shall post the values certified by the county auditor to the
+26 department's website. The department shall review the language
+27 for compliance with section 9 or 10 of this chapter, whichever is
+28 applicable, and either approve or reject the language. The
+29 department shall send its decision to the governing body of the
+30 school corporation not more than ten (10) days after both the
+31 certification of the county auditor described in section 9(d) or
+32 10(f) of this chapter, as applicable, and the resolution is are
+33 submitted to the department. If the language is approved, the
+34 governing body of the school corporation shall certify a copy of
+35 the resolution, including the language for the question and the
+36 department's approval.
+37 (2) The county fiscal body of each county in which the school
+38 corporation is located (for informational purposes only).
+39 (3) The circuit court clerk of each county in which the school
+40 corporation is located.
+41 (f) Except as provided in section 22 of this chapter, the resolution
+42 described in subsection (a) must indicate whether proceeds in the
+2025 IN 1681—LS 7708/DI 144
+
+52
+1 school corporation's fund collected from a tax levy under this chapter
+2 will be used to provide a distribution to a charter school or charter
+3 schools, excluding a virtual charter school, under IC 20-40-20-6(b) as
+4 well as the amount that will be distributed to the particular charter
+5 school or charter schools. A school corporation may request from the
+6 designated charter school or charter schools any financial
+7 documentation necessary to demonstrate the financial need of the
+8 charter school or charter schools.
+9 (g) As part of the resolution described in subsection (a), the
+10 governing body of the school corporation shall adopt a revenue
+11 spending plan for the proposed referendum tax levy that includes:
+12 (1) an estimate of the amount of annual revenue expected to be
+13 collected if a levy is imposed under this chapter;
+14 (2) the specific purposes described in IC 20-40-20-6 for which the
+15 revenue collected from a levy imposed under this chapter will be
+16 used;
+17 (3) an estimate of the annual dollar amounts that will be expended
+18 for each purpose described in subdivision (2); and
+19 (4) for a resolution for a referendum that is adopted after May 10,
+20 2023, for a county described in section 22(a) of this chapter, the
+21 projected revenue that shall be distributed to charter schools as
+22 provided in subsection (d). The revenue spending plan shall also
+23 take into consideration deviations in the proposed revenue
+24 spending plan if the actual charter school distributions exceed or
+25 are lower than the projected charter school distributions described
+26 in subsection (d). The resolution shall include for each charter
+27 school that elects to participate under subsection (i) information
+28 described in subdivisions (1) through (3).
+29 (h) A school corporation shall specify in its proposed budget the
+30 school corporation's revenue spending plan adopted under subsection
+31 (g) and annually present the revenue spending plan at its public hearing
+32 on the proposed budget under IC 6-1.1-17-3.
+33 (i) This subsection applies to a resolution described in subsection
+34 (a) for a county described in section 22(a) of this chapter that is
+35 adopted after May 10, 2023. At least forty-five (45) days before the
+36 resolution described in subsection (a) is voted on by the governing
+37 body, the school corporation shall contact each charter school,
+38 excluding virtual charter schools or adult high schools, disclosed by the
+39 department to the school corporation under subsection (f) to determine
+40 whether the charter school will participate in the referendum. The
+41 notice must include the total amount of the school corporation's
+42 expected need, the corresponding estimate of that amount divided by
+2025 IN 1681—LS 7708/DI 144
+
+53
+1 the number of students enrolled in the school corporation, and the date
+2 on which the governing body of the school corporation will vote on the
+3 resolution. The charter school must respond in writing to the school
+4 corporation, which may be by electronic mail addressed to the
+5 superintendent of the school corporation, at least fifteen (15) days
+6 prior to the date that the resolution described in subsection (a) is to be
+7 voted on by the governing body. If the charter school elects to not
+8 participate in the referendum, the school corporation may exclude
+9 distributions to the charter school under section 22 of this chapter and
+10 from the projection described in subsection (d). If the charter school
+11 elects to participate in the referendum, the charter school may receive
+12 distributions under section 22 of this chapter and must be included in
+13 the projection described in subsection (d). In addition, a charter school
+14 that elects to participate in the referendum under this subsection shall
+15 contribute a proportionate share of the cost to conduct the referendum
+16 based on the total combined ADM of the school corporation and any
+17 participating charter schools.
+18 (j) This subsection applies to a resolution described in subsection
+19 (a) for a county described in section 22(a) of this chapter that is
+20 adopted after May 10, 2023. At least thirty (30) days before the
+21 resolution described in subsection (a) referendum submitted to the
+22 voters under this chapter is voted on by the governing body, public in
+23 a primary or general election, the school corporation that is pursuing
+24 the resolution referendum and any charter school that has elected to
+25 participate under subsection (i) shall post a referendum disclosure
+26 statement on each school's respective website that contains the
+27 following information:
+28 (1) The salaries of all employees employed by position within the
+29 school corporation or charter school listed from highest salary to
+30 lowest salary and a link to Gateway Indiana for access to
+31 individual salaries.
+32 (2) An acknowledgment that the school corporation or charter
+33 school is not committing any crime described in IC 35-44.1-1.
+34 (3) A link to the school corporation's or charter school's most
+35 recent state board of accounts audit on the state board of accounts'
+36 website.
+37 (4) The current enrollment of the school corporation or charter
+38 school disaggregated by student group and race.
+39 (5) The school corporation's or charter school's high school
+40 graduation rate.
+41 (6) The school corporation's or charter school's annual retention
+42 rate for teachers for the previous five (5) years.
+2025 IN 1681—LS 7708/DI 144
+
+54
+1 SECTION 38. IC 20-46-9-14, AS AMENDED BY P.L.227-2023,
+2 SECTION 136, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 14. (a) The referendum shall be
+4 held in at the next primary election, general election, or municipal
+5 election permitted under IC 3-10-9-3 in which all the registered
+6 voters who are residents of the school corporation are entitled to vote
+7 after certification of the question under IC 3-10-9-3. The certification
+8 of the question must occur not later than noon
+9 (1) seventy-four (74) days before a primary election if the
+10 question is to be placed on the primary or municipal primary
+11 election ballot; or
+12 (2) August 1. if the question is to be placed on the general or
+13 municipal election ballot.
+14 (b) However, if a primary election, general election, or municipal
+15 election will not be held during the first year in which the public
+16 question is eligible to be placed on the ballot under this chapter and if
+17 the school corporation requests the public question to be placed on the
+18 ballot at a special election, the public question shall be placed on the
+19 ballot at a special election to be held on the first Tuesday after the first
+20 Monday in May or November of the year. The certification must occur
+21 not later than noon:
+22 (1) seventy-four (74) days before a special election to be held in
+23 May (if the special election is to be held in May); or
+24 (2) August 1 (if the special election is to be held in November).
+25 (c) If the referendum is not conducted at a primary election, general
+26 election, or municipal election, the school corporation in which the
+27 referendum is to be held shall pay all the costs of holding the
+28 referendum.
+29 SECTION 39. IC 36-1.5-4-28, AS AMENDED BY P.L.216-2015,
+30 SECTION 42, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+31 JULY 1, 2025]: Sec. 28. (a) A public question under this chapter shall
+32 be placed on the ballot in all of the precincts that are located in the
+33 reorganizing political subdivisions in substantially the following form:
+34 (Insert a brief description of the structure of the proposed
+35 reorganized political subdivision that will succeed the
+36 reorganizing political subdivisions.)
+37 "Shall _________ (insert name of political subdivision) and
+38 _________ (insert name of political subdivision) reorganize as a
+39 single political subdivision?".
+40 (b) The public question must appear on the ballot in the form
+41 approved by the county election board. A brief description of the
+42 reorganized political subdivision that will succeed the reorganizing
+2025 IN 1681—LS 7708/DI 144
+
+55
+1 political subdivisions, and the public question described in subsection
+2 (a), shall be placed on the ballot in the form prescribed by IC 3-10-9-4.
+3 The county election board shall submit the language to the department
+4 of local government finance for review.
+5 (c) The department of local government finance shall review the
+6 language of the public question to evaluate whether the description of
+7 the reorganized political subdivision that will succeed the reorganizing
+8 political subdivisions is accurate and is not biased against either a vote
+9 in favor of the reorganization or a vote against the reorganization. The
+10 department of local government finance may:
+11 (1) approve the ballot language as submitted; or
+12 (2) modify the ballot language as necessary to ensure that the
+13 description of the reorganized political subdivision that will
+14 succeed the reorganizing political subdivisions is accurate and is
+15 not biased.
+16 The department of local government finance shall certify its approval
+17 or recommendations to the county election board not more than ten
+18 (10) days after the language of the public question is submitted to the
+19 department for review. If the department of local government finance
+20 recommends a modification to the ballot language, the county election
+21 board shall, after reviewing the recommendations of the department of
+22 local government finance, submit modified ballot language to the
+23 department for the department's approval or recommendation of any
+24 additional modifications. The public question may not be certified
+25 under IC 3-10-9-3 unless the department of local government finance
+26 has first certified the department's final approval of the ballot language
+27 for the public question to the county recorder.
+28 (d) When the county recorder receives final approval of the ballot
+29 language under this section, the county recorder shall immediately
+30 certify the public question to the county election board under
+31 IC 3-10-9-3 and file a notice of the certification with the county
+32 auditor. The county election board shall place the public question on
+33 the ballot in accordance with IC 3-10-9 at the next regularly scheduled
+34 general or municipal election permitted under IC 3-10-9-3 that will
+35 occur in all of the precincts of the reorganizing political subdivisions.
+36 SECTION 40. IC 36-2-1-2, AS AMENDED BY P.L.104-2022,
+37 SECTION 145, IS AMENDED TO READ AS FOLLOWS
+38 [EFFECTIVE JULY 1, 2025]: Sec. 2. (a) If the resident voters in a
+39 specified territory in two (2) or more contiguous counties desire to
+40 change the boundaries of their respective counties, they may file a
+41 petition with the executives of their respective counties requesting that
+42 the territory be transferred. The petition must:
+2025 IN 1681—LS 7708/DI 144
+
+56
+1 (1) be signed by at least the number of voters resident in the
+2 territory requested to be transferred required to place a candidate
+3 on the ballot under IC 3-8-6-3;
+4 (2) contain a clear, distinct description of the requested boundary
+5 change; and
+6 (3) not propose to decrease the area of any county below four
+7 hundred (400) square miles in compliance with Article 15,
+8 Section 7 of the Constitution of the State of Indiana.
+9 (b) Whenever a petition under subsection (a) is filed with a county
+10 executive, the executive shall determine, at its first meeting after the
+11 petition is filed:
+12 (1) whether the signatures on the petition are genuine; and
+13 (2) whether the petition complies with subsection (a).
+14 (c) If the determinations under subsection (b) are affirmative, the
+15 executive shall certify the question to the county election board of each
+16 affected county. The county election boards shall jointly order a special
+17 an election to be held at the next election permitted under
+18 IC 3-10-9-3, scheduling the election so that the election is held on the
+19 same date in each county interested in the change. but not later than
+20 thirty (30) days and not on the same date as a general election. The
+21 election shall be conducted under IC 3-10-8-6. All voters of each
+22 interested county are entitled to vote on the question. The question
+23 shall be placed on the ballot in the form prescribed by IC 3-10-9-4 and
+24 must state "Shall the boundaries of __________ County and
+25 ____________ County change?".
+26 (d) After an election under subsection (c), the clerk of each county
+27 shall make a certified copy of the election returns and not later than
+28 five (5) days after the election file the copy with the auditor of the
+29 county. The auditor shall, not later than five (5) days after the filing of
+30 the returns in the auditor's office, make a true and complete copy of the
+31 returns, certified under the auditor's hand and seal, and deposit the copy
+32 with the auditor of every other county interested in the change.
+33 (e) After copies have been filed under subsection (d), the auditor of
+34 each county shall call a meeting of the executive of the county, which
+35 shall examine the returns. If a majority of the voters of each interested
+36 county voted in favor of change, the executive shall:
+37 (1) enter an order declaring their boundaries to be changed as
+38 described in the petition; and
+39 (2) if the county has received territory from the transfer, adopt
+40 revised descriptions of:
+41 (A) county commissioner districts under IC 36-2-2-4; and
+42 (B) county council districts under IC 36-2-3-4;
+2025 IN 1681—LS 7708/DI 144
+
+57
+1 so that the transferred territory is assigned to at least one (1) county
+2 commissioner district and at least one (1) county council district.
+3 (f) The executive of each county shall file a copy of the order
+4 described in subsection (e)(1) with:
+5 (1) the office of the secretary of state; and
+6 (2) the circuit court clerk of the county.
+7 The transfer of territory becomes effective when the last county order
+8 is filed under this subsection.
+9 (g) An election under this section may be held only once every three
+10 (3) years.
+11 SECTION 41. IC 36-4-1.5-2, AS AMENDED BY P.L.76-2014,
+12 SECTION 66, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2025]: Sec. 2. A town may be changed into a city through the
+14 following:
+15 (1) The town legislative body must adopt a resolution submitting
+16 to the town's voters the question of whether the town should be
+17 changed into a city. The town legislative body shall adopt a
+18 resolution described in this subdivision if at least the number of
+19 registered voters of the town equal to ten percent (10%) of the
+20 total votes cast in the town at the last election for secretary of
+21 state sign a petition requesting the town legislative body to adopt
+22 such a resolution. In determining the number of signatures
+23 required under this subdivision, any fraction that exceeds a whole
+24 number shall be disregarded.
+25 (2) The town legislative body must adopt the resolution under
+26 subdivision (1) not later than thirty (30) days after the date on
+27 which a petition having a sufficient number of signatures is filed.
+28 A resolution adopted under subdivision (1) must fix the date for
+29 an the election on the question of whether the town should be
+30 changed into a city as follows: the date of the next election
+31 permitted under IC 3-10-9-3.
+32 (A) If the election is to be on the same date as a general
+33 election or municipal election:
+34 (i) The resolution must state that fact and be certified in
+35 accordance with IC 3-10-9-3. and
+36 (ii) the election must be held on the date of the next general
+37 election or municipal election, whichever is earlier, at which
+38 the question can be placed on the ballot under IC 3-10-9.
+39 (B) If the election is to be a special election, the date must be:
+40 (i) not less than seventy-four (74) and not more than one
+41 hundred four (104) days after the notice of the election; and
+42 (ii) not later than the next general election or municipal
+2025 IN 1681—LS 7708/DI 144
+
+58
+1 election, whichever is earlier, at which the question can be
+2 placed on the ballot under IC 3-10-9.
+3 (3) The town legislative body shall file a copy of the resolution
+4 adopted under subdivision (1) with the circuit court clerk of each
+5 county in which the town is located. The circuit court clerk shall
+6 immediately certify the resolution to the county election board.
+7 (4) The county election board shall give notice of the election in
+8 the manner prescribed by IC 3-8-2-19. IC 3-10-6 applies to the
+9 election.
+10 (5) The question described in subdivision (1) shall be placed on
+11 the ballot in the form prescribed by IC 3-10-9-4. The text of the
+12 question shall be: "Shall the town of _________ change into a
+13 city?".
+14 (6) If a majority of the voters voting on the question described in
+15 subdivision (1) vote "yes", the town is changed into a city as
+16 provided in this chapter. If a majority of the voters voting on the
+17 question vote "no", the town remains a town.
+18 SECTION 42. IC 36-4-2-2 IS AMENDED TO READ AS
+19 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 2. (a) If the legislative
+20 bodies of two (2) or more adjoining municipalities each agree, by
+21 resolution, on:
+22 (1) the date of an election to consider the merger of the
+23 municipalities; and
+24 (2) the name by which the municipality formed by the merger
+25 would be known;
+26 the municipalities shall certify the question to the county election
+27 board. The board shall conduct an election to consider the merger at
+28 the next election permitted under IC 3-10-9-3. The election shall be
+29 held in each of the municipalities.
+30 (b) Notice of an election under this section shall be given in each
+31 municipality by publication in the manner prescribed by IC 5-3-1.
+32 (c) An election under this section shall be held in each municipality.
+33 in the manner prescribed by IC 3-10-8-6. The question shall be placed
+34 on the ballot in the form prescribed by IC 3-10-9-4 and must state
+35 "Shall ______ and _____ merge and become the (City or Town) of
+36 _____?".
+37 (d) The election board shall report the results of the election to each
+38 legislative body, and a certified copy of the result of the election in
+39 each municipality shall be filed with the legislative body of each of the
+40 municipalities involved in the election.
+41 (e) If a majority of the votes cast in each of the municipalities is in
+42 favor of the merger, the municipalities are merged under the terms
+2025 IN 1681—LS 7708/DI 144
+
+59
+1 prescribed by this section and sections 9 through 17 of this chapter. A
+2 certified copy of the agreement, and of the result of the election, shall
+3 be filed in the office of the recorder of the county or counties in which
+4 the new municipality is located. The agreement must be:
+5 (1) signed by the municipal executive;
+6 (2) attested by the clerk; and
+7 (3) sealed with the seal;
+8 of each of the constituent municipalities. Copies of the record shall be
+9 received in all courts and places as conclusive of the merger of the
+10 municipality under the name agreed on.
+11 SECTION 43. IC 36-4-2-3, AS AMENDED BY P.L.127-2017,
+12 SECTION 122, IS AMENDED TO READ AS FOLLOWS
+13 [EFFECTIVE JULY 1, 2025]: Sec. 3. (a) If each of the clerks of two (2)
+14 or more adjoining municipalities receives a written petition:
+15 (1) signed by at least ten percent (10%) of the qualified voters of
+16 the municipality, as determined by the votes cast in the
+17 municipality for secretary of state at the most recent general
+18 election;
+19 (2) requesting that a special an election be held to determine
+20 whether the municipalities should be merged into one (1)
+21 municipality; and
+22 (3) stating the name by which the proposed municipality will be
+23 known;
+24 the clerk shall deliver a certified copy of the petition to the clerk of
+25 every other municipality involved in the proposed merger, and the
+26 respective legislative bodies of the municipalities shall hold an election
+27 in each municipality.
+28 (b) An affidavit of one (1) or more freeholders of the municipality,
+29 stating that the persons who signed the petition are legal voters of the
+30 municipality, must be attached to each petition filed under this section.
+31 An affidavit filed under this section is conclusive evidence of the facts
+32 stated in the affidavit.
+33 SECTION 44. IC 36-4-2-4 IS AMENDED TO READ AS
+34 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 4. (a) If petitions are
+35 filed under section 3 of this chapter, the legislative body of each
+36 municipality involved in the proposed merger shall meet and by
+37 resolution fix a the date for the election for the date of the next
+38 election permitted under IC 3-10-9-3. The date must be the same in
+39 each of the municipalities. and may not be more than three (3) months
+40 after the date of the filing of the petitions.
+41 (b) Notice of an election under section 3 of this chapter must be
+42 given by publication in each municipality in the manner prescribed by
+2025 IN 1681—LS 7708/DI 144
+
+60
+1 IC 5-3-1.
+2 SECTION 45. IC 36-4-2-6 IS AMENDED TO READ AS
+3 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 6. (a) An election held
+4 under section 3 of this chapter shall be held in each municipality. in the
+5 manner prescribed by IC 3-10-8-6. Each municipality is responsible for
+6 the expense of the election within its own corporate boundaries.
+7 (b) A voter in an election held under section 3 of this chapter may:
+8 (1) vote "Yes" or "No" on the proposed merger; and
+9 (2) vote in favor of one (1) proposed name listed on the ballot
+10 under section 5 of this chapter.
+11 SECTION 46. IC 36-5-1-2, AS AMENDED BY P.L.147-2013,
+12 SECTION 1, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+13 JULY 1, 2025]: Sec. 2. (a) Proceedings to incorporate a town may be
+14 instituted by filing a written petition in quadruplicate with the
+15 executive of the county that contains all or a majority of the territory
+16 sought to be incorporated. The petition must be signed by at least ten
+17 percent (10%) of the owners of land in the territory and must state the
+18 following:
+19 (1) The territory is used or will, in the reasonably foreseeable
+20 future, be used generally for commercial, industrial, residential,
+21 or similar purposes.
+22 (2) The territory is reasonably compact and contiguous.
+23 (3) There is enough undeveloped land in the territory to permit
+24 reasonable growth of the town.
+25 (4) Incorporation is in the best interests of the citizens of the
+26 territory.
+27 (5) The name, telephone number, and electronic mail address (if
+28 available) of the contact person for the petitioners.
+29 (6) If the petitioners want the incorporation to be approved by a
+30 public question at a special election, that the petitioners agree to
+31 pay the costs of the special election.
+32 (b) The signatures of the petitioners must be verified, and the
+33 verification must include a statement that the petitioners are owners of
+34 land in the territory sought to be incorporated.
+35 (c) In determining the number of petitioners, not more than one (1)
+36 person having an interest in a single parcel of land may be counted, and
+37 a person owning more than one (1) parcel of land in the area may be
+38 counted only once.
+39 (d) The petition filed under subsection (a) must be accompanied by
+40 the ordinance of any city required to consent to the incorporation under
+41 section 7 of this chapter.
+42 SECTION 47. IC 36-5-1-8, AS AMENDED BY P.L.216-2015,
+2025 IN 1681—LS 7708/DI 144
+
+61
+1 SECTION 43, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+2 JULY 1, 2025]: Sec. 8. (a) The county executive may approve a
+3 petition for incorporation only if it finds all of the following:
+4 (1) That the proposed town is used or will, in the reasonably
+5 foreseeable future, be used generally for commercial, industrial,
+6 residential, or similar purposes.
+7 (2) That the proposed town is reasonably compact and contiguous.
+8 (3) That the proposed town includes enough territory to allow for
+9 reasonable growth in the foreseeable future.
+10 (4) That a substantial majority of the property owners in the
+11 proposed town have agreed that at least six (6) of the following
+12 municipal services should be provided on an adequate basis:
+13 (A) Police protection.
+14 (B) Fire protection.
+15 (C) Street construction, maintenance, and lighting.
+16 (D) Sanitary sewers.
+17 (E) Storm sewers.
+18 (F) Health protection.
+19 (G) Parks and recreation.
+20 (H) Schools and education.
+21 (I) Planning, zoning, and subdivision control.
+22 (J) One (1) or more utility services.
+23 (K) Stream pollution control or water conservation.
+24 (5) That the proposed town could finance the proposed municipal
+25 services with a reasonable tax rate, using the current assessed
+26 valuation of properties as a basis for calculation.
+27 (6) That incorporation is in the best interest of the territory
+28 involved. This finding must include a consideration of:
+29 (A) the expected growth and governmental needs of the area
+30 surrounding the proposed town;
+31 (B) the extent to which another unit can more adequately and
+32 economically provide essential services and functions; and
+33 (C) the extent to which the incorporators are willing to enter
+34 into agreements under IC 36-1-7 with the largest neighboring
+35 municipality, if that municipality has proposed such
+36 agreements.
+37 (b) If the county executive determines that the petition satisfies the
+38 requirements set forth in subsection (a), the county executive may do
+39 any of the following:
+40 (1) Adopt an ordinance under section 10.1 of this chapter
+41 incorporating the town.
+42 (2) Deny the petition.
+2025 IN 1681—LS 7708/DI 144
+
+62
+1 (3) Adopt a resolution to place a public question concerning the
+2 incorporation on the ballot at an the next election permitted
+3 under IC 3-10-9-3. The county executive shall request a date for
+4 the election as follows:
+5 (A) If the county executive requests the public question be on
+6 the same date as a general election or primary election:
+7 (i) the resolution must state that the election is to be on the
+8 same date as a general or primary election, and must be
+9 certified in accordance with IC 3-10-9-3; and
+10 (ii) the election must be held on the date of the next general
+11 election or primary election, whichever is earlier, at which
+12 the question can be placed on the ballot under IC 3-10-9-3.
+13 (B) If a petition contains a request for a special election, the
+14 county executive may request that the public question
+15 concerning the incorporation will be on the ballot of a special
+16 election. An election may be considered a special election only
+17 if it is conducted on a date other than the date of a general
+18 election or primary election. The date of the special election
+19 must be:
+20 (i) at least seventy-four (74) and not more than one hundred
+21 four (104) days after the notice of the election is filed under
+22 IC 3-10-8-4; and
+23 (ii) not later than the next general election or primary
+24 election, whichever is earlier.
+25 If the public question is on the ballot of a special election, the
+26 petitioners shall pay the costs of holding the special election. If
+27 the county executive adopts a resolution under this subdivision,
+28 the county executive shall file the resolution and the petition with
+29 the circuit court clerk of each county that contains any part of the
+30 territory sought to be incorporated.
+31 (c) After a resolution is filed with a circuit court clerk under
+32 subsection (b)(3), the circuit court clerk shall certify the resolution to
+33 the county election board. The county election board shall place the
+34 following public question on the ballot:
+35 "Shall (insert a description of the territorial boundaries) be
+36 incorporated as a town?".
+37 Only the registered voters residing within the territory of the proposed
+38 town may vote on the public question.
+39 (d) Not earlier than sixty (60) days and not later than thirty (30) days
+40 before the election, the petitioners shall publish a notice in accordance
+41 with IC 5-3-1 in each county where the proposed town is located. The
+42 notice must include the following:
+2025 IN 1681—LS 7708/DI 144
+
+63
+1 (1) A description of the boundaries of the proposed town and the
+2 quantity of land contained in the territory of the proposed town.
+3 (2) The information provided under section 3(3) through 3(6) of
+4 this chapter.
+5 (3) The name, telephone number, and electronic mail address (if
+6 available) of the contact person for the petitioners.
+7 (4) A statement that the petition is available for inspection and
+8 copying in the office of the circuit court clerk of each county
+9 where the proposed town is located.
+10 The petitioners shall submit proof of publication of the notice to the
+11 circuit court clerk of each county in which the proposed town is
+12 located. A defect in the form of the notice does not invalidate the
+13 petition.
+14 (e) If a majority of the voters residing within the territory of the
+15 proposed town:
+16 (1) vote "no" on the public question, the territory is not
+17 incorporated as a town, and a new petition for incorporation may
+18 not be filed within the period set forth in section 9 of this chapter;
+19 or
+20 (2) vote "yes" on the public question, the county executive of each
+21 county in which the proposed town is located shall adopt an
+22 ordinance under section 10.1 of this chapter.
+23 (f) The circuit court clerk shall certify the results of a public
+24 question under this section to the following:
+25 (1) The county executive of each county in which the proposed
+26 incorporated territory is located.
+27 (2) The county auditor of each county in which the proposed
+28 incorporated territory is located.
+29 (3) The department of local government finance.
+30 (4) The department of state revenue.
+31 (5) The state board of accounts.
+32 (6) The office of the secretary of state.
+33 (7) The office of census data established by IC 2-5-1.1-12.2.
+34 (8) The election division.
+35 SECTION 48. IC 36-5-1-16 IS AMENDED TO READ AS
+36 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 16. If the town
+37 legislative body decides to submit the question of dissolving the town
+38 or changing its name to the voters of the town, it shall certify the
+39 question to the county election board. The election board shall fix the
+40 date of an election, as permitted under IC 3-10-9-3, for that purpose.
+41 The town clerk shall give notice of the election in the manner
+42 prescribed by IC 5-3-1.
+2025 IN 1681—LS 7708/DI 144
+
+64
+1 SECTION 49. IC 36-5-1-18, AS AMENDED BY P.L.104-2022,
+2 SECTION 165, IS AMENDED TO READ AS FOLLOWS
+3 [EFFECTIVE JULY 1, 2025]: Sec. 18. (a) If at least two-thirds (2/3) of
+4 the votes cast in an election under section 16 of this chapter are
+5 affirmative, the dissolution or change of name takes effect in the
+6 manner prescribed by this section.
+7 (b) A change of name takes effect thirty (30) days after the filing of
+8 the statement required by section 17 of this chapter.
+9 (c) A dissolution takes effect six (6) months after the filing of the
+10 statement required by section 17 of this chapter. The property owned
+11 by the town after payment of debts and liabilities shall be disposed of
+12 in the manner chosen by a majority of the voters of the town at a
+13 special an election for that purpose, as permitted under IC 3-10-9-3.
+14 Dissolution of a town does not affect the validity of a contract to which
+15 the town is a party.
+16 SECTION 50. IC 36-5-1.1-10.6, AS AMENDED BY P.L.104-2022,
+17 SECTION 169, IS AMENDED TO READ AS FOLLOWS
+18 [EFFECTIVE JULY 1, 2025]: Sec. 10.6. (a) This section applies to
+19 included towns.
+20 (b) The dissolution of a town under this section may be instituted by
+21 filing a petition with the county board of registration. The petition must
+22 be signed by at least the number of the registered voters of the town
+23 required to place a candidate on the ballot under IC 3-8-6-3. The
+24 petition must be filed not later than June 1 of a year in which a general
+25 or municipal election will be held.
+26 (c) If a petition meets the criteria set forth in subsection (b), the
+27 county board of registration shall certify the public question to the
+28 county election board under IC 3-10-9-3. The county election board
+29 shall place the question of dissolution on the ballot provided for voters
+30 in the included town at the first general or municipal election
+31 permitted under IC 3-10-9-3 following certification. The question
+32 shall be placed on the ballot in the form prescribed by IC 3-10-9-4 and
+33 must state "Shall the town of ________ dissolve?".
+34 (d) If the public question is approved by a majority of the voters
+35 voting on the question, the county election board shall file a copy of the
+36 certification prepared under IC 3-12-4-9 concerning the public question
+37 described by this section with the following:
+38 (1) The circuit court clerk of the county.
+39 (2) The office of the secretary of state.
+40 (e) Dissolution occurs:
+41 (1) at least sixty (60) days after certification under IC 3-12-4-9;
+42 and
+2025 IN 1681—LS 7708/DI 144
+
+65
+1 (2) when the certification is filed under subsection (d).
+2 (f) When a town is dissolved under this section:
+3 (1) the territory included within the town when the ordinance was
+4 adopted becomes a part of the consolidated city;
+5 (2) the books and records of the town become the property of the
+6 county executive;
+7 (3) the property owned by the town after payment of debts and
+8 liabilities shall be disposed of by the county executive; and
+9 (4) the county executive shall deposit any proceeds remaining
+10 after payment of debts and liabilities into the county general fund.
+11 (g) The dissolution of a town under this section does not affect the
+12 validity of a contract to which the town is a party.
+13 SECTION 51. IC 36-5-2-4.2 IS AMENDED TO READ AS
+14 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 4.2. (a) This section
+15 applies to the alteration of the number of members of a legislative
+16 body.
+17 (b) The legislative body may adopt a resolution to submit a public
+18 question on the number of legislative body members to the voters of the
+19 town. The resolution must state the following:
+20 (1) The proposed number of legislative body members, which
+21 must be at least three (3) and not more than seven (7).
+22 (2) The date of the general municipal or special election at which
+23 the public question will appear on the ballot.
+24 (3) That the following question will be placed on the ballot in the
+25 form provided by IC 3-10-9-4:
+26 "Shall the number of town council members be increased (or
+27 decreased, if applicable) from ___________ (insert the current
+28 number of members provided for) to _________ (insert the
+29 number of members proposed in the resolution)?".
+30 (c) IC 3 applies to an election conducted under subsection (b). If the
+31 county election board will conduct the election at which the public
+32 question will be submitted, the question must be certified to the board
+33 under IC 3-10-9-3.
+34 (d) If a majority of the votes cast on the question under subsection
+35 (b) are in the negative, the legislative body may not adopt a resolution
+36 under subsection (b) for at least one (1) year following the date the
+37 prior resolution was adopted.
+38 (e) If a majority of votes cast on the question under subsection (b)
+39 are in the affirmative, the legislative body shall adopt an ordinance at
+40 its next regular meeting following the election altering the number of
+41 legislative body members to the number specified in the public
+42 question. The legislative body may also alter existing districts and
+2025 IN 1681—LS 7708/DI 144
+
+66
+1 establish new districts in the manner prescribed by IC 36-5-1-10.1. An
+2 ordinance adopted under this subsection becomes effective January 1
+3 following its adoption.
+4 (f) If the number of legislative body members is increased, the
+5 legislative body shall fill any resulting vacancy under IC 3-13-9-4. The
+6 legislative body may fill the vacancy before the ordinance described in
+7 subsection (e) takes effect. However, a town legislative body member
+8 appointed under this subsection does not assume office until the
+9 beginning of the term specified in section 3 of this chapter.
+10 SECTION 52. IC 36-10-3-35 IS AMENDED TO READ AS
+11 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 35. (a) If the fiscal
+12 body approves the petition and adopts the ordinance presented under
+13 section 34 of this chapter, the ordinance takes effect.
+14 (b) After the adoption of the ordinance, the fiscal body shall certify
+15 the question under IC 3-10-9-3 to the county election board of the
+16 county containing the greatest percentage of population of the
+17 municipality and fix a date for a special an election to be held not later
+18 than ninety (90) days after adoption. on the next date permitted
+19 under IC 3-10-9-3. However, if a primary, general, or municipal
+20 election will be conducted in each precinct in the affected area not later
+21 than six (6) months after the ordinance is adopted, the special election
+22 shall be conducted on the same day as the primary, general, or special
+23 election. The election shall be held by the county election board in the
+24 area described in the petition. IC 3-10-8-6 applies to the special
+25 election. Any voter residing in the affected area may vote in the
+26 election.
+27 (c) The county election board shall give public notice of the special
+28 election in accordance with IC 3-10-2-2.
+29 (d) The ballot must be in the form prescribed by IC 3-10-9-4 and
+30 must state "Shall park and recreation services be extended?".
+31 (e) If the special election is not conducted at a general election,
+32 municipal election, or primary election, the fiscal body shall
+33 appropriate a sum sufficient to defray the cost of the ballots and to pay
+34 the expense of the election as prescribed by IC 3. The appropriation
+35 may be from the general fund or by transfer from the operating budget
+36 of the department.
+37 SECTION 53. IC 36-10-3-36 IS AMENDED TO READ AS
+38 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 36. (a) If a majority of
+39 those voting in a special an election vote under section 35 of this
+40 chapter vote for the extension of park and recreation services, then at
+41 the beginning of the next fiscal year the area becomes part of the
+42 district of the department.
+2025 IN 1681—LS 7708/DI 144
+
+67
+1 (b) At the time the area becomes part of the district, the circuit judge
+2 of the county shall appoint a member from the area to the board. The
+3 member shall be appointed with the same qualifications and for the
+4 same term as other members and has the same powers and duties. If the
+5 petition of more than one (1) area is approved, the circuit judge shall
+6 make the selection of members so as to maintain the bipartisan
+7 character of the board as far as possible. As each additional member is
+8 appointed, the quorum of the board is increased by one (1).
+9 (c) The board has the same powers and duties to provide park and
+10 recreation service to the area as it has for the municipality, and this
+11 chapter applies as fully to the area to which service is extended as it
+12 applies to a municipality. However, the board need not provide service
+13 to the area before revenues from the area are available.
+14 SECTION 54. IC 36-10-3-37 IS AMENDED TO READ AS
+15 FOLLOWS [EFFECTIVE JULY 1, 2025]: Sec. 37. (a) After a
+16 favorable special election under section 35 of this chapter, all property
+17 in the area to which service is extended is subject to the same levy for
+18 park and recreational purposes as other property within the district.
+19 After determining the levy for park and recreational purposes, the fiscal
+20 body of the municipality shall certify the rate to be applied to the area
+21 in the same manner as all other municipal levies are certified. In
+22 reviewing the park and recreation levy, all reviewing authorities shall
+23 treat the levy on the district property as a single levy so that the
+24 ultimate rate of tax for park and recreation purposes on all property in
+25 the district is identical.
+26 (b) The authority of the board to issue bonds under sections 23
+27 through 28 of this chapter includes all property in the area to which
+28 service is extended, but bonds may not be issued upon property in the
+29 area to which service is extended that do not obligate other property in
+30 the district to the same degree. After determining the levy for the park
+31 district bond fund, the board shall certify the rate to be applied to the
+32 area in the same manner as the rate to be applied to property in the
+33 municipality.
+34 SECTION 55. IC 36-10-4-5, AS AMENDED BY P.L.152-2021,
+35 SECTION 41, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
+36 JULY 1, 2025]: Sec. 5. (a) In a second class city, the board may adopt
+37 a resolution to extend the boundaries of the district to the county
+38 boundaries unless the county has already established a park district
+39 under IC 36-10-3. The board must file a certified copy of the resolution
+40 with the county auditor and county treasurer. Notice of the adoption of
+41 the resolution shall be given by publication once each week for two (2)
+42 weeks in accordance with IC 5-3-1:
+2025 IN 1681—LS 7708/DI 144
+
+68
+1 (1) with each publication of notice in a newspaper in accordance
+2 with IC 5-3-1 in the county; or
+3 (2) with the first publication of notice in a newspaper described
+4 in subdivision (1) and the second publication of notice:
+5 (A) in accordance with IC 5-3-5; and
+6 (B) on the official web site of the county.
+7 (b) Whenever the board has adopted a resolution under subsection
+8 (a), remonstrances may be filed by the affected voters within ninety
+9 (90) days after the last publication under subsection (a). Remonstrances
+10 must be signed in ink by the voter in person and state the address of
+11 each signer and that the signer is a registered voter. A person who signs
+12 a remonstrance when the person is not a registered voter commits a
+13 Level 6 felony. More than one (1) voter may sign the same
+14 remonstrance.
+15 (c) A vote on the public question shall be held on the next date
+16 permitted under IC 3-10-9-3 if at least the number of the registered
+17 voters of the county required under IC 3-8-6-3 to place a candidate on
+18 the ballot file remonstrances under subsection (b) with the county clerk
+19 protesting the extension of the district.
+20 (d) The county clerk shall certify to the county election board in
+21 accordance with IC 3-10-9-3 whether or not the required number of
+22 registered voters of the county have filed remonstrances. If sufficient
+23 remonstrances have been filed, the county election board shall publish
+24 a notice of the election once a week for two (2) consecutive weeks in
+25 accordance with IC 5-3-1-4:
+26 (1) with each publication of notice in a newspaper in accordance
+27 with IC 5-3-1 in the county; or
+28 (2) with the first publication of notice in a newspaper described
+29 in subdivision (1) and the second publication of notice:
+30 (A) in accordance with IC 5-3-5; and
+31 (B) on the official web site of the county.
+32 The first publication of the notice must be at least thirty (30) days
+33 before the date of the election. The question presented to the voters at
+34 the election shall be placed on the ballot in the form prescribed by
+35 IC 3-10-9-4 and must state "Shall the county park district be
+36 established?". The election is governed by IC 3 whenever not in
+37 conflict with this chapter. The county election board shall make a
+38 return of the votes cast at the referendum. election.
+39 (e) If a majority of the votes cast are against the extension of the
+40 district, the district is not extended. If sufficient remonstrances are not
+41 filed or if a majority of the votes cast support the extension of the
+42 district, the district is extended.
+2025 IN 1681—LS 7708/DI 144
+
+69
+1 (f) The extension of the district is effective on January 1 of the year
+2 following the adoption of the resolution or, if an election is held, on
+3 January 1 of the year following the date of the election.
+4 (g) A municipality that becomes part of a district by reason of the
+5 extension of the district under this section may continue to establish,
+6 maintain, and operate parks and other recreational facilities under any
+7 other law. The parks and other recreational facilities shall be operated
+8 by the municipality separate from the parks and other recreational
+9 facilities under the jurisdiction of the board in the same manner as they
+10 would be operated by the municipality if it was not within the district.
+11 (h) The operation of separate parks or recreational facilities by a
+12 municipality does not affect the obligation of property owners within
+13 the municipality to pay all taxes imposed on property within the
+14 district.
+15 (i) The legislative body of a municipality may elect that the separate
+16 parks or other recreational facilities of the municipality be maintained
+17 or operated as a part of the district by adopting a resolution or an
+18 ordinance to that effect. The separate park or other recreational facility
+19 comes under the jurisdiction of the board at the time specified in the
+20 resolution or ordinance.
+21 SECTION 56. IC 36-12-7-7, AS AMENDED BY P.L.233-2015,
+22 SECTION 348, IS AMENDED TO READ AS FOLLOWS
+23 [EFFECTIVE JULY 1, 2025]: Sec. 7. (a) The library board of a library
+24 established as an 1899 township library consists of the school township
+25 trustee in the township where the library is located and two (2)
+26 residents of the township who are appointed by the board of
+27 commissioners of the county where the library is located.
+28 Appointments are for a term of four (4) years. Members of the library
+29 board serve without compensation.
+30 (b) The library board:
+31 (1) shall control the purchase of books and the management of the
+32 library;
+33 (2) shall possess and retain custody of any books remaining in the
+34 old township library in the township where the library is located;
+35 (3) may receive donations, bequests, and legacies on behalf of the
+36 library; and
+37 (4) may receive copies of all documents of the state available for
+38 distribution from the director of the state library.
+39 (c) The 1899 township library is the property of the township. The
+40 township trustee is responsible for the safe preservation of the township
+41 library.
+42 (d) Two (2) or more adjacent townships may unite to maintain a
+2025 IN 1681—LS 7708/DI 144
+
+70
+1 township library. The library is controlled by either:
+2 (1) a combined library board, which consists of each of the
+3 uniting township boards appointed under subsection (a); or
+4 (2) the one (1) township library board appointed under subsection
+5 (a) of the uniting townships that receives funding for the
+6 operation of the uniting township library.
+7 (e) The legislative body of any township that contains a library
+8 established as an 1899 township library may levy a tax annually of not
+9 more than three and thirty-three hundredths cents ($0.0333) on each
+10 one hundred dollars ($100) of taxable property assessed for taxation in
+11 the township. If the legislative body does not levy the tax, a petition
+12 signed by at least the number of registered voters required under
+13 IC 3-8-6-3 to place a candidate on the ballot may be filed with the
+14 circuit court clerk, who:
+15 (1) shall determine if an adequate number of voters have signed
+16 the petition; and
+17 (2) if an adequate number of voters have signed the petition, shall
+18 certify the public question to the county election board under
+19 IC 3-10-9-3. The county election board shall then cause to be
+20 printed on the ballot for the township at the next election
+21 permitted under IC 3-10-9-3 the following question in the form
+22 prescribed by IC 3-10-9-4: "Shall a township library tax be
+23 levied?".
+24 If a majority of the votes cast on the question in subdivision (2) are in
+25 the affirmative, the township trustee shall annually levy a tax of not less
+26 than one and sixty-seven hundredths cents ($0.0167) and not more than
+27 three and thirty-three hundredths cents ($0.0333) on each one hundred
+28 dollars ($100) of taxable property in the township for the establishment
+29 and support of a township library. The township tax shall be levied,
+30 assessed, collected, and paid according to the procedure outlined in
+31 IC 6-1.1.
+32 (f) The tax levy under subsection (e) shall be discontinued when the
+33 question of discontinuing the levy has been submitted to a vote
+34 according to the procedure provided in subsection (e) and the majority
+35 of the votes cast on the question is in the negative.
+36 (g) If a public library that is open for the use of all the residents of
+37 the township is located in the township, the proceeds of the tax
+38 collected under subsection (e) shall be paid to that public library.
+39 (h) In a township outside a city that contains a library:
+40 (1) established by private donations of the value of at least ten
+41 thousand dollars ($10,000), including the real estate and buildings
+42 used for the library; and
+2025 IN 1681—LS 7708/DI 144
+
+71
+1 (2) used for the benefit of all the inhabitants of the township;
+2 the township trustee of the township shall annually levy and collect not
+3 more than two cents ($0.02) on each one hundred dollars ($100) upon
+4 the taxable property within the limits of the township. The money shall
+5 be paid to the trustees of the library, to be applied by the trustees for
+6 the purchase of books and the payment of the maintenance costs for the
+7 library. When it becomes necessary to purchase additional ground for
+8 the extension or protection of library buildings already established by
+9 private donation, the trustee, with the consent of the county legislative
+10 body, may annually levy and collect not more than one and sixty-seven
+11 hundredths cents ($0.0167) on each one hundred dollars ($100) of
+12 taxable property of the township for not more than three (3) years
+13 successively, to be expended by the trustees for the purchase of
+14 property and the construction and enlargement of library buildings.
+15 (i) The 1899 township library is free to all the residents of the
+16 township.
+2025 IN 1681—LS 7708/DI 144
